@@ -3745,15 +3745,20 @@ namespace Ogre
         OGRE_ASSERT_LOW( set->mRsData );
         VulkanDescriptorSetTexture *vulkanSet =
             static_cast<VulkanDescriptorSetTexture *>( set->mRsData );
+        // _setTexture may have baked either the regular or the hazardous write
         if( mGlobalTable.bakedDescriptorSets[BakedDescriptorSets::Textures] ==
-            &vulkanSet->mWriteDescSet )
+                &vulkanSet->mWriteDescSet ||
+            mGlobalTable.bakedDescriptorSets[BakedDescriptorSets::Textures] ==
+                &vulkanSet->mWriteDescSetHazardous )
         {
             mGlobalTable.bakedDescriptorSets[BakedDescriptorSets::Textures] = 0;
             mGlobalTable.dirtyBakedTextures = true;
             mTableDirty = true;
         }
         if( mComputeTable.bakedDescriptorSets[BakedDescriptorSets::Textures] ==
-            &vulkanSet->mWriteDescSet )
+                &vulkanSet->mWriteDescSet ||
+            mComputeTable.bakedDescriptorSets[BakedDescriptorSets::Textures] ==
+                &vulkanSet->mWriteDescSetHazardous )
         {
             mComputeTable.bakedDescriptorSets[BakedDescriptorSets::Textures] = 0;
             mComputeTable.dirtyBakedTextures = true;
