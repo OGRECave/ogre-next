@@ -37,6 +37,7 @@ THE SOFTWARE.
 #include "OgreTextureBox.h"
 #include "OgreVector2.h"
 #include "OgreVulkanMappings.h"
+#include "OgreVulkanRenderSystem.h"
 #include "OgreVulkanTextureGpuManager.h"
 #include "OgreVulkanUtils.h"
 
@@ -889,6 +890,7 @@ namespace Ogre
             static_cast<VulkanTextureGpuManager *>( mTextureManager );
         VulkanDevice *device = textureManager->getDevice();
 
+        device->mRenderSystem->_notifyTextureViewDestroyed( imageView );
         delayed_vkDestroyImageView( textureManager->getVaoManager(), device->mDevice, imageView, 0 );
     }
     //-----------------------------------------------------------------------------------

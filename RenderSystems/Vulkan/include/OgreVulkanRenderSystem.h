@@ -196,6 +196,9 @@ namespace Ogre
 
         void resetAllBindings();
 
+        /// Removes the view from the emulated bindings, which would otherwise keep it dangling
+        void _notifyTextureViewDestroyed( VkImageView view );
+
         void reinitialise() override;
 
         Window *_initialise( bool autoCreateWindow,

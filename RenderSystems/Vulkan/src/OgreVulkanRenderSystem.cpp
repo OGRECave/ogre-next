@@ -1156,6 +1156,26 @@ namespace Ogre
         mPso = 0;
     }
     //-------------------------------------------------------------------------
+    void VulkanRenderSystem::_notifyTextureViewDestroyed( VkImageView view )
+    {
+        // No dummy to reset to: shutdown or device loss, the tables get reset on re-creation
+        if( view == 0 || mDummyTextureView == 0 || view == mDummyTextureView )
+            return;
+
+        // Compute only uses baked descriptors for textures (see resetAllBindings)
+        for( size_t i = 0u; i < NUM_BIND_TEXTURES; ++i )
+        {
+            if( mGlobalTable.textures[i].imageView == view )
+            {
+                mGlobalTable.textures[i].imageView = mDummyTextureView;
+                mGlobalTable.textures[i].imageLayout = VK_IMAGE_LAYOUT_SHADER_READ_ONLY_OPTIMAL;
+                mGlobalTable.minDirtySlotTextures =
+                    std::min<uint8>( mGlobalTable.minDirtySlotTextures, (uint8)i );
+                mTableDirty = true;
+            }
+        }
+    }
+    //-------------------------------------------------------------------------
     void VulkanRenderSystem::reinitialise()
     {
         this->shutdown();
