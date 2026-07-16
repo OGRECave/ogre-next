@@ -3836,7 +3836,7 @@ namespace Ogre
         if( mGlobalTable.bakedDescriptorSets[BakedDescriptorSets::Samplers] ==
             &vulkanSet->mWriteDescSet )
         {
-            mGlobalTable.bakedDescriptorSets[BakedDescriptorSets::Samplers] = &vulkanSet->mWriteDescSet;
+            mGlobalTable.bakedDescriptorSets[BakedDescriptorSets::Samplers] = 0;
             mGlobalTable.dirtyBakedSamplers = true;
             mTableDirty = true;
         }
