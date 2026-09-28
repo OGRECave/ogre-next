@@ -2483,7 +2483,8 @@ namespace Ogre
     {
         ID3D11RasterizerState *rasterizerState =
             reinterpret_cast<ID3D11RasterizerState *>( block->mRsData );
-        rasterizerState->Release();
+        if( rasterizerState )
+            rasterizerState->Release();
         block->mRsData = 0;
     }
     //---------------------------------------------------------------------
@@ -2615,7 +2616,8 @@ namespace Ogre
     void D3D11RenderSystem::_hlmsSamplerblockDestroyed( HlmsSamplerblock *block )
     {
         ID3D11SamplerState *samplerState = reinterpret_cast<ID3D11SamplerState *>( block->mRsData );
-        samplerState->Release();
+        if( samplerState )
+            samplerState->Release();
         block->mRsData = 0;
     }
     //---------------------------------------------------------------------
