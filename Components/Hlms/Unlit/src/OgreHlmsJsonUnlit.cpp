@@ -316,13 +316,13 @@ namespace Ogre
                     if( *texName != *aliasName )
                     {
                         outString += ",\n\t\t\t\t\"texture\" : [\"";
-                        outString += *aliasName;
-                        outString += "\", ";
                         outString += *texName;
+                        outString += "\", \"";
+                        outString += *aliasName;
                         outString += "\"";
                         if( bDefaultGenerateMipmaps != bHasMipmaps )
                         {
-                            outString += "\", ";
+                            outString += ", ";
                             outString += bHasMipmaps ? "true" : "false";
                         }
                         outString += "]";
