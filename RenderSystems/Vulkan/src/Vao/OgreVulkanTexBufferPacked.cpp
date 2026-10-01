@@ -60,6 +60,7 @@ namespace Ogre
         {
             if( mCachedResourceViews[i].mResourceView )
             {
+                mRenderSystem->_notifyBufferViewDestroyed( mCachedResourceViews[i].mResourceView );
                 delayed_vkDestroyBufferView( mVaoManager, vulkanVaoManager->getDevice()->mDevice,
                                              mCachedResourceViews[i].mResourceView, 0 );
                 mCachedResourceViews[i].mResourceView = 0;
@@ -76,6 +77,7 @@ namespace Ogre
 
         if( mCachedResourceViews[cacheIdx].mResourceView )
         {
+            mRenderSystem->_notifyBufferViewDestroyed( mCachedResourceViews[cacheIdx].mResourceView );
             delayed_vkDestroyBufferView( mVaoManager, vulkanVaoManager->getDevice()->mDevice,
                                          mCachedResourceViews[cacheIdx].mResourceView, 0 );
             mCachedResourceViews[cacheIdx].mResourceView = 0;

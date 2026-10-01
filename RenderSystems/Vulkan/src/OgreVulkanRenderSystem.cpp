@@ -229,6 +229,7 @@ namespace Ogre
         mComputeTableDirty( false ),
         mDummyBuffer( 0 ),
         mDummyTexBuffer( 0 ),
+        mDummyTexBufferView( 0 ),
         mDummyTextureView( 0 ),
         mDummySampler( 0 ),
         mEntriesToFlush( 0u ),
@@ -424,6 +425,7 @@ namespace Ogre
 
         if( mDummyTexBuffer )
         {
+            mDummyTexBufferView = 0;
             mVaoManager->destroyTexBuffer( mDummyTexBuffer );
             mDummyTexBuffer = 0;
         }
@@ -1131,6 +1133,7 @@ namespace Ogre
         VulkanTexBufferPacked *texBuffer = static_cast<VulkanTexBufferPacked *>( mDummyTexBuffer );
 
         VkBufferView texBufferView = texBuffer->_bindBufferCommon( 0u, 0u );
+        mDummyTexBufferView = texBufferView;
         for( size_t i = 0u; i < NUM_BIND_TEX_BUFFERS; ++i )
             mGlobalTable.texBuffers[i] = texBufferView;
 
@@ -1174,6 +1177,43 @@ namespace Ogre
                 mTableDirty = true;
             }
         }
+    }
+    //-------------------------------------------------------------------------
+    void VulkanRenderSystem::_notifyBufferViewDestroyed( VkBufferView view )
+    {
+        // No dummy to reset to: shutdown or device loss, the tables get reset on re-creation
+        if( view == 0 || mDummyTexBufferView == 0 || view == mDummyTexBufferView )
+            return;
+
+        for( size_t i = 0u; i < NUM_BIND_TEX_BUFFERS; ++i )
+        {
+            if( mGlobalTable.texBuffers[i] == view )
+            {
+                mGlobalTable.texBuffers[i] = mDummyTexBufferView;
+                mGlobalTable.minDirtySlotTexBuffer =
+                    std::min<uint8>( mGlobalTable.minDirtySlotTexBuffer, (uint8)i );
+                mTableDirty = true;
+            }
+            if( mComputeTable.texBuffers[i] == view )
+            {
+                mComputeTable.texBuffers[i] = mDummyTexBufferView;
+                mComputeTable.minDirtySlotTexBuffer =
+                    std::min<uint8>( mComputeTable.minDirtySlotTexBuffer, (uint8)i );
+                mComputeTableDirty = true;
+            }
+        }
+#ifdef OGRE_VK_WORKAROUND_ADRENO_6xx_READONLY_IS_TBUFFER
+        for( size_t i = 0u; i < NUM_BIND_READONLY_BUFFERS; ++i )
+        {
+            if( mGlobalTable.readOnlyBuffers2[i] == view )
+            {
+                mGlobalTable.readOnlyBuffers2[i] = mDummyTexBufferView;
+                mGlobalTable.minDirtySlotReadOnlyBuffer =
+                    std::min<uint8>( mGlobalTable.minDirtySlotReadOnlyBuffer, (uint8)i );
+                mTableDirty = true;
+            }
+        }
+#endif
     }
     //-------------------------------------------------------------------------
     void VulkanRenderSystem::reinitialise()

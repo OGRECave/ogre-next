@@ -123,6 +123,7 @@ namespace Ogre
         // to create some anyway for different reasons
         ConstBufferPacked *mDummyBuffer;
         TexBufferPacked *mDummyTexBuffer;
+        VkBufferView mDummyTexBufferView;
         VkImageView mDummyTextureView;
         VkSampler mDummySampler;
 
@@ -198,6 +199,9 @@ namespace Ogre
 
         /// Removes the view from the emulated bindings, which would otherwise keep it dangling
         void _notifyTextureViewDestroyed( VkImageView view );
+
+        /// Same for a VkBufferView of a TexBufferPacked (or ReadOnlyBufferPacked emulated as one)
+        void _notifyBufferViewDestroyed( VkBufferView view );
 
         void reinitialise() override;
 
