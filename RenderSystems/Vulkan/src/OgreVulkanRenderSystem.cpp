@@ -1136,6 +1136,10 @@ namespace Ogre
         mDummyTexBufferView = texBufferView;
         for( size_t i = 0u; i < NUM_BIND_TEX_BUFFERS; ++i )
             mGlobalTable.texBuffers[i] = texBufferView;
+#ifdef OGRE_VK_WORKAROUND_ADRENO_6xx_READONLY_IS_TBUFFER
+        for( size_t i = 0u; i < NUM_BIND_READONLY_BUFFERS; ++i )
+            mGlobalTable.readOnlyBuffers2[i] = texBufferView;
+#endif
 
         for( size_t i = 0u; i < NUM_BIND_TEXTURES; ++i )
         {
