@@ -1299,6 +1299,9 @@ namespace Ogre
                 const uint32 swapchainIdx = mWindowsPendingSwap[windowIdx]->_swapBuffers( semaphore );
                 mVaoManager->notifyPresentationWaitSemaphoreSubmitted( semaphore, swapchainIdx );
             }
+
+            // The VaoManager owns them now: forget them before anything below can throw
+            mGpuSignalSemaphForCurrCmdBuff.clear();
         }
 
         if( submissionType >= SubmissionType::NewFrameIdx )
@@ -1315,8 +1318,6 @@ namespace Ogre
             for( size_t windowIdx = 0u; windowIdx < numWindowsPendingSwap; ++windowIdx )
                 mWindowsPendingSwap[windowIdx]->acquireNextSwapchain();
             mWindowsPendingSwap.clear();
-
-            mGpuSignalSemaphForCurrCmdBuff.clear();
         }
     }
 }  // namespace Ogre
