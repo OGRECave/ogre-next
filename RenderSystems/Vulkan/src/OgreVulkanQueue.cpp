@@ -105,6 +105,25 @@ namespace Ogre
                 vkDestroySemaphore( mDevice, sem, 0 );
             mGpuSignalSemaphForCurrCmdBuff.clear();
 
+            // Drop a submission that a throw (e.g. device lost) left half built, or the first
+            // submit on a re-created device would pass handles of this one. The wait semaphores
+            // are owned by the VaoManager.
+            if( mCurrentFence )
+            {
+                vkDestroyFence( mDevice, mCurrentFence, 0 );
+                // Still acquired: keep the entry so that releaseFence() finds it, but never
+                // recycle the destroyed handle
+                if( mCurrentFenceRefCount > 0u )
+                    mRefCountedFences[mCurrentFence] = RefCountedFence( mCurrentFenceRefCount );
+                mCurrentFence = 0;
+            }
+            mCurrentFenceRefCount = 0u;
+            mPendingCmds.clear();
+            mCurrentCmdBuffer = 0;
+            mGpuWaitSemaphForCurrCmdBuff.clear();
+            mGpuWaitFlags.clear();
+            mEncoderState = EncoderClosed;
+
             mDevice = 0;
         }
     }
