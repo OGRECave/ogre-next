@@ -222,13 +222,12 @@ namespace Ogre
     //-----------------------------------------------------------------------------------
     void TextureGpuManager::destroyAll()
     {
-        mMutex.lock();
+        ScopedLock lock( mMutex );
         abortAllRequests();
         destroyAllStagingBuffers();
         destroyAllAsyncTextureTicket();
         destroyAllTextures();
         destroyAllPools();
-        mMutex.unlock();
     }
     //-----------------------------------------------------------------------------------
     void TextureGpuManager::abortAllRequests()
@@ -2353,8 +2352,21 @@ namespace Ogre
         std::sort( mStreamingData.availableStagingTex.begin(), mStreamingData.availableStagingTex.end(),
                    OrderByStagingTexture );
 
-        fulfillUsageStats();
-        fulfillMinimumBudget();
+        try
+        {
+            fulfillUsageStats();
+            fulfillMinimumBudget();
+        }
+        catch( ... )
+        {
+            // Give back the staging textures picked so far: destroyAllStagingBuffers only
+            // knows availableStagingTex
+            mStreamingData.availableStagingTex.insert( mStreamingData.availableStagingTex.end(),
+                                                       mTmpAvailableStagingTex.begin(),
+                                                       mTmpAvailableStagingTex.end() );
+            mTmpAvailableStagingTex.clear();
+            throw;
+        }
 
         {
             // The textures that are left are wasting memory, thus can be removed.
@@ -3525,7 +3537,16 @@ namespace Ogre
                 mainData.usedStagingTex.swap( workerData.usedStagingTex );
                 if( mStreamingData.workerThreadRan )
                 {
-                    fullfillBudget();
+                    try
+                    {
+                        fullfillBudget();
+                    }
+                    catch( ... )
+                    {
+                        // The caller may catch it (e.g. device lost) and keep going
+                        mMutex.unlock();
+                        throw;
+                    }
                     mStreamingData.workerThreadRan = false;
                 }
 

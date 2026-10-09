@@ -308,11 +308,10 @@ namespace Ogre
         else
         {
             // device lost handling, preserve dehydrated textures shells
-            mMutex.lock();
+            ScopedLock lock( mMutex );
             abortAllRequests();
             destroyAllStagingBuffers();
             destroyAllPools();
-            mMutex.unlock();
         }
 
         for( size_t i = TextureTypes::Type3D; i >= 1u; --i )
