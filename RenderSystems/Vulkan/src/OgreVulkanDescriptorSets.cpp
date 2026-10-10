@@ -126,6 +126,8 @@ namespace Ogre
             mTextures.reserve( 2 * realNumTextures );
             mTextures.resize( realNumTextures );
             mTextures.appendPOD( mTextures.begin(), mTextures.end() );
+            // reserve() above may have reallocated
+            mWriteDescSet.pImageInfo = mTextures.begin();
             mWriteDescSetHazardous.pImageInfo = mTextures.begin() + realNumTextures;
             mTextures[realNumTextures + hazardousTexIdx].imageView = textureManager->getBlankTextureView(
                 descSet.mTextures[hazardousTexIdx]->getInternalTextureType() );
