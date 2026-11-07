@@ -203,6 +203,9 @@ namespace Ogre
         /// Same for a VkBufferView of a TexBufferPacked (or ReadOnlyBufferPacked emulated as one)
         void _notifyBufferViewDestroyed( VkBufferView view );
 
+        /// Same for a VkBuffer, in the const, params and read-only buffer slots
+        void _notifyBufferDestroyed( VkBuffer buffer );
+
         void reinitialise() override;
 
         Window *_initialise( bool autoCreateWindow,

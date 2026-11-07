@@ -450,6 +450,8 @@ namespace Ogre
                                  vbo.sizeBytes );
                 mUsedHeapMemory[memTypes[vbo.vkMemoryTypeIdx].heapIndex] -= vbo.sizeBytes;
 
+                mDevice->mRenderSystem->_notifyBufferDestroyed( vbo.vkBuffer );
+
                 vkDestroyBuffer( mDevice->mDevice, vbo.vkBuffer, 0 );
                 vkFreeMemory( mDevice->mDevice, vbo.vboName, 0 );
 

@@ -1220,6 +1220,67 @@ namespace Ogre
 #endif
     }
     //-------------------------------------------------------------------------
+    void VulkanRenderSystem::_notifyBufferDestroyed( VkBuffer buffer )
+    {
+        // No dummy to reset to: shutdown or device loss, the tables get reset on re-creation
+        if( buffer == 0 || !mDummyBuffer )
+            return;
+
+        OGRE_ASSERT_HIGH( dynamic_cast<VulkanConstBufferPacked *>( mDummyBuffer ) );
+        VulkanConstBufferPacked *constBuffer = static_cast<VulkanConstBufferPacked *>( mDummyBuffer );
+
+        VkDescriptorBufferInfo dummyBufferInfo;
+        constBuffer->getBufferInfo( dummyBufferInfo );
+        if( buffer == dummyBufferInfo.buffer )
+            return;
+
+        // Same slots as resetAllBindings()
+        for( size_t i = 0u; i < NumShaderTypes + 1u; ++i )
+        {
+            if( mGlobalTable.paramsBuffer[i].buffer == buffer )
+            {
+                mGlobalTable.paramsBuffer[i] = dummyBufferInfo;
+                mGlobalTable.dirtyParamsBuffer = true;
+                mTableDirty = true;
+            }
+            if( mComputeTable.paramsBuffer[i].buffer == buffer )
+            {
+                mComputeTable.paramsBuffer[i] = dummyBufferInfo;
+                mComputeTable.dirtyParamsBuffer = true;
+                mComputeTableDirty = true;
+            }
+        }
+
+        for( size_t i = 0u; i < NUM_BIND_CONST_BUFFERS; ++i )
+        {
+            if( mGlobalTable.constBuffers[i].buffer == buffer )
+            {
+                mGlobalTable.constBuffers[i] = dummyBufferInfo;
+                mGlobalTable.minDirtySlotConst =
+                    std::min<uint8>( mGlobalTable.minDirtySlotConst, (uint8)i );
+                mTableDirty = true;
+            }
+            if( mComputeTable.constBuffers[i].buffer == buffer )
+            {
+                mComputeTable.constBuffers[i] = dummyBufferInfo;
+                mComputeTable.minDirtySlotConst =
+                    std::min<uint8>( mComputeTable.minDirtySlotConst, (uint8)i );
+                mComputeTableDirty = true;
+            }
+        }
+
+        for( size_t i = 0u; i < NUM_BIND_READONLY_BUFFERS; ++i )
+        {
+            if( mGlobalTable.readOnlyBuffers[i].buffer == buffer )
+            {
+                mGlobalTable.readOnlyBuffers[i] = dummyBufferInfo;
+                mGlobalTable.minDirtySlotReadOnlyBuffer =
+                    std::min<uint8>( mGlobalTable.minDirtySlotReadOnlyBuffer, (uint8)i );
+                mTableDirty = true;
+            }
+        }
+    }
+    //-------------------------------------------------------------------------
     void VulkanRenderSystem::reinitialise()
     {
         this->shutdown();
