@@ -3291,13 +3291,26 @@ namespace Ogre
                     const size_t basePropNameSize = propName.size();
 
                     uint32 shadowMapTexIdx = 0u;
+                    const size_t numShadowMapTexDefs = shadowNodeDef->getNumShadowTextureDefinitions();
 
                     for( size_t i = 0; i < numShadowMapLights; ++i )
                     {
                         // Skip inactive lights (e.g. no directional lights are available
                         // and there's a shadow map that only accepts dir lights)
-                        while( !shadowNode->isShadowMapIdxActive( shadowMapTexIdx ) )
+                        while( shadowMapTexIdx < numShadowMapTexDefs &&
+                               !shadowNode->isShadowMapIdxActive( shadowMapTexIdx ) )
+                        {
                             ++shadowMapTexIdx;
+                        }
+
+                        if( shadowMapTexIdx >= numShadowMapTexDefs )
+                        {
+                            // Fewer active shadow maps than expected
+                            numShadowMapLights = i;
+                            setProperty( kNoTid, HlmsBaseProp::NumShadowMapLights,
+                                         static_cast<int32>( numShadowMapLights ) );
+                            break;
+                        }
 
                         const Ogre::ShadowTextureDefinition *shadowTexDef =
                             shadowNodeDef->getShadowTextureDefinition( shadowMapTexIdx );

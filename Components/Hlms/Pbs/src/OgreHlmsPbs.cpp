@@ -2262,12 +2262,20 @@ namespace Ogre
             const TextureGpuVec &contiguousShadowMapTex =
                 shadowNode ? shadowNode->getContiguousShadowMapTex() : c_emptyTextureContainer;
 
+            const size_t numShadowMapTexDefs =
+                shadowNode ? shadowNode->getDefinition()->getNumShadowTextureDefinitions() : 0u;
+
             for( size_t i = 0u; i < numShadowMapLights; ++i )
             {
                 // Skip inactive lights (e.g. no directional lights are available
                 // and there's a shadow map that only accepts dir lights)
-                while( !shadowNode->isShadowMapIdxActive( shadowMapTexIdx ) )
+                while( shadowMapTexIdx < numShadowMapTexDefs &&
+                       !shadowNode->isShadowMapIdxActive( shadowMapTexIdx ) )
+                {
                     ++shadowMapTexIdx;
+                }
+                // preparePassHashBase capped NumShadowMapLights to the active shadow maps
+                OGRE_ASSERT_LOW( shadowMapTexIdx < numShadowMapTexDefs );
 
                 // mat4 shadowRcv[numShadowMapLights].texViewProj
                 Matrix4 viewProjTex = shadowNode->getViewProjectionMatrix( shadowMapTexIdx );

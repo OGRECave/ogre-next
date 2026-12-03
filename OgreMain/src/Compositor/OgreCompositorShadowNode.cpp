@@ -724,7 +724,7 @@ namespace Ogre
         }
         else
         {
-            return true;
+            return false;
         }
     }
     //-----------------------------------------------------------------------------------
@@ -825,9 +825,9 @@ namespace Ogre
 
         if( shadowMapIdx < mShadowMapCastingLights.size() )
         {
-            if( mDefinition->mShadowMapTexDefinitions[shadowMapIdx].shadowMapTechnique ==
-                    SHADOWMAP_PSSM &&
-                isShadowMapIdxActive( shadowMapIdx ) )
+            if( isShadowMapIdxActive( shadowMapIdx ) &&
+                mDefinition->mShadowMapTexDefinitions[shadowMapIdx].shadowMapTechnique ==
+                    SHADOWMAP_PSSM )
             {
                 assert( dynamic_cast<PSSMShadowCameraSetup *>(
                     mShadowMapCameras[shadowMapIdx].shadowCameraSetup.get() ) );
@@ -847,9 +847,9 @@ namespace Ogre
 
         if( shadowMapIdx < mShadowMapCastingLights.size() )
         {
-            if( mDefinition->mShadowMapTexDefinitions[shadowMapIdx].shadowMapTechnique ==
-                    SHADOWMAP_PSSM &&
-                isShadowMapIdxActive( shadowMapIdx ) )
+            if( isShadowMapIdxActive( shadowMapIdx ) &&
+                mDefinition->mShadowMapTexDefinitions[shadowMapIdx].shadowMapTechnique ==
+                    SHADOWMAP_PSSM )
             {
                 assert( dynamic_cast<PSSMShadowCameraSetup *>(
                     mShadowMapCameras[shadowMapIdx].shadowCameraSetup.get() ) );
@@ -869,9 +869,9 @@ namespace Ogre
 
         if( shadowMapIdx < mShadowMapCastingLights.size() )
         {
-            if( mDefinition->mShadowMapTexDefinitions[shadowMapIdx].shadowMapTechnique ==
-                    SHADOWMAP_PSSM &&
-                isShadowMapIdxActive( shadowMapIdx ) )
+            if( isShadowMapIdxActive( shadowMapIdx ) &&
+                mDefinition->mShadowMapTexDefinitions[shadowMapIdx].shadowMapTechnique ==
+                    SHADOWMAP_PSSM )
             {
                 assert( dynamic_cast<PSSMShadowCameraSetup *>(
                     mShadowMapCameras[shadowMapIdx].shadowCameraSetup.get() ) );
