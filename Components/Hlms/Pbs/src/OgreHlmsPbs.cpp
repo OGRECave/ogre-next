@@ -1534,9 +1534,14 @@ namespace Ogre
 
             for( size_t i = 0u; i < maxActiveActors; ++i )
             {
-                barrierSolver.resolveTransition(
-                    resourceTransitions, mPlanarReflections->getTexture( (uint8)i ),
-                    ResourceLayout::Texture, ResourceAccess::Read, 1u << PixelShader );
+                // Null when there are fewer active actors than the maximum
+                TextureGpu *texture = mPlanarReflections->getTexture( (uint8)i );
+                if( texture )
+                {
+                    barrierSolver.resolveTransition( resourceTransitions, texture,
+                                                     ResourceLayout::Texture, ResourceAccess::Read,
+                                                     1u << PixelShader );
+                }
             }
         }
 #endif
@@ -3720,9 +3725,13 @@ namespace Ogre
             {
                 const uint8 activeActorIdx = queuedRenderable.renderable->mCustomParameter & 0x7F;
                 TextureGpu *planarReflTex = mPlanarReflections->getTexture( activeActorIdx );
-                *commandBuffer->addCommand<CbTexture>() = CbTexture(
-                    uint16( mPlanarReflectionSlotIdx ), planarReflTex, mPlanarReflectionsSamplerblock );
-                mLastBoundPlanarReflection = queuedRenderable.renderable->mCustomParameter;
+                if( planarReflTex )
+                {
+                    *commandBuffer->addCommand<CbTexture>() =
+                        CbTexture( uint16( mPlanarReflectionSlotIdx ), planarReflTex,
+                                   mPlanarReflectionsSamplerblock );
+                    mLastBoundPlanarReflection = queuedRenderable.renderable->mCustomParameter;
+                }
             }
 #endif
             if( datablock->mTexturesDescSet != mLastDescTexture )
