@@ -126,7 +126,7 @@ Public Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Locking helper. </p>
-<p>Guaranteed unlocking even in case of exception. </p>
+<p>Guaranteed unlocking even in case of exception. </p><dl class="section remark"><dt>Remarks</dt><dd>The destructor never throws: an exception from unlocking there (e.g. the device was lost) is logged. Call <a class="el" href="#abbb10eb66176e02e88c872330e780991">unlock()</a> explicitly to get it. </dd></dl>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a1f8f03dc8fdbb576e739a6153a7b1e5d" name="a1f8f03dc8fdbb576e739a6153a7b1e5d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1f8f03dc8fdbb576e739a6153a7b1e5d">&#9670;&#160;</a></span>HardwareBufferLockGuard() <span class="overload">[1/5]</span></h2>
@@ -308,9 +308,6 @@ template&lt;typename T&gt; </div>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">Ogre::v1::HardwareBufferLockGuard::~HardwareBufferLockGuard </td>
@@ -319,14 +316,7 @@ template&lt;typename T&gt; </div>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
-
-<p class="reference">References <a class="el" href="#abbb10eb66176e02e88c872330e780991">unlock()</a>.</p>
 
 </div>
 </div>
@@ -504,9 +494,9 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a528d3e7f46e5d1b72afb0bcfd904afc9">pBuf</a>, and <a class="el" href="#a1ffc945b815de23ef9910753aa316f85">pData</a>.</p>
+<p class="reference">References <a class="el" href="#a528d3e7f46e5d1b72afb0bcfd904afc9">pBuf</a>, <a class="el" href="#a1ffc945b815de23ef9910753aa316f85">pData</a>, and <a class="el" href="class_ogre_1_1v1_1_1_hardware_buffer.html#a7aae1bd20c8cbf01d73de735fb046635">Ogre::v1::HardwareBuffer::unlock()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a23d5c5aa9ee4187a41d8e9c7e8490489">~HardwareBufferLockGuard()</a>, <a class="el" href="#ab07f6e0c8362b3c487043177f42ed792">lock()</a>, <a class="el" href="#a00823bfb4c23cdd19b630748d4a3cccb">lock()</a>, and <a class="el" href="struct_ogre_1_1_vertices_remap_info.html#a56d6a14ebf2bd2dde0a81f191e7449c7">Ogre::VerticesRemapInfo::performIndexDataRemap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ab07f6e0c8362b3c487043177f42ed792">lock()</a>, <a class="el" href="#a00823bfb4c23cdd19b630748d4a3cccb">lock()</a>, and <a class="el" href="struct_ogre_1_1_vertices_remap_info.html#a56d6a14ebf2bd2dde0a81f191e7449c7">Ogre::VerticesRemapInfo::performIndexDataRemap()</a>.</p>
 
 </div>
 </div>
