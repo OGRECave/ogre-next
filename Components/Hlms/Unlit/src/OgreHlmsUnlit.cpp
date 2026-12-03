@@ -647,13 +647,14 @@ namespace Ogre
                 setProperty( kNoTid, UnlitProperty::ExponentialShadowMaps, mEsmK );
 
             const CompositorPass *pass = sceneManager->getCurrentCompositorPass();
-            if( pass )
+            if( pass && shadowNode )
             {
                 const Light *light =
                     shadowNode->getLightAssociatedWith( pass->getDefinition()->mShadowMapIdx );
-                if( light->getType() == Light::LT_DIRECTIONAL )
+                // light is null when the shadow map is inactive
+                if( light && light->getType() == Light::LT_DIRECTIONAL )
                     setProperty( kNoTid, HlmsBaseProp::ShadowCasterDirectional, 1 );
-                else if( light->getType() == Light::LT_POINT )
+                else if( light && light->getType() == Light::LT_POINT )
                     setProperty( kNoTid, HlmsBaseProp::ShadowCasterPoint, 1 );
             }
         }

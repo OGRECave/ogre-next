@@ -3711,13 +3711,14 @@ namespace Ogre
         {
             setProperty( kNoTid, HlmsBaseProp::ShadowCaster, 1 );
 
-            if( pass )
+            if( pass && shadowNode )
             {
                 const uint32 shadowMapIdx = pass->getDefinition()->mShadowMapIdx;
                 const Light *light = shadowNode->getLightAssociatedWith( shadowMapIdx );
-                if( light->getType() == Light::LT_DIRECTIONAL )
+                // light is null when the shadow map is inactive
+                if( light && light->getType() == Light::LT_DIRECTIONAL )
                     setProperty( kNoTid, HlmsBaseProp::ShadowCasterDirectional, 1 );
-                else if( light->getType() == Light::LT_POINT )
+                else if( light && light->getType() == Light::LT_POINT )
                     setProperty( kNoTid, HlmsBaseProp::ShadowCasterPoint, 1 );
             }
 
