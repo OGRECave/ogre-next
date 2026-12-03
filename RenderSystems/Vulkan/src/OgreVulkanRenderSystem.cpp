@@ -1499,6 +1499,12 @@ namespace Ogre
     //---------------------------------------------------------------------
     bool VulkanRenderSystem::isDeviceLost() { return mDevice && mDevice->isDeviceLost(); }
     //-------------------------------------------------------------------------
+    void VulkanRenderSystem::simulateDeviceLost()
+    {
+        if( mDevice )
+            checkVkResult( mDevice, VK_ERROR_DEVICE_LOST, "VulkanRenderSystem::simulateDeviceLost" );
+    }
+    //-------------------------------------------------------------------------
     bool VulkanRenderSystem::validateDevice( bool forceDeviceElection )
     {
         if( mDevice == nullptr || mDevice->mIsExternal || mInstance->mVkInstanceIsExternal )

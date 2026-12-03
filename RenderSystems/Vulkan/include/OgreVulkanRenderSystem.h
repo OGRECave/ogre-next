@@ -158,6 +158,7 @@ namespace Ogre
         const FastArray<VulkanPhysicalDevice> &getVulkanPhysicalDevices() const;
         const VulkanPhysicalDevice &getActiveVulkanPhysicalDevice() const { return mActiveDevice; }
         bool isDeviceLost() override;
+        void simulateDeviceLost() override;
         bool validateDevice( bool forceDeviceElection = false ) override;
         void handleDeviceLost();
 

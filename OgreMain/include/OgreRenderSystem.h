@@ -300,6 +300,11 @@ namespace Ogre
          */
         virtual bool isDeviceLost() { return false; }
 
+        /** For testing device lost handling: reports the device as lost, as a 3D API call
+            would, including the RenderingAPIException. Only implemented by Vulkan.
+         */
+        virtual void simulateDeviceLost() {}
+
         /** Checks if device was lost and recreates it with all depended resources.
             Optionally elects best physical device even if current device was not lost.
             Without forceDeviceElection param this function is pretty lightweight
