@@ -227,6 +227,7 @@ namespace Ogre
         void              reinitialise() override;
         void              shutdown() override;
         bool              isDeviceLost() override;
+        void              simulateDeviceLost() override;
         bool              validateDevice( bool forceDeviceElection = false ) override;
         void              handleDeviceLost();
         void              setShadingType( ShadeOptions so );

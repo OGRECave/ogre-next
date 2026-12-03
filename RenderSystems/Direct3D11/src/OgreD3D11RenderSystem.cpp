@@ -1832,6 +1832,15 @@ namespace Ogre
     //---------------------------------------------------------------------
     bool D3D11RenderSystem::isDeviceLost() { return !mDevice.isNull() && mDevice.IsDeviceLost(); }
     //---------------------------------------------------------------------
+    void D3D11RenderSystem::simulateDeviceLost()
+    {
+        if( mDevice.isNull() )
+            return;
+        mDevice.SimulateDeviceLost();
+        mDevice.throwIfFailed( DXGI_ERROR_DEVICE_REMOVED, "Simulated device lost",
+                               "D3D11RenderSystem::simulateDeviceLost" );
+    }
+    //---------------------------------------------------------------------
     bool D3D11RenderSystem::validateDevice( bool forceDeviceElection )
     {
         if( mDevice.isNull() )

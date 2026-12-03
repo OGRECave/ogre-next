@@ -42,6 +42,7 @@ namespace Ogre
         ComPtr<ID3D11ClassLinkage>   mClassLinkage;
         ComPtr<ID3D11InfoQueue>      mInfoQueue;
         LARGE_INTEGER                mDriverVersion;
+        bool                         mSimulatedDeviceLost;
         ComPtr<IDXGIFactoryN>        mDXGIFactory;
         ComPtr<IDXGIFactory2>        mDXGIFactory2;
 #if OGRE_D3D11_PROFILING || OGRE_DEBUG_MODE >= OGRE_DEBUG_MEDIUM
@@ -57,6 +58,7 @@ namespace Ogre
         void ReleaseAll();
         void TransferOwnership( ComPtr<ID3D11Device> &device );
         bool IsDeviceLost();
+        void SimulateDeviceLost() { mSimulatedDeviceLost = true; }
 
         bool                  isNull() { return !mD3D11Device; }
         ID3D11DeviceN        *get() { return mD3D11Device.Get(); }

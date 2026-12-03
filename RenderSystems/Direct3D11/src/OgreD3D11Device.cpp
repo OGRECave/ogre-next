@@ -40,12 +40,14 @@ namespace Ogre
     D3D11Device::eExceptionsErrorLevel D3D11Device::mExceptionsErrorLevel =
         D3D11Device::D3D_NO_EXCEPTION;
     //---------------------------------------------------------------------
-    D3D11Device::D3D11Device() { mDriverVersion.QuadPart = 0; }
+    D3D11Device::D3D11Device() : mSimulatedDeviceLost( false ) { mDriverVersion.QuadPart = 0; }
     //---------------------------------------------------------------------
     D3D11Device::~D3D11Device() { ReleaseAll(); }
     //---------------------------------------------------------------------
     void D3D11Device::ReleaseAll()
     {
+        mSimulatedDeviceLost = false;
+
         // Clear state
         if( mImmediateContext )
         {
@@ -403,6 +405,8 @@ namespace Ogre
     //---------------------------------------------------------------------
     bool D3D11Device::IsDeviceLost()
     {
+        if( mSimulatedDeviceLost )
+            return true;
         HRESULT hr = mD3D11Device->GetDeviceRemovedReason();
         if( FAILED( hr ) )
             return true;

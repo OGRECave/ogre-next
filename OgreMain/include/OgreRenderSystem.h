@@ -301,7 +301,7 @@ namespace Ogre
         virtual bool isDeviceLost() { return false; }
 
         /** For testing device lost handling: reports the device as lost, as a 3D API call
-            would, including the RenderingAPIException. Only implemented by Vulkan.
+            would, including the RenderingAPIException. Only implemented by Vulkan and D3D11.
          */
         virtual void simulateDeviceLost() {}
 
