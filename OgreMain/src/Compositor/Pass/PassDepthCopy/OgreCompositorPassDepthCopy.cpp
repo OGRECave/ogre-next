@@ -105,6 +105,15 @@ namespace Ogre
         {
             TextureBox srcBox = srcChannel->getEmptyBox( mipLevel );
             TextureBox dstBox = dstChannel->getEmptyBox( mipLevel );
+            if( mDefinition->mShadowMapIdx != ~0u && !mDefinition->mShadowMapFullViewport )
+            {
+                // Copy into the shadow map's region of the atlas
+                const CompositorPassDef::ViewportRect &vp = mDefinition->mVpRect[0];
+                dstBox.x += static_cast<uint32>( roundf( float( dstBox.width ) * vp.mVpLeft ) );
+                dstBox.y += static_cast<uint32>( roundf( float( dstBox.height ) * vp.mVpTop ) );
+                dstBox.width = static_cast<uint32>( roundf( float( dstBox.width ) * vp.mVpWidth ) );
+                dstBox.height = static_cast<uint32>( roundf( float( dstBox.height ) * vp.mVpHeight ) );
+            }
             srcChannel->copyTo( dstChannel, dstBox, mipLevel, srcBox, mipLevel, false, mode, mode );
             mode = CopyEncTransitionMode::Auto;
         }
