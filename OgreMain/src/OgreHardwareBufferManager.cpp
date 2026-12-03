@@ -538,5 +538,23 @@ namespace Ogre
         //-----------------------------------------------------------------------------
         //-----------------------------------------------------------------------------
         HardwareBuffer::~HardwareBuffer() {}
+        //-----------------------------------------------------------------------------
+        HardwareBufferLockGuard::~HardwareBufferLockGuard()
+        {
+            try
+            {
+                unlock();
+            }
+            catch( Exception &e )
+            {
+                LogManager::getSingleton().logMessage(
+                    "HardwareBufferLockGuard: unlock failed: " + e.getFullDescription(), LML_CRITICAL );
+            }
+            catch( ... )
+            {
+                LogManager::getSingleton().logMessage( "HardwareBufferLockGuard: unlock failed",
+                                                       LML_CRITICAL );
+            }
+        }
     }  // namespace v1
 }  // namespace Ogre

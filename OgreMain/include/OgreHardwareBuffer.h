@@ -356,8 +356,12 @@ namespace Ogre
             virtual void *getRenderSystemData() { return 0; }
         };
 
-        /** Locking helper. Guaranteed unlocking even in case of exception. */
-        struct HardwareBufferLockGuard
+        /** Locking helper. Guaranteed unlocking even in case of exception.
+        @remarks
+            The destructor never throws: an exception from unlocking there (e.g. the device was
+            lost) is logged. Call unlock() explicitly to get it.
+        */
+        struct _OgreExport HardwareBufferLockGuard
         {
             HardwareBufferLockGuard() : pBuf( 0 ), pData( 0 ) {}
 
@@ -393,15 +397,17 @@ namespace Ogre
                 lock( p.get(), offset, length, options );
             }
 
-            ~HardwareBufferLockGuard() { unlock(); }
+            ~HardwareBufferLockGuard();
 
             void unlock()
             {
                 if( pBuf )
                 {
-                    pBuf->unlock();
+                    // Forget it first, so that a throwing unlock is not retried by the destructor
+                    HardwareBuffer *buf = pBuf;
                     pBuf = 0;
                     pData = 0;
+                    buf->unlock();
                 }
             }
 
