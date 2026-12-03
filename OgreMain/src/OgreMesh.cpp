@@ -2350,7 +2350,8 @@ namespace Ogre
                                ->getSizeInBytes();
                 }
 
-                if( sharedVertexData[VpNormal] != sharedVertexData[VpShadow] )
+                if( sharedVertexData[VpShadow] &&
+                    sharedVertexData[VpNormal] != sharedVertexData[VpShadow] )
                 {
                     for( i = 0; i < sharedVertexData[VpShadow]->vertexBufferBinding->getBufferCount();
                          ++i )
@@ -2375,7 +2376,8 @@ namespace Ogre
                                    ->getSizeInBytes();
                     }
 
-                    if( submesh->vertexData[VpNormal] != submesh->vertexData[VpShadow] )
+                    if( submesh->vertexData[VpShadow] &&
+                        submesh->vertexData[VpNormal] != submesh->vertexData[VpShadow] )
                     {
                         for( i = 0;
                              i < submesh->vertexData[VpShadow]->vertexBufferBinding->getBufferCount();
@@ -2392,7 +2394,8 @@ namespace Ogre
                     // Index data
                     ret += submesh->indexData[VpNormal]->indexBuffer->getSizeInBytes();
 
-                    if( submesh->indexData[VpNormal] != submesh->indexData[VpShadow] )
+                    if( submesh->indexData[VpShadow] &&
+                        submesh->indexData[VpNormal] != submesh->indexData[VpShadow] )
                         ret += submesh->indexData[VpShadow]->indexBuffer->getSizeInBytes();
                 }
             }
