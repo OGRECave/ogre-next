@@ -3685,6 +3685,20 @@ namespace Ogre
         for( int i = 1; i < mrtCount; ++i )
             blendStates[i] = blendStates[0];
 
+        // Blending support is optional for some formats (e.g. 32-bit float ones)
+        for( size_t i = 0u; i < mrtCount; ++i )
+        {
+            const PixelFormatGpu pixelFormat = newPso->pass.colourFormat[i];
+            if( blendStates[i].blendEnable && pixelFormat != PFG_NULL )
+            {
+                VkFormatProperties props;
+                vkGetPhysicalDeviceFormatProperties( mDevice->mPhysicalDevice,
+                                                     VulkanMappings::get( pixelFormat ), &props );
+                if( !( props.optimalTilingFeatures & VK_FORMAT_FEATURE_COLOR_ATTACHMENT_BLEND_BIT ) )
+                    blendStates[i].blendEnable = false;
+            }
+        }
+
         blendStateCi.pAttachments = blendStates;
 
         // Having viewport hardcoded into PSO is crazy.
