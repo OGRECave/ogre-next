@@ -1,5 +1,9 @@
 var NAVTREEINDEX132 =
 {
+"struct_ogre_1_1_vertex_element_semantic_full.html#a12e6fc6f9f2324065570e9675b497256":[8,0,0,979,0],
+"struct_ogre_1_1_vertex_element_semantic_full.html#a2be91d0fed7910a261f0806f6a240eae":[7,0,0,1009,1],
+"struct_ogre_1_1_vertex_element_semantic_full.html#a2be91d0fed7910a261f0806f6a240eae":[8,0,0,979,1],
+"struct_ogre_1_1_vertex_element_semantic_full.html#a9df8ddc132335591264710250fe70ef8":[7,0,0,1009,2],
 "struct_ogre_1_1_vertex_element_semantic_full.html#a9df8ddc132335591264710250fe70ef8":[8,0,0,979,2],
 "struct_ogre_1_1_vertices_remap_info.html":[7,0,0,1012],
 "struct_ogre_1_1_vertices_remap_info.html":[8,0,0,982],
@@ -245,9 +249,5 @@ var NAVTREEINDEX132 =
 "struct_ogre_1_1_vulkan_device.html":[8,0,0,1011],
 "struct_ogre_1_1_vulkan_device.html#a0369aa624f9b0d76521077b89699f49f":[7,0,0,1041,15],
 "struct_ogre_1_1_vulkan_device.html#a0369aa624f9b0d76521077b89699f49f":[8,0,0,1011,15],
-"struct_ogre_1_1_vulkan_device.html#a0c5f0db9b1549898cba45c34800b3ef0":[7,0,0,1041,38],
-"struct_ogre_1_1_vulkan_device.html#a0c5f0db9b1549898cba45c34800b3ef0":[8,0,0,1011,38],
-"struct_ogre_1_1_vulkan_device.html#a166e81608d5d85d33c457a6f0696dd52":[7,0,0,1041,36],
-"struct_ogre_1_1_vulkan_device.html#a166e81608d5d85d33c457a6f0696dd52":[8,0,0,1011,36],
-"struct_ogre_1_1_vulkan_device.html#a168c0d0ca21a2e3df6fa7abbfa594a5d":[7,0,0,1041,8]
+"struct_ogre_1_1_vulkan_device.html#a0c5f0db9b1549898cba45c34800b3ef0":[7,0,0,1041,38]
 };

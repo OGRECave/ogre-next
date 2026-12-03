@@ -1,5 +1,9 @@
 var NAVTREEINDEX134 =
 {
+"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html":[7,0,0,1078,2],
+"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html":[8,0,0,1048,2],
+"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#a2deadab609ac85b7b1ba1f5b5b99bd9c":[7,0,0,1078,2,5],
+"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#a2deadab609ac85b7b1ba1f5b5b99bd9c":[8,0,0,1048,2,5],
 "struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#a792516386c3fece87ed2fedcfcb0138e":[7,0,0,1078,2,2],
 "struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#a792516386c3fece87ed2fedcfcb0138e":[8,0,0,1048,2,2],
 "struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#a9034a6c247bbd23f2f8134643d5adcbc":[7,0,0,1078,2,6],
@@ -245,9 +249,5 @@ var NAVTREEINDEX134 =
 "struct_ogre_1_1v1_1_1_vertex_bone_assignment__s.html#a0b75671027d6663490eb35375c3bab9c":[8,0,0,2,130,2],
 "struct_ogre_1_1v1_1_1_vertex_bone_assignment__s.html#a734e6e3f60de59f1d571b6114151ac03":[7,0,0,30,130,0],
 "struct_ogre_1_1v1_1_1_vertex_bone_assignment__s.html#a734e6e3f60de59f1d571b6114151ac03":[8,0,0,2,130,0],
-"struct_ogre_1_1v1_1_1_vertex_bone_assignment__s.html#adcdaf180a49362ed22c542d5d7a3457e":[7,0,0,30,130,1],
-"struct_ogre_1_1v1_1_1_vertex_bone_assignment__s.html#adcdaf180a49362ed22c542d5d7a3457e":[8,0,0,2,130,1],
-"struct_ogre_1_1v1_1_1_vertex_data_1_1_hardware_animation_data.html":[6,2,9,32,0],
-"struct_ogre_1_1v1_1_1_vertex_data_1_1_hardware_animation_data.html#a6df454c6ed629dc29b9ee4f432ca374f":[6,2,9,32,0,1],
-"struct_ogre_1_1v1_1_1_vertex_data_1_1_hardware_animation_data.html#aba0d016df68e191b4a18a62e9505517d":[6,2,9,32,0,0]
+"struct_ogre_1_1v1_1_1_vertex_bone_assignment__s.html#adcdaf180a49362ed22c542d5d7a3457e":[7,0,0,30,130,1]
 };

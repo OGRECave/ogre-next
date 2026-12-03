@@ -121,6 +121,7 @@ var class_ogre_1_1_d3_d11_render_system =
     [ "setSubroutine", "class_ogre_1_1_d3_d11_render_system.html#a833eb12f8569b566e4148d738926879d", null ],
     [ "setSubroutine", "class_ogre_1_1_d3_d11_render_system.html#ae43c5a6f784108d84e046812ba534a2f", null ],
     [ "shutdown", "class_ogre_1_1_d3_d11_render_system.html#a9f58f1a7611f76a278b8f91bb7b7d897", null ],
+    [ "simulateDeviceLost", "class_ogre_1_1_d3_d11_render_system.html#ad93d074155b60a6b33b555f9b3073256", null ],
     [ "unregisterThread", "class_ogre_1_1_d3_d11_render_system.html#ad200bf1fb2a807c66b8531d85a70b368", null ],
     [ "validateConfigOptions", "class_ogre_1_1_d3_d11_render_system.html#a3d7e0738522b0144613a690f5ff118f8", null ],
     [ "validateDevice", "class_ogre_1_1_d3_d11_render_system.html#aef0108b035ba4efa9a5ba004966c4a91", null ],

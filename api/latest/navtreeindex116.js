@@ -1,5 +1,9 @@
 var NAVTREEINDEX116 =
 {
+"hlms.html#HlmsTextureManagerAutomaticBatching":[4,1,1,8,0],
+"hlms.html#HlmsTextureManagerAutomaticBatchingAutoParams":[4,1,1,8,0,1],
+"hlms.html#HlmsTextureManagerAutomaticBatchingLoadingTwice":[4,1,1,8,0,2],
+"hlms.html#HlmsTextureManagerAutomaticBatchingTextureTypes":[4,1,1,8,0,0],
 "hlms.html#HlmsTextureManagerTexturePacks":[4,1,1,8,1],
 "hlms.html#HlmsTextureManagerWatchOutMemory":[4,1,1,8,2],
 "hlms.html#HlmsTextureManagerWatchOutMemoryConsiderations":[4,1,1,8,2,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX116 =
 "namespace_ogre.html#a3d9f5c00761ed1ff7885a805d82f942c":[7,0,0,1122],
 "namespace_ogre.html#a3eb75c921356f9d97d3362299dc6a9ea":[7,0,0,1131],
 "namespace_ogre.html#a4050eee6ae16a1d6c97d826854b1ed32":[7,0,0,1172],
-"namespace_ogre.html#a4304981347643708ee9a7ba8884e5758":[7,0,0,1287],
-"namespace_ogre.html#a43278e35ec4d27a6f37928aa78eded36":[7,0,0,1217],
-"namespace_ogre.html#a439278da9ec600ca236ce06ce5007657":[7,0,0,1414],
-"namespace_ogre.html#a447e51d7625af79716667cebcfa6da57":[7,0,0,1344],
-"namespace_ogre.html#a447e51d7625af79716667cebcfa6da57a67ac0d57b0c790c17be7e64f989989f3":[7,0,0,1344,1]
+"namespace_ogre.html#a4304981347643708ee9a7ba8884e5758":[7,0,0,1287]
 };

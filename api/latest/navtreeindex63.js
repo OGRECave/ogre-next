@@ -1,5 +1,9 @@
 var NAVTREEINDEX63 =
 {
+"class_ogre_1_1_particle_affector2.html":[8,0,0,712],
+"class_ogre_1_1_particle_affector2.html#a4d1b8c1e5e7c52b06986a2f582bde0f0":[7,0,0,742,3],
+"class_ogre_1_1_particle_affector2.html#a4d1b8c1e5e7c52b06986a2f582bde0f0":[8,0,0,712,3],
+"class_ogre_1_1_particle_affector2.html#a4fc35e161a9c06440e0b35e0941cb2f8":[7,0,0,742,5],
 "class_ogre_1_1_particle_affector2.html#a4fc35e161a9c06440e0b35e0941cb2f8":[8,0,0,712,5],
 "class_ogre_1_1_particle_affector2.html#a58d74f1f723a5cecb80678be87033c3b":[7,0,0,742,4],
 "class_ogre_1_1_particle_affector2.html#a58d74f1f723a5cecb80678be87033c3b":[8,0,0,712,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX63 =
 "class_ogre_1_1_particle_system_1_1_cmd_cull.html":[6,2,1,44,0],
 "class_ogre_1_1_particle_system_1_1_cmd_cull.html#a1517b270b6193ed53f996e3d67c4c899":[6,2,1,44,0,0],
 "class_ogre_1_1_particle_system_1_1_cmd_cull.html#acd3d4c1a94f060be9ed197ffd46755ad":[6,2,1,44,0,1],
-"class_ogre_1_1_particle_system_1_1_cmd_emitted_emitter_quota.html":[6,2,1,44,1],
-"class_ogre_1_1_particle_system_1_1_cmd_emitted_emitter_quota.html#a794c4ffe94437725b18647f3b39aaf28":[6,2,1,44,1,1],
-"class_ogre_1_1_particle_system_1_1_cmd_emitted_emitter_quota.html#a896bf07b6dfbdd70b72e061bb64189dd":[6,2,1,44,1,0],
-"class_ogre_1_1_particle_system_1_1_cmd_height.html":[6,2,1,44,2],
-"class_ogre_1_1_particle_system_1_1_cmd_height.html#a383a22e355f181dc3fb08a18cb457b2d":[6,2,1,44,2,1]
+"class_ogre_1_1_particle_system_1_1_cmd_emitted_emitter_quota.html":[6,2,1,44,1]
 };

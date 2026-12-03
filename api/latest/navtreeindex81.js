@@ -1,5 +1,9 @@
 var NAVTREEINDEX81 =
 {
+"class_ogre_1_1_technique.html#a7f58112618978a38cb9396936a54586a":[6,2,5,19,72],
+"class_ogre_1_1_technique.html#a8220d069967117f15e63a236e221c6a2":[6,2,5,19,27],
+"class_ogre_1_1_technique.html#a87bae44184a980abc5c1fad546781c22":[6,2,5,19,28],
+"class_ogre_1_1_technique.html#a9268992ba6f7d7d71ca290a8d5b44426":[6,2,5,19,16],
 "class_ogre_1_1_technique.html#a98091dbc9cb06b40138458537c36e3ed":[6,2,5,19,3],
 "class_ogre_1_1_technique.html#a9e5d7120bf501c5796bb461ec16ca22d":[6,2,5,19,65],
 "class_ogre_1_1_technique.html#a9f0174c665ecc384105b81d3c10493fb":[6,2,5,19,45],
@@ -245,9 +249,5 @@ var NAVTREEINDEX81 =
 "class_ogre_1_1_texture_gpu.html#a714b2b71f5443736c7c0ac2a97753c02":[6,2,10,127,32],
 "class_ogre_1_1_texture_gpu.html#a721a122155347df2d22d18041dd5ace8":[6,2,10,127,34],
 "class_ogre_1_1_texture_gpu.html#a7345e4a1d69f94657945067273376684":[6,2,10,127,14],
-"class_ogre_1_1_texture_gpu.html#a73d480691663c93439835ff7d11f7739":[6,2,10,127,78],
-"class_ogre_1_1_texture_gpu.html#a78bd23c2116dc08afcaa8dc1b8d2384e":[6,2,10,127,89],
-"class_ogre_1_1_texture_gpu.html#a85f9670da9031ec138caf8b3e910b37e":[6,2,10,127,19],
-"class_ogre_1_1_texture_gpu.html#a88776112af1b31c69566c2d1b6217d64":[6,2,10,127,45],
-"class_ogre_1_1_texture_gpu.html#a8915b3073eaf7d90db8d44def65c8749":[6,2,10,127,64]
+"class_ogre_1_1_texture_gpu.html#a73d480691663c93439835ff7d11f7739":[6,2,10,127,78]
 };

@@ -287,6 +287,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ae43c5a6f784108d84e046812ba534a2f" id="r_ae43c5a6f784108d84e046812ba534a2f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae43c5a6f784108d84e046812ba534a2f">setSubroutine</a> (<a class="el" href="group___resources.html#gad08e89fa63e81d061ea9e2f37664976e">GpuProgramType</a> gptype, size_t slotIndex, const <a class="el" href="namespace_ogre.html#af73bbdc8bed8a3e6fcd56bb8fa188c45">String</a> &amp;subroutineName)</td></tr>
 <tr class="memitem:a9f58f1a7611f76a278b8f91bb7b7d897" id="r_a9f58f1a7611f76a278b8f91bb7b7d897"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9f58f1a7611f76a278b8f91bb7b7d897">shutdown</a> () override</td></tr>
 <tr class="memdesc:a9f58f1a7611f76a278b8f91bb7b7d897"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shutdown the renderer and cleanup resources.  <br /></td></tr>
+<tr class="memitem:ad93d074155b60a6b33b555f9b3073256" id="r_ad93d074155b60a6b33b555f9b3073256"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad93d074155b60a6b33b555f9b3073256">simulateDeviceLost</a> () override</td></tr>
+<tr class="memdesc:ad93d074155b60a6b33b555f9b3073256"><td class="mdescLeft">&#160;</td><td class="mdescRight">For testing device lost handling: reports the device as lost, as a 3D API call would, including the <a class="el" href="class_ogre_1_1_rendering_a_p_i_exception.html">RenderingAPIException</a>.  <br /></td></tr>
 <tr class="memitem:ad200bf1fb2a807c66b8531d85a70b368" id="r_ad200bf1fb2a807c66b8531d85a70b368"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad200bf1fb2a807c66b8531d85a70b368">unregisterThread</a> () override</td></tr>
 <tr class="memdesc:ad200bf1fb2a807c66b8531d85a70b368"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unregister an additional thread which may make calls to rendersystem-related objects.  <br /></td></tr>
 <tr class="memitem:a3d7e0738522b0144613a690f5ff118f8" id="r_a3d7e0738522b0144613a690f5ff118f8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespace_ogre.html#af73bbdc8bed8a3e6fcd56bb8fa188c45">String</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d7e0738522b0144613a690f5ff118f8">validateConfigOptions</a> () override</td></tr>
@@ -454,8 +456,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a2d0de2f7b75ffb2d4048534ebe90bb73 inherit pub_methods_class_ogre_1_1_render_system"><td class="mdescLeft">&#160;</td><td class="mdescRight">In Direct3D11, UAV &amp; RenderTargets share the same slots.  <br /></td></tr>
 <tr class="memitem:a01c339f6e89d82b526fb7725424a4263 inherit pub_methods_class_ogre_1_1_render_system" id="r_a01c339f6e89d82b526fb7725424a4263"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_ogre_1_1_render_system.html#a01c339f6e89d82b526fb7725424a4263">setWBufferEnabled</a> (bool enabled)</td></tr>
 <tr class="memdesc:a01c339f6e89d82b526fb7725424a4263 inherit pub_methods_class_ogre_1_1_render_system"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets whether or not W-buffers are enabled if they are available for this renderer.  <br /></td></tr>
-<tr class="memitem:a88f90b1f2c5ec236b321b9b1eba68c60 inherit pub_methods_class_ogre_1_1_render_system" id="r_a88f90b1f2c5ec236b321b9b1eba68c60"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_ogre_1_1_render_system.html#a88f90b1f2c5ec236b321b9b1eba68c60">simulateDeviceLost</a> ()</td></tr>
-<tr class="memdesc:a88f90b1f2c5ec236b321b9b1eba68c60 inherit pub_methods_class_ogre_1_1_render_system"><td class="mdescLeft">&#160;</td><td class="mdescRight">For testing device lost handling: reports the device as lost, as a 3D API call would, including the <a class="el" href="class_ogre_1_1_rendering_a_p_i_exception.html">RenderingAPIException</a>.  <br /></td></tr>
 <tr class="memitem:afe7705e26f10dccebf2e6db0b3d6859e inherit pub_methods_class_ogre_1_1_render_system" id="r_afe7705e26f10dccebf2e6db0b3d6859e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_ogre_1_1_render_system.html#afe7705e26f10dccebf2e6db0b3d6859e">startGpuDebuggerFrameCapture</a> (<a class="el" href="class_ogre_1_1_window.html">Window</a> *window)</td></tr>
 <tr class="memdesc:afe7705e26f10dccebf2e6db0b3d6859e inherit pub_methods_class_ogre_1_1_render_system"><td class="mdescLeft">&#160;</td><td class="mdescRight">Programmatically performs a GPU capture when attached to a GPU debugger like RenderDoc or Metal Graphics Debugger.  <br /></td></tr>
 <tr class="memitem:a0d8af43ee8a36aac5f48c82d914ed10f inherit pub_methods_class_ogre_1_1_render_system" id="r_a0d8af43ee8a36aac5f48c82d914ed10f"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_ogre_1_1_render_system.html#a0d8af43ee8a36aac5f48c82d914ed10f">supportsMultithreadedShaderCompilation</a> () const</td></tr>
@@ -4263,6 +4263,36 @@ Once this init sequence is completed the threads are independent but this startu
 <p>Shutdown the renderer and cleanup resources. </p>
 
 <p>Reimplemented from <a class="el" href="class_ogre_1_1_render_system.html#a46a77118396fb950d34f0124b4e6e4a2">Ogre::RenderSystem</a>.</p>
+
+</div>
+</div>
+<a id="ad93d074155b60a6b33b555f9b3073256" name="ad93d074155b60a6b33b555f9b3073256"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad93d074155b60a6b33b555f9b3073256">&#9670;&#160;</a></span>simulateDeviceLost()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Ogre::D3D11RenderSystem::simulateDeviceLost </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>For testing device lost handling: reports the device as lost, as a 3D API call would, including the <a class="el" href="class_ogre_1_1_rendering_a_p_i_exception.html">RenderingAPIException</a>. </p>
+<p>Only implemented by Vulkan and D3D11. </p>
+
+<p>Reimplemented from <a class="el" href="class_ogre_1_1_render_system.html#a88f90b1f2c5ec236b321b9b1eba68c60">Ogre::RenderSystem</a>.</p>
 
 </div>
 </div>

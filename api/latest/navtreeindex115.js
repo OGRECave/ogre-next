@@ -1,5 +1,9 @@
 var NAVTREEINDEX115 =
 {
+"group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7aebcbd40961005d03633650880f6716ca":[6,2,9,46,64],
+"group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7aec6de082b73a8d76a9e5c7522bf99c86":[6,2,9,46,67],
+"group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7aedc680ed5b99636dd91aeeab936829ec":[6,2,9,46,60],
+"group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7aee26b76a540923853ae3e72d8cfc9c35":[6,2,9,46,80],
 "group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7aee2c79b850493fd5422cbdf94f1e03e2":[6,2,9,46,58],
 "group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7af1c1a5e1b7cace4ddf03970b5f51c955":[6,2,9,46,47],
 "group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7af367d0e24c5f16cccd3d0dc06da7b80b":[6,2,9,46,20],
@@ -245,9 +249,5 @@ var NAVTREEINDEX115 =
 "hlms.html#HlmsRuntimeRenderingFillBuffersFor":[4,1,1,6,1],
 "hlms.html#HlmsRuntimeRenderingPreparePassHash":[4,1,1,6,0],
 "hlms.html#HlmsTemplates":[4,1,1,3],
-"hlms.html#HlmsTextureManager":[4,1,1,8],
-"hlms.html#HlmsTextureManagerAutomaticBatching":[4,1,1,8,0],
-"hlms.html#HlmsTextureManagerAutomaticBatchingAutoParams":[4,1,1,8,0,1],
-"hlms.html#HlmsTextureManagerAutomaticBatchingLoadingTwice":[4,1,1,8,0,2],
-"hlms.html#HlmsTextureManagerAutomaticBatchingTextureTypes":[4,1,1,8,0,0]
+"hlms.html#HlmsTextureManager":[4,1,1,8]
 };
