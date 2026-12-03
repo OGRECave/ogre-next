@@ -30,6 +30,11 @@ THE SOFTWARE.
 
 #import <SpriteKit/SpriteKit.h>
 
+// visionOS has no UIScreen
+#if defined( __has_builtin ) && __has_builtin( __is_target_os ) && __is_target_os( xros )
+#    define OGRE_METAL_VIEW_NO_UISCREEN
+#endif
+
 @implementation OgreMetalView
 {
 }
@@ -45,14 +50,23 @@ THE SOFTWARE.
     self.backgroundColor = nil;
     self.scaleToNative = true;
     self.nativeScaleFactor = 1.0;
+#ifdef OGRE_METAL_VIEW_NO_UISCREEN
+    self.layer.contentsScale =
+        self.window.traitCollection ? self.window.traitCollection.displayScale : 2.0;
+#else
     self.layer.contentsScale = [[UIScreen mainScreen] scale];
+#endif
     self.presentationTime = -1.0;
 }
 
 - (void)didMoveToWindow
 {
     if( self.scaleToNative )
+#ifdef OGRE_METAL_VIEW_NO_UISCREEN
+        [super setContentScaleFactor:self.window.traitCollection.displayScale * self.nativeScaleFactor];
+#else
         [super setContentScaleFactor:self.window.screen.nativeScale * self.nativeScaleFactor];
+#endif
     _layerSizeDidUpdate = YES;
 }
 
