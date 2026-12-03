@@ -1,5 +1,11 @@
 var NAVTREEINDEX106 =
 {
+"class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_colour.html#aa9d9d8aa38dc0a1153f165db1c65f1bb":[6,2,8,13,3,0],
+"class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_colour.html#ab79aa80e3c258027deef900f6a1612f9":[6,2,8,13,3,1],
+"class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_colour_bottom.html":[6,2,8,13,4],
+"class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_colour_bottom.html#a4c74954bacbea146f13a72f510317e51":[6,2,8,13,4,0],
+"class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_colour_bottom.html#ac8d13210b8d8ced05554c7237e4b253a":[6,2,8,13,4,1],
+"class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_colour_top.html":[6,2,8,13,5],
 "class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_colour_top.html#a50cda3bb813f16b82e507fa21b09ed84":[6,2,8,13,5,1],
 "class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_colour_top.html#a9c78a0970f486992960cb99dc0d40c22":[6,2,8,13,5,0],
 "class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_font_name.html":[6,2,8,13,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX106 =
 "class_ogre_1_1v1_1_1_vulkan_hardware_index_buffer.html#a509b52af75435794c3471667cf1863f0":[8,0,0,2,142,9],
 "class_ogre_1_1v1_1_1_vulkan_hardware_index_buffer.html#a5999ca8de78848004e63577316cd0cb4":[7,0,0,30,142,1],
 "class_ogre_1_1v1_1_1_vulkan_hardware_index_buffer.html#a5999ca8de78848004e63577316cd0cb4":[8,0,0,2,142,1],
-"class_ogre_1_1v1_1_1_vulkan_hardware_index_buffer.html#a65710504e8794e01cdd9f36e242ee066":[7,0,0,30,142,7],
-"class_ogre_1_1v1_1_1_vulkan_hardware_index_buffer.html#a65710504e8794e01cdd9f36e242ee066":[8,0,0,2,142,7],
-"class_ogre_1_1v1_1_1_vulkan_hardware_index_buffer.html#a8413517058cab17c8e9fffcdc00bf121":[7,0,0,30,142,3],
-"class_ogre_1_1v1_1_1_vulkan_hardware_index_buffer.html#a8413517058cab17c8e9fffcdc00bf121":[8,0,0,2,142,3],
-"class_ogre_1_1v1_1_1_vulkan_hardware_index_buffer.html#a89d5c658c1c9d30044c321c1ff72d512":[7,0,0,30,142,4],
-"class_ogre_1_1v1_1_1_vulkan_hardware_index_buffer.html#a89d5c658c1c9d30044c321c1ff72d512":[8,0,0,2,142,4],
-"class_ogre_1_1v1_1_1_vulkan_hardware_index_buffer.html#a8b5c0a90bc3bbc8344ecbd49e5638802":[7,0,0,30,142,0]
+"class_ogre_1_1v1_1_1_vulkan_hardware_index_buffer.html#a65710504e8794e01cdd9f36e242ee066":[7,0,0,30,142,7]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX99 =
 {
+"class_ogre_1_1v1_1_1_g_l3_plus_hardware_vertex_buffer.html#a0ec9e727c2cf6bf5f3d178c0bf052133":[8,0,0,2,42,6],
+"class_ogre_1_1v1_1_1_g_l3_plus_hardware_vertex_buffer.html#a69e365895c0651006d26b2582a956452":[7,0,0,30,42,2],
+"class_ogre_1_1v1_1_1_g_l3_plus_hardware_vertex_buffer.html#a69e365895c0651006d26b2582a956452":[8,0,0,2,42,2],
+"class_ogre_1_1v1_1_1_g_l3_plus_hardware_vertex_buffer.html#ac744a9a13fe38a8b491961ed8bd95220":[7,0,0,30,42,4],
+"class_ogre_1_1v1_1_1_g_l3_plus_hardware_vertex_buffer.html#ac744a9a13fe38a8b491961ed8bd95220":[8,0,0,2,42,4],
+"class_ogre_1_1v1_1_1_g_l3_plus_hardware_vertex_buffer.html#accf66f335c5f7931d3b6b3ec7d6c0335":[7,0,0,30,42,0],
 "class_ogre_1_1v1_1_1_g_l3_plus_hardware_vertex_buffer.html#accf66f335c5f7931d3b6b3ec7d6c0335":[8,0,0,2,42,0],
 "class_ogre_1_1v1_1_1_g_l3_plus_hardware_vertex_buffer.html#ad50dc9d0e16e77f087fa4cfde3961201":[7,0,0,30,42,1],
 "class_ogre_1_1v1_1_1_g_l3_plus_hardware_vertex_buffer.html#ad50dc9d0e16e77f087fa4cfde3961201":[8,0,0,2,42,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX99 =
 "class_ogre_1_1v1_1_1_g_l_e_s2_texture_buffer.html#ab0da329ab045e01a43563e561294e6c4":[8,0,0,2,58,7],
 "class_ogre_1_1v1_1_1_g_l_e_s2_texture_buffer.html#ae7a9245fba8062c2b72ec7073f830ceb":[7,0,0,30,58,8],
 "class_ogre_1_1v1_1_1_g_l_e_s2_texture_buffer.html#ae7a9245fba8062c2b72ec7073f830ceb":[8,0,0,2,58,8],
-"class_ogre_1_1v1_1_1_hardware_buffer.html":[6,2,9,18],
-"class_ogre_1_1v1_1_1_hardware_buffer.html#a0d0b9dbd4c1ca2df4eb5e624becb919a":[6,2,9,18,9],
-"class_ogre_1_1v1_1_1_hardware_buffer.html#a15616b1645a8d88b0824b77a3cca3a78":[6,2,9,18,13],
-"class_ogre_1_1v1_1_1_hardware_buffer.html#a19c89711b1b819388d454bedee62efda":[6,2,9,18,15],
-"class_ogre_1_1v1_1_1_hardware_buffer.html#a314b2ab29cf9e062c31eebd0a672010d":[6,2,9,18,7],
-"class_ogre_1_1v1_1_1_hardware_buffer.html#a31666db1708eb234e02e0c2cf4c7973b":[6,2,9,18,14],
-"class_ogre_1_1v1_1_1_hardware_buffer.html#a3837948c43534b79d30ded9b902b2010":[6,2,9,18,2]
+"class_ogre_1_1v1_1_1_hardware_buffer.html":[6,2,9,18]
 };

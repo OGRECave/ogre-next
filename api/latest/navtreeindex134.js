@@ -1,5 +1,11 @@
 var NAVTREEINDEX134 =
 {
+"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#a9034a6c247bbd23f2f8134643d5adcbc":[8,0,0,1048,2,6],
+"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#aa094cdff22fddd6409685c4912541d0b":[7,0,0,1078,2,3],
+"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#aa094cdff22fddd6409685c4912541d0b":[8,0,0,1048,2,3],
+"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#aed7f3aafdbb007c1eb140fbbef513b19":[7,0,0,1078,2,1],
+"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#aed7f3aafdbb007c1eb140fbbef513b19":[8,0,0,1048,2,1],
+"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#aee6e98995ca7e619e155ddab43c76836":[7,0,0,1078,2,0],
 "struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#aee6e98995ca7e619e155ddab43c76836":[8,0,0,1048,2,0],
 "struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#af62260941da14b3bdd2c224c5874c278":[7,0,0,1078,2,4],
 "struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#af62260941da14b3bdd2c224c5874c278":[8,0,0,1048,2,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX134 =
 "struct_ogre_1_1v1_1_1_vertex_data_1_1_hardware_animation_data.html#aba0d016df68e191b4a18a62e9505517d":[6,2,9,32,0,0],
 "struct_ogre_1_1v1_1_1_vertex_data_1_1_read_requests.html":[6,2,9,32,1],
 "struct_ogre_1_1v1_1_1_vertex_data_1_1_read_requests.html#a141c8322a3ee33351cfb4a96dfe459fc":[6,2,9,32,1,5],
-"struct_ogre_1_1v1_1_1_vertex_data_1_1_read_requests.html#a28d1670c90585fdea378a745e667ea61":[6,2,9,32,1,1],
-"struct_ogre_1_1v1_1_1_vertex_data_1_1_read_requests.html#a41c888a01022a7ad7c0bb5a285a1e9a3":[6,2,9,32,1,4],
-"struct_ogre_1_1v1_1_1_vertex_data_1_1_read_requests.html#a82aaf1c352018fe02f86d8c097006592":[6,2,9,32,1,3],
-"struct_ogre_1_1v1_1_1_vertex_data_1_1_read_requests.html#aa8287997dd4b37c0d23bbef72637a310":[6,2,9,32,1,0],
-"struct_ogre_1_1v1_1_1_vertex_data_1_1_read_requests.html#adcc8e172180de5a0a3023f81aa1f902a":[6,2,9,32,1,2],
-"struct_ogre_1_1v1_1_1_vertex_pose_key_frame_1_1_pose_ref.html":[6,2,0,32,0],
-"struct_ogre_1_1v1_1_1_vertex_pose_key_frame_1_1_pose_ref.html#a6d1a2d339faf5006d287ff9672b6de76":[6,2,0,32,0,1]
+"struct_ogre_1_1v1_1_1_vertex_data_1_1_read_requests.html#a28d1670c90585fdea378a745e667ea61":[6,2,9,32,1,1]
 };

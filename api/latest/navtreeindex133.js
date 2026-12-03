@@ -1,5 +1,11 @@
 var NAVTREEINDEX133 =
 {
+"struct_ogre_1_1_vulkan_device.html#a2902bcababab0c18faa8cdeee21e284c":[7,0,0,1041,29],
+"struct_ogre_1_1_vulkan_device.html#a2902bcababab0c18faa8cdeee21e284c":[8,0,0,1011,29],
+"struct_ogre_1_1_vulkan_device.html#a3fca8e0da8c1f51138f975f83fde3c6e":[7,0,0,1041,28],
+"struct_ogre_1_1_vulkan_device.html#a3fca8e0da8c1f51138f975f83fde3c6e":[8,0,0,1011,28],
+"struct_ogre_1_1_vulkan_device.html#a41b96fdf17d1bd57d73f0037aaebfe04":[7,0,0,1041,33],
+"struct_ogre_1_1_vulkan_device.html#a41b96fdf17d1bd57d73f0037aaebfe04":[8,0,0,1011,33],
 "struct_ogre_1_1_vulkan_device.html#a48075b233c7028b12edf7ecb7aac0f82":[7,0,0,1041,32],
 "struct_ogre_1_1_vulkan_device.html#a48075b233c7028b12edf7ecb7aac0f82":[8,0,0,1011,32],
 "struct_ogre_1_1_vulkan_device.html#a4abeb2705259c215a6a19b45e1ea309d":[7,0,0,1041,34],
@@ -243,11 +249,5 @@ var NAVTREEINDEX133 =
 "struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#a2deadab609ac85b7b1ba1f5b5b99bd9c":[8,0,0,1048,2,5],
 "struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#a792516386c3fece87ed2fedcfcb0138e":[7,0,0,1078,2,2],
 "struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#a792516386c3fece87ed2fedcfcb0138e":[8,0,0,1048,2,2],
-"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#a9034a6c247bbd23f2f8134643d5adcbc":[7,0,0,1078,2,6],
-"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#a9034a6c247bbd23f2f8134643d5adcbc":[8,0,0,1048,2,6],
-"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#aa094cdff22fddd6409685c4912541d0b":[7,0,0,1078,2,3],
-"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#aa094cdff22fddd6409685c4912541d0b":[8,0,0,1048,2,3],
-"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#aed7f3aafdbb007c1eb140fbbef513b19":[7,0,0,1078,2,1],
-"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#aed7f3aafdbb007c1eb140fbbef513b19":[8,0,0,1048,2,1],
-"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#aee6e98995ca7e619e155ddab43c76836":[7,0,0,1078,2,0]
+"struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html#a9034a6c247bbd23f2f8134643d5adcbc":[7,0,0,1078,2,6]
 };

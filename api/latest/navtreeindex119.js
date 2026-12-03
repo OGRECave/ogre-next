@@ -1,5 +1,11 @@
 var NAVTREEINDEX119 =
 {
+"namespace_ogre_1_1_texture_flags.html#a59b71e36a14465bd82595d6d467e1434aeea1f933ce0dad9bdd94927f4c79c316":[7,0,0,27,0,8],
+"namespace_ogre_1_1_texture_flags.html#a59b71e36a14465bd82595d6d467e1434af278cc1c74768c6066988b8755ffe332":[7,0,0,27,0,9],
+"namespace_ogre_1_1_texture_flags.html#a59b71e36a14465bd82595d6d467e1434af3d439b1fb1b1aedfbea2c633da4e2b1":[7,0,0,27,0,10],
+"namespace_ogre_1_1_texture_flags.html#a59b71e36a14465bd82595d6d467e1434af47a81e993767e84b31d42bcbe27be16":[7,0,0,27,0,2],
+"namespace_ogre_1_1_texture_source_type.html":[6,2,10,14],
+"namespace_ogre_1_1_texture_source_type.html#a487889f4cfc926c4eaaf01e2f4e68c5a":[7,0,0,28,0],
 "namespace_ogre_1_1_texture_source_type.html#a487889f4cfc926c4eaaf01e2f4e68c5aa4aae1ed01eda1f2f2e4cd3289d0f3fe6":[7,0,0,28,0,1],
 "namespace_ogre_1_1_texture_source_type.html#a487889f4cfc926c4eaaf01e2f4e68c5aa602ee38ea2347d313beab4dabced99fb":[7,0,0,28,0,2],
 "namespace_ogre_1_1_texture_source_type.html#a487889f4cfc926c4eaaf01e2f4e68c5aa7f41ae26cc31fbe71845cb824ab98f41":[7,0,0,28,0,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX119 =
 "struct_ogre_1_1_async_texture_ticket_1_1_delayed_download.html#a4a518ea490d52400652696b27e216ee3":[7,0,0,73,0,1],
 "struct_ogre_1_1_async_texture_ticket_1_1_delayed_download.html#a4a518ea490d52400652696b27e216ee3":[8,0,0,43,0,1],
 "struct_ogre_1_1_async_texture_ticket_1_1_delayed_download.html#a6fb38a428f558016cb2bb7f015555637":[7,0,0,73,0,2],
-"struct_ogre_1_1_async_texture_ticket_1_1_delayed_download.html#a6fb38a428f558016cb2bb7f015555637":[8,0,0,43,0,2],
-"struct_ogre_1_1_async_texture_ticket_1_1_delayed_download.html#a8b6c3669335c7003384aa25923dc223c":[7,0,0,73,0,6],
-"struct_ogre_1_1_async_texture_ticket_1_1_delayed_download.html#a8b6c3669335c7003384aa25923dc223c":[8,0,0,43,0,6],
-"struct_ogre_1_1_async_texture_ticket_1_1_delayed_download.html#acc99f9071602df8d44077dba1ceb6bb5":[7,0,0,73,0,3],
-"struct_ogre_1_1_async_texture_ticket_1_1_delayed_download.html#acc99f9071602df8d44077dba1ceb6bb5":[8,0,0,43,0,3],
-"struct_ogre_1_1_atmosphere_npr_1_1_preset.html":[6,0,0,2,0],
-"struct_ogre_1_1_atmosphere_npr_1_1_preset.html#a0c77846085ecabce3da1141d3e164883":[6,0,0,2,0,11]
+"struct_ogre_1_1_async_texture_ticket_1_1_delayed_download.html#a6fb38a428f558016cb2bb7f015555637":[8,0,0,43,0,2]
 };

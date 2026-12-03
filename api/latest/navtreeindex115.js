@@ -1,5 +1,11 @@
 var NAVTREEINDEX115 =
 {
+"group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7af6f7e8732a517446f1008d86e653509b":[6,2,9,46,75],
+"group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7af887fac0adaa3e2f13531b871c0479ba":[6,2,9,46,22],
+"group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7afb800ceea57b5d2a9dcf927104d9cb75":[6,2,9,46,7],
+"group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7afd5201b0746599c0634a64eb7e9481cc":[6,2,9,46,50],
+"group___render_system.html#ggaa9c06899edc6b7aed7bf3b29abe9bb31a414edb1748a8b2bfd8c4699164c46352":[6,2,9,49,1],
+"group___render_system.html#ggaa9c06899edc6b7aed7bf3b29abe9bb31a516f97319ea6e8a02daef9f13c32303c":[6,2,9,49,2],
 "group___render_system.html#ggaa9c06899edc6b7aed7bf3b29abe9bb31a73546a8946a02a34d7958763e0c1034e":[6,2,9,49,0],
 "group___render_system.html#ggaa9c06899edc6b7aed7bf3b29abe9bb31aa296599db57208482d35f5d264d61578":[6,2,9,49,4],
 "group___render_system.html#ggaa9c06899edc6b7aed7bf3b29abe9bb31abcbba9b2c16dc5c57c479dfc486095db":[6,2,9,49,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX115 =
 "hlms.html#HlmsTextureManagerAutomaticBatchingTextureTypes":[4,1,1,8,0,0],
 "hlms.html#HlmsTextureManagerTexturePacks":[4,1,1,8,1],
 "hlms.html#HlmsTextureManagerWatchOutMemory":[4,1,1,8,2],
-"hlms.html#HlmsTextureManagerWatchOutMemoryConsiderations":[4,1,1,8,2,0],
-"hlms.html#HlmsTroubleshooting":[4,1,1,9],
-"hlms.html#HlmsTroubleshootingShadow":[4,1,1,9,0],
-"hlms.html#UsingHlmsImplementation":[4,1,1,7],
-"hlms.html#UsingHlmsImplementationCreatingDatablock":[4,1,1,7,2],
-"hlms.html#UsingHlmsImplementationDeinitilization":[4,1,1,7,1],
-"hlms.html#UsingHlmsImplementationInitialization":[4,1,1,7,0]
+"hlms.html#HlmsTextureManagerWatchOutMemoryConsiderations":[4,1,1,8,2,0]
 };

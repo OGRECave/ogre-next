@@ -145,7 +145,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a0876028f0761f2bae567cdc75dbd3df3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start up the renderer using the settings selected (Or the defaults if none have been selected).  <br /></td></tr>
 <tr class="memitem:a1cba747cc9cfcd0345f7a61b55787ffe" id="r_a1cba747cc9cfcd0345f7a61b55787ffe"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1cba747cc9cfcd0345f7a61b55787ffe">_notifyActiveComputeEnded</a> ()</td></tr>
 <tr class="memitem:a5585cb9807665bc28984b0f62c38cd4d" id="r_a5585cb9807665bc28984b0f62c38cd4d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5585cb9807665bc28984b0f62c38cd4d">_notifyActiveEncoderEnded</a> (bool callEndRenderPassDesc)</td></tr>
+<tr class="memitem:ad4a80339c161e8355cc9fc14c1762bab" id="r_ad4a80339c161e8355cc9fc14c1762bab"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad4a80339c161e8355cc9fc14c1762bab">_notifyBufferDestroyed</a> (VkBuffer buffer)</td></tr>
+<tr class="memdesc:ad4a80339c161e8355cc9fc14c1762bab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same for a VkBuffer, in the const, params and read-only buffer slots.  <br /></td></tr>
+<tr class="memitem:a6c7e0be351e7d391d5070ea993dd0957" id="r_a6c7e0be351e7d391d5070ea993dd0957"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c7e0be351e7d391d5070ea993dd0957">_notifyBufferViewDestroyed</a> (VkBufferView view)</td></tr>
+<tr class="memdesc:a6c7e0be351e7d391d5070ea993dd0957"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same for a VkBufferView of a <a class="el" href="class_ogre_1_1_tex_buffer_packed.html" title="Represents Texture buffers (also known as tbuffers in D3D11).">TexBufferPacked</a> (or <a class="el" href="class_ogre_1_1_read_only_buffer_packed.html" title="Represents the best way to access read-only data.">ReadOnlyBufferPacked</a> emulated as one).  <br /></td></tr>
 <tr class="memitem:ae06a81d2ef6b5afca19f234d3a38b6f2" id="r_ae06a81d2ef6b5afca19f234d3a38b6f2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae06a81d2ef6b5afca19f234d3a38b6f2">_notifyDeviceStalled</a> ()</td></tr>
+<tr class="memitem:acf803762265fa1b1a8a184f0c1638b44" id="r_acf803762265fa1b1a8a184f0c1638b44"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acf803762265fa1b1a8a184f0c1638b44">_notifyTextureViewDestroyed</a> (VkImageView view)</td></tr>
+<tr class="memdesc:acf803762265fa1b1a8a184f0c1638b44"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the view from the emulated bindings, which would otherwise keep it dangling.  <br /></td></tr>
 <tr class="memitem:af90ab9176e9a6f63fbb591b0959329c4" id="r_af90ab9176e9a6f63fbb591b0959329c4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af90ab9176e9a6f63fbb591b0959329c4">_render</a> (const <a class="el" href="struct_ogre_1_1_cb_draw_call_indexed.html">CbDrawCallIndexed</a> *cmd) override</td></tr>
 <tr class="memdesc:af90ab9176e9a6f63fbb591b0959329c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Renders the VAO. Assumes _setVertexArrayObject has already been called.  <br /></td></tr>
 <tr class="memitem:a61f32680d33f3991165d38e7f702e991" id="r_a61f32680d33f3991165d38e7f702e991"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61f32680d33f3991165d38e7f702e991">_render</a> (const <a class="el" href="struct_ogre_1_1_cb_draw_call_strip.html">CbDrawCallStrip</a> *cmd) override</td></tr>
@@ -1400,6 +1406,44 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="ad4a80339c161e8355cc9fc14c1762bab" name="ad4a80339c161e8355cc9fc14c1762bab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad4a80339c161e8355cc9fc14c1762bab">&#9670;&#160;</a></span>_notifyBufferDestroyed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Ogre::VulkanRenderSystem::_notifyBufferDestroyed </td>
+          <td>(</td>
+          <td class="paramtype">VkBuffer</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Same for a VkBuffer, in the const, params and read-only buffer slots. </p>
+
+</div>
+</div>
+<a id="a6c7e0be351e7d391d5070ea993dd0957" name="a6c7e0be351e7d391d5070ea993dd0957"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c7e0be351e7d391d5070ea993dd0957">&#9670;&#160;</a></span>_notifyBufferViewDestroyed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Ogre::VulkanRenderSystem::_notifyBufferViewDestroyed </td>
+          <td>(</td>
+          <td class="paramtype">VkBufferView</td>          <td class="paramname"><span class="paramname"><em>view</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Same for a VkBufferView of a <a class="el" href="class_ogre_1_1_tex_buffer_packed.html" title="Represents Texture buffers (also known as tbuffers in D3D11).">TexBufferPacked</a> (or <a class="el" href="class_ogre_1_1_read_only_buffer_packed.html" title="Represents the best way to access read-only data.">ReadOnlyBufferPacked</a> emulated as one). </p>
+
+</div>
+</div>
 <a id="ae06a81d2ef6b5afca19f234d3a38b6f2" name="ae06a81d2ef6b5afca19f234d3a38b6f2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae06a81d2ef6b5afca19f234d3a38b6f2">&#9670;&#160;</a></span>_notifyDeviceStalled()</h2>
 
@@ -1414,6 +1458,25 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="acf803762265fa1b1a8a184f0c1638b44" name="acf803762265fa1b1a8a184f0c1638b44"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf803762265fa1b1a8a184f0c1638b44">&#9670;&#160;</a></span>_notifyTextureViewDestroyed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Ogre::VulkanRenderSystem::_notifyTextureViewDestroyed </td>
+          <td>(</td>
+          <td class="paramtype">VkImageView</td>          <td class="paramname"><span class="paramname"><em>view</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Removes the view from the emulated bindings, which would otherwise keep it dangling. </p>
 
 </div>
 </div>
