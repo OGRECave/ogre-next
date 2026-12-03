@@ -563,7 +563,7 @@ namespace Ogre
         {
             Light const *light = mShadowMapCastingLights[itor->light].light;
 
-            if( light )
+            if( light && light->isAttached() )
             {
                 Camera *texCamera = itShadowCamera->camera;
 
@@ -896,7 +896,7 @@ namespace Ogre
             mDefinition->mShadowMapTexDefinitions[shadowMapIdx];
 
         float fAutoConstantBiasScale = 1.0f;
-        if( shadowMapDef.autoNormalOffsetBiasScale != 0.0f )
+        if( shadowMapDef.autoNormalOffsetBiasScale != 0.0f && isShadowMapIdxActive( shadowMapIdx ) )
         {
             Light const *light = mShadowMapCastingLights[shadowMapDef.light].light;
             OGRE_ASSERT_HIGH( light && "Can't call this function if isShadowMapIdxActive is false!" );
