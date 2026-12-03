@@ -32,6 +32,7 @@ THE SOFTWARE.
 #include "Vao/OgreVulkanDynamicBuffer.h"
 #include "Vao/OgreVulkanVaoManager.h"
 
+#include "OgreLogManager.h"
 #include "OgreStringConverter.h"
 
 #include "OgreVulkanDevice.h"
@@ -58,7 +59,18 @@ namespace Ogre
     VulkanStagingBuffer::~VulkanStagingBuffer()
     {
         if( !mFences.empty() )
-            wait( mFences.back().fenceName );
+        {
+            try
+            {
+                wait( mFences.back().fenceName );
+            }
+            catch( Exception &e )
+            {
+                // Don't throw from a destructor; on device loss the resources must be freed anyway
+                LogManager::getSingleton().logMessage(
+                    "VulkanStagingBuffer: wait failed: " + e.getFullDescription(), LML_CRITICAL );
+            }
+        }
 
         deleteFences( mFences.begin(), mFences.end() );
 
