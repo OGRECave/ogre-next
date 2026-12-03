@@ -1775,9 +1775,12 @@ namespace Ogre
                         else if( filters & TextureFilter::TypePrepareForNormalMapping )
                             fallbackFormat = PFG_RG8_SNORM;
 
-                        // Continue loading using a fallback
-                        image->loadDynamicImage( mErrorFallbackTexData, 2u, 2u, 1u,
-                                                 texture->getTextureType(), fallbackFormat, false, 1u );
+                        // Continue loading using a fallback. A copy, as filters expect to own it
+                        uint8 *fallbackData = reinterpret_cast<uint8 *>(
+                            OGRE_MALLOC_SIMD( sizeof( mErrorFallbackTexData ), MEMCATEGORY_RESOURCE ) );
+                        memcpy( fallbackData, mErrorFallbackTexData, sizeof( mErrorFallbackTexData ) );
+                        image->loadDynamicImage( fallbackData, 2u, 2u, 1u, texture->getTextureType(),
+                                                 fallbackFormat, true, 1u );
                         autoDeleteImage = true;
                     }
                 }
@@ -2941,9 +2944,12 @@ namespace Ogre
                     else if( loadRequest.filters & TextureFilter::TypePrepareForNormalMapping )
                         fallbackFormat = PFG_RG8_SNORM;
 
-                    // Continue loading using a fallback
-                    img->loadDynamicImage( mErrorFallbackTexData, 2u, 2u, 1u,
-                                           loadRequest.texture->getTextureType(), fallbackFormat, false,
+                    // Continue loading using a fallback. A copy, as filters expect to own it
+                    uint8 *fallbackData = reinterpret_cast<uint8 *>(
+                        OGRE_MALLOC_SIMD( sizeof( mErrorFallbackTexData ), MEMCATEGORY_RESOURCE ) );
+                    memcpy( fallbackData, mErrorFallbackTexData, sizeof( mErrorFallbackTexData ) );
+                    img->loadDynamicImage( fallbackData, 2u, 2u, 1u,
+                                           loadRequest.texture->getTextureType(), fallbackFormat, true,
                                            1u );
                 }
             }
