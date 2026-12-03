@@ -200,6 +200,7 @@ var class_ogre_1_1_render_system =
     [ "setUavStartingSlot", "class_ogre_1_1_render_system.html#a2d0de2f7b75ffb2d4048534ebe90bb73", null ],
     [ "setWBufferEnabled", "class_ogre_1_1_render_system.html#a01c339f6e89d82b526fb7725424a4263", null ],
     [ "shutdown", "class_ogre_1_1_render_system.html#a46a77118396fb950d34f0124b4e6e4a2", null ],
+    [ "simulateDeviceLost", "class_ogre_1_1_render_system.html#a88f90b1f2c5ec236b321b9b1eba68c60", null ],
     [ "startGpuDebuggerFrameCapture", "class_ogre_1_1_render_system.html#afe7705e26f10dccebf2e6db0b3d6859e", null ],
     [ "supportsMultithreadedShaderCompilation", "class_ogre_1_1_render_system.html#a0d8af43ee8a36aac5f48c82d914ed10f", null ],
     [ "unregisterThread", "class_ogre_1_1_render_system.html#a64138779fab3c6b157f2de40c3831e10", null ],

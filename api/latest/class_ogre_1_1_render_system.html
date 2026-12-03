@@ -432,6 +432,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a01c339f6e89d82b526fb7725424a4263"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets whether or not W-buffers are enabled if they are available for this renderer.  <br /></td></tr>
 <tr class="memitem:a46a77118396fb950d34f0124b4e6e4a2" id="r_a46a77118396fb950d34f0124b4e6e4a2"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a46a77118396fb950d34f0124b4e6e4a2">shutdown</a> ()</td></tr>
 <tr class="memdesc:a46a77118396fb950d34f0124b4e6e4a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shutdown the renderer and cleanup resources.  <br /></td></tr>
+<tr class="memitem:a88f90b1f2c5ec236b321b9b1eba68c60" id="r_a88f90b1f2c5ec236b321b9b1eba68c60"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88f90b1f2c5ec236b321b9b1eba68c60">simulateDeviceLost</a> ()</td></tr>
+<tr class="memdesc:a88f90b1f2c5ec236b321b9b1eba68c60"><td class="mdescLeft">&#160;</td><td class="mdescRight">For testing device lost handling: reports the device as lost, as a 3D API call would, including the <a class="el" href="class_ogre_1_1_rendering_a_p_i_exception.html">RenderingAPIException</a>.  <br /></td></tr>
 <tr class="memitem:afe7705e26f10dccebf2e6db0b3d6859e" id="r_afe7705e26f10dccebf2e6db0b3d6859e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe7705e26f10dccebf2e6db0b3d6859e">startGpuDebuggerFrameCapture</a> (<a class="el" href="class_ogre_1_1_window.html">Window</a> *window)</td></tr>
 <tr class="memdesc:afe7705e26f10dccebf2e6db0b3d6859e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Programmatically performs a GPU capture when attached to a GPU debugger like RenderDoc or Metal Graphics Debugger.  <br /></td></tr>
 <tr class="memitem:a0d8af43ee8a36aac5f48c82d914ed10f" id="r_a0d8af43ee8a36aac5f48c82d914ed10f"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0d8af43ee8a36aac5f48c82d914ed10f">supportsMultithreadedShaderCompilation</a> () const</td></tr>
@@ -6491,6 +6493,36 @@ When PSOs are deferred due to this feature, it will be logged. Keep an eye on Og
 <p>Shutdown the renderer and cleanup resources. </p>
 
 <p>Reimplemented in <a class="el" href="class_ogre_1_1_d3_d11_render_system.html#a9f58f1a7611f76a278b8f91bb7b7d897">Ogre::D3D11RenderSystem</a>, <a class="el" href="class_ogre_1_1_g_l3_plus_render_system.html#a59cb2fcaab8f87e8da931a9074fec8b5">Ogre::GL3PlusRenderSystem</a>, <a class="el" href="class_ogre_1_1_g_l_e_s2_render_system.html#a0e1df3a26cdc1416caceefa8db57a9a2">Ogre::GLES2RenderSystem</a>, <a class="el" href="class_ogre_1_1_metal_render_system.html#aafe67099839ff9f49fc3c9e8ad8b8540">Ogre::MetalRenderSystem</a>, <a class="el" href="class_ogre_1_1_n_u_l_l_render_system.html#ac8d9274f83a7ae0461c470bae4805c23">Ogre::NULLRenderSystem</a>, and <a class="el" href="class_ogre_1_1_vulkan_render_system.html#a2c7caf82ac2d6d9ddb335f0ee0effb10">Ogre::VulkanRenderSystem</a>.</p>
+
+</div>
+</div>
+<a id="a88f90b1f2c5ec236b321b9b1eba68c60" name="a88f90b1f2c5ec236b321b9b1eba68c60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88f90b1f2c5ec236b321b9b1eba68c60">&#9670;&#160;</a></span>simulateDeviceLost()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Ogre::RenderSystem::simulateDeviceLost </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>For testing device lost handling: reports the device as lost, as a 3D API call would, including the <a class="el" href="class_ogre_1_1_rendering_a_p_i_exception.html">RenderingAPIException</a>. </p>
+<p>Only implemented by Vulkan. </p>
+
+<p>Reimplemented in <a class="el" href="class_ogre_1_1_vulkan_render_system.html#a8c2e1cab20d5627c24b9d4c16aecab9e">Ogre::VulkanRenderSystem</a>.</p>
 
 </div>
 </div>

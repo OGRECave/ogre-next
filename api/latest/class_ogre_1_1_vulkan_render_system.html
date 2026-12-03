@@ -319,6 +319,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a300e5b9e5f7bfab2d131a04baaed6f4f"><td class="mdescLeft">&#160;</td><td class="mdescRight">ANDROID ONLY: Whether to enable/disable Swappy frame pacing.  <br /></td></tr>
 <tr class="memitem:a2c7caf82ac2d6d9ddb335f0ee0effb10" id="r_a2c7caf82ac2d6d9ddb335f0ee0effb10"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c7caf82ac2d6d9ddb335f0ee0effb10">shutdown</a> () override</td></tr>
 <tr class="memdesc:a2c7caf82ac2d6d9ddb335f0ee0effb10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shutdown the renderer and cleanup resources.  <br /></td></tr>
+<tr class="memitem:a8c2e1cab20d5627c24b9d4c16aecab9e" id="r_a8c2e1cab20d5627c24b9d4c16aecab9e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8c2e1cab20d5627c24b9d4c16aecab9e">simulateDeviceLost</a> () override</td></tr>
+<tr class="memdesc:a8c2e1cab20d5627c24b9d4c16aecab9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">For testing device lost handling: reports the device as lost, as a 3D API call would, including the <a class="el" href="class_ogre_1_1_rendering_a_p_i_exception.html">RenderingAPIException</a>.  <br /></td></tr>
 <tr class="memitem:affa135b4ada8ca1f4afb9a1135235772" id="r_affa135b4ada8ca1f4afb9a1135235772"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#affa135b4ada8ca1f4afb9a1135235772">supportsMultithreadedShaderCompilation</a> () const override</td></tr>
 <tr class="memdesc:affa135b4ada8ca1f4afb9a1135235772"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if <a class="el" href="class_ogre_1_1_render_system.html" title="Defines the functionality of a 3D API.">RenderSystem</a> supports multithreaded shader and PSO compilation.  <br /></td></tr>
 <tr class="memitem:a6cd050d0488813ce414f5a2bb3e99f38" id="r_a6cd050d0488813ce414f5a2bb3e99f38"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6cd050d0488813ce414f5a2bb3e99f38">unregisterThread</a> () override</td></tr>
@@ -4757,6 +4759,36 @@ Once this init sequence is completed the threads are independent but this startu
 <p>Shutdown the renderer and cleanup resources. </p>
 
 <p>Reimplemented from <a class="el" href="class_ogre_1_1_render_system.html#a46a77118396fb950d34f0124b4e6e4a2">Ogre::RenderSystem</a>.</p>
+
+</div>
+</div>
+<a id="a8c2e1cab20d5627c24b9d4c16aecab9e" name="a8c2e1cab20d5627c24b9d4c16aecab9e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c2e1cab20d5627c24b9d4c16aecab9e">&#9670;&#160;</a></span>simulateDeviceLost()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Ogre::VulkanRenderSystem::simulateDeviceLost </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>For testing device lost handling: reports the device as lost, as a 3D API call would, including the <a class="el" href="class_ogre_1_1_rendering_a_p_i_exception.html">RenderingAPIException</a>. </p>
+<p>Only implemented by Vulkan. </p>
+
+<p>Reimplemented from <a class="el" href="class_ogre_1_1_render_system.html#a88f90b1f2c5ec236b321b9b1eba68c60">Ogre::RenderSystem</a>.</p>
 
 </div>
 </div>

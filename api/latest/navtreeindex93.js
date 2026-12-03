@@ -1,5 +1,8 @@
 var NAVTREEINDEX93 =
 {
+"class_ogre_1_1_vulkan_vao_manager.html#a96bb866e33ee675aa532142c05b7c864":[8,0,0,1048,21],
+"class_ogre_1_1_vulkan_vao_manager.html#a9c1168472c2c1b564613933fb1c1b6b5":[7,0,0,1078,13],
+"class_ogre_1_1_vulkan_vao_manager.html#a9c1168472c2c1b564613933fb1c1b6b5":[8,0,0,1048,13],
 "class_ogre_1_1_vulkan_vao_manager.html#a9e35cf192da6357d94b33a75ad94cba6":[7,0,0,1078,20],
 "class_ogre_1_1_vulkan_vao_manager.html#a9e35cf192da6357d94b33a75ad94cba6":[8,0,0,1048,20],
 "class_ogre_1_1_vulkan_vao_manager.html#ab330cf97bef57f8fb7cb8a5488ff13c1":[7,0,0,1078,44],
@@ -246,8 +249,5 @@ var NAVTREEINDEX93 =
 "class_ogre_1_1_vulkan_xcb_window.html#aeac6e0e6d8fbc3cacd62caae6c578294":[8,0,0,1055,6],
 "class_ogre_1_1_vulkan_xcb_window.html#af019873ad8dd8b551edaf2c4e2b322e0":[7,0,0,1085,2],
 "class_ogre_1_1_vulkan_xcb_window.html#af019873ad8dd8b551edaf2c4e2b322e0":[8,0,0,1055,2],
-"class_ogre_1_1_waitable_event.html":[7,0,0,1086],
-"class_ogre_1_1_waitable_event.html":[8,0,0,1056],
-"class_ogre_1_1_waitable_event.html#a1a0392b8ecd2b3cecb4b70f0065993bd":[7,0,0,1086,0],
-"class_ogre_1_1_waitable_event.html#a1a0392b8ecd2b3cecb4b70f0065993bd":[8,0,0,1056,0]
+"class_ogre_1_1_waitable_event.html":[7,0,0,1086]
 };

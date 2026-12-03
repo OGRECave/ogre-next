@@ -140,6 +140,7 @@ var class_ogre_1_1_vulkan_render_system =
     [ "setStencilBufferParams", "class_ogre_1_1_vulkan_render_system.html#a09ef8ec23ef96f72756915dbbf79e381", null ],
     [ "setSwappyFramePacing", "class_ogre_1_1_vulkan_render_system.html#a300e5b9e5f7bfab2d131a04baaed6f4f", null ],
     [ "shutdown", "class_ogre_1_1_vulkan_render_system.html#a2c7caf82ac2d6d9ddb335f0ee0effb10", null ],
+    [ "simulateDeviceLost", "class_ogre_1_1_vulkan_render_system.html#a8c2e1cab20d5627c24b9d4c16aecab9e", null ],
     [ "supportsMultithreadedShaderCompilation", "class_ogre_1_1_vulkan_render_system.html#affa135b4ada8ca1f4afb9a1135235772", null ],
     [ "unregisterThread", "class_ogre_1_1_vulkan_render_system.html#a6cd050d0488813ce414f5a2bb3e99f38", null ],
     [ "validateConfigOptions", "class_ogre_1_1_vulkan_render_system.html#a20202748993a987073131d6b8ea43c6a", null ],

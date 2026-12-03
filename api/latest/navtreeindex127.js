@@ -1,5 +1,8 @@
 var NAVTREEINDEX127 =
 {
+"struct_ogre_1_1_metal_device.html#a954392d24903e403f582fdda1cde0e5b":[7,0,0,653,12],
+"struct_ogre_1_1_metal_device.html#a954392d24903e403f582fdda1cde0e5b":[8,0,0,623,12],
+"struct_ogre_1_1_metal_device.html#a977ba3538b70e46bba80e008301cc508":[7,0,0,653,8],
 "struct_ogre_1_1_metal_device.html#a977ba3538b70e46bba80e008301cc508":[8,0,0,623,8],
 "struct_ogre_1_1_metal_device.html#aade1f7dadda43492cbf793f1c8b1cd05":[7,0,0,653,18],
 "struct_ogre_1_1_metal_device.html#aade1f7dadda43492cbf793f1c8b1cd05":[8,0,0,623,18],
@@ -246,8 +249,5 @@ var NAVTREEINDEX127 =
 "struct_ogre_1_1_pbs_property.html#a80e079b8ffbf30609c0fff422ecfd8d5":[6,0,0,16,30],
 "struct_ogre_1_1_pbs_property.html#a81a8eabdfede3cae33ac297548bd3226":[6,0,0,16,18],
 "struct_ogre_1_1_pbs_property.html#a826ab00bef2581ae9697d4237d236c19":[6,0,0,16,79],
-"struct_ogre_1_1_pbs_property.html#a8535ff2f0757f3bb9f9bec6a974432e8":[6,0,0,16,115],
-"struct_ogre_1_1_pbs_property.html#a87b80c888790f7674f372c528409c734":[6,0,0,16,61],
-"struct_ogre_1_1_pbs_property.html#a89f065107a8a2e2a48ef63892c243492":[6,0,0,16,5],
-"struct_ogre_1_1_pbs_property.html#a8a2287f563678877042f98547728546d":[6,0,0,16,91]
+"struct_ogre_1_1_pbs_property.html#a8535ff2f0757f3bb9f9bec6a974432e8":[6,0,0,16,115]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX105 =
 {
+"class_ogre_1_1v1_1_1_simple_renderable.html#abb61c05be98abf66dede28d8fc508ded":[6,2,11,71,5],
+"class_ogre_1_1v1_1_1_simple_renderable.html#ae51e3a7abf5f2015a73abdca69485e72":[6,0,1,71,0],
+"class_ogre_1_1v1_1_1_simple_renderable.html#ae51e3a7abf5f2015a73abdca69485e72":[6,2,11,71,0],
 "class_ogre_1_1v1_1_1_simple_renderable.html#aefca86f61ecc48f2108288408074101c":[6,0,1,71,8],
 "class_ogre_1_1v1_1_1_simple_renderable.html#aefca86f61ecc48f2108288408074101c":[6,2,11,71,8],
 "class_ogre_1_1v1_1_1_skeleton.html":[6,2,0,25],
@@ -246,8 +249,5 @@ var NAVTREEINDEX105 =
 "class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_caption.html":[6,2,8,13,1],
 "class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_caption.html#a470c5295e8f58e73d532ce881ee65760":[6,2,8,13,1,0],
 "class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_caption.html#adb24f17b725db3c763358de67117e120":[6,2,8,13,1,1],
-"class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_char_height.html":[6,2,8,13,2],
-"class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_char_height.html#a3e951ac37c02d5731c1bab157af6e3a4":[6,2,8,13,2,0],
-"class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_char_height.html#ae09af93ee80a50df8ff8d081cdffbff5":[6,2,8,13,2,1],
-"class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_colour.html":[6,2,8,13,3]
+"class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_char_height.html":[6,2,8,13,2]
 };
