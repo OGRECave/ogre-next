@@ -136,7 +136,7 @@ else()
 			"$ENV{VULKAN_SDK}/lib"
 		)
 	find_library(Vulkan_SHADERC_LIB_REL
-		NAMES shaderc_combined
+		NAMES shaderc_combined shaderc_shared
 		HINTS
 			"${OGRE_DEPENDENCIES_DIR}/lib" "${ENV_OGRE_DEPENDENCIES_DIR}/lib"
 			"${OGRE_SOURCE}/Dependencies/lib"
