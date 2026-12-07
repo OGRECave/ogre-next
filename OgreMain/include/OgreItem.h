@@ -116,6 +116,10 @@ namespace Ogre
         /// Has this Item been initialised yet?
         bool mInitialised;
 
+        /// Datablock or material names of the SubItems destroyed by unloadingComplete(),
+        /// given back to them when the Mesh is loaded again. Null when there are none.
+        std::unique_ptr<vector<String>::type> mUnloadedMaterials;
+
         /** Builds a list of SubItems based on the SubMeshes contained in the Mesh. */
         void buildSubItems( vector<String>::type *materialsList = 0, bool bUseMeshMat = true );
 
@@ -274,6 +278,12 @@ namespace Ogre
 
         /** Resource::Listener hook to notify Entity that a Mesh is (re)loaded. */
         void loadingComplete( Resource *res ) override;
+
+        /** Resource::Listener hook to notify Item that its Mesh was unloaded.
+            The SubMeshes are gone, so are the SubItems that point to them.
+            loadingComplete() rebuilds them with the same materials.
+        */
+        void unloadingComplete( Resource *res ) override;
 
         void _notifyParentNodeMemoryChanged() override;
     };

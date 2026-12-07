@@ -73,16 +73,38 @@ namespace Ogre
         }
     }
     //-----------------------------------------------------------------------
+    void Item::unloadingComplete( Resource *res )
+    {
+        if( res == mMesh.get() && !mSubItems.empty() )
+        {
+            // Our SubItems point to the SubMeshes and Vaos the Mesh has just destroyed.
+            // Destroy them now rather than in loadingComplete(): until the Mesh is loaded
+            // again (e.g. while the device is restored), anything reaching them, such as
+            // HlmsDatablock::flushRenderables(), would read freed memory.
+            // The Item stays initialised, as one of a Mesh without SubMeshes.
+            mUnloadedMaterials.reset( new vector<String>::type() );
+            mUnloadedMaterials->reserve( mSubItems.size() );
+            for( const SubItem &subitem : mSubItems )
+                mUnloadedMaterials->push_back( subitem.getDatablockOrMaterialName() );
+            mSubItems.clear();
+            mRenderables.clear();
+        }
+    }
+    //-----------------------------------------------------------------------
     void Item::_initialise( bool forceReinitialise /*= false*/, bool bUseMeshMat /*= true */ )
     {
         vector<String>::type prevMaterialsList;
         if( forceReinitialise )
         {
-            if( mMesh->getNumSubMeshes() == mSubItems.size() )
-            {
-                for( SubItem &subitem : mSubItems )
-                    prevMaterialsList.push_back( subitem.getDatablockOrMaterialName() );
-            }
+            // The materials of our SubItems, or of those destroyed with the unloaded Mesh
+            OGRE_ASSERT_LOW( ( mSubItems.empty() || !mUnloadedMaterials ) &&
+                             "unloadingComplete() leaves no SubItems" );
+            if( mUnloadedMaterials )
+                prevMaterialsList.swap( *mUnloadedMaterials );
+            for( SubItem &subitem : mSubItems )
+                prevMaterialsList.push_back( subitem.getDatablockOrMaterialName() );
+            if( prevMaterialsList.size() != mMesh->getNumSubMeshes() )
+                prevMaterialsList.clear();
             _deinitialise();
         }
 
@@ -143,6 +165,7 @@ namespace Ogre
         // Delete submeshes
         mSubItems.clear();
         mRenderables.clear();
+        mUnloadedMaterials.reset();
 
         // If mesh is skeletally animated: destroy instance
         assert( mManager || !mSkeletonInstance );
