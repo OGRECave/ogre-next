@@ -1,5 +1,7 @@
 var NAVTREEINDEX52 =
 {
+"class_ogre_1_1_math.html#a6bd8cafd36d77c6132c8e0d5061bf6d6":[6,2,6,16,76],
+"class_ogre_1_1_math.html#a6beb574317f8085bab69587ef7dc72ed":[6,2,6,16,13],
 "class_ogre_1_1_math.html#a6e0e74db303c82ffa5a1623c14505455":[6,2,6,16,70],
 "class_ogre_1_1_math.html#a758e2565cb10fb00671ffc41816ea7bc":[6,2,6,16,82],
 "class_ogre_1_1_math.html#a76d338baeb1ee4d0664650007d408543":[6,2,6,16,18],
@@ -247,7 +249,5 @@ var NAVTREEINDEX52 =
 "class_ogre_1_1_matrix4.html":[6,2,6,18],
 "class_ogre_1_1_matrix4.html#a04e95708eb717ee478063abc9bb9010d":[6,2,6,18,29],
 "class_ogre_1_1_matrix4.html#a068c85b0bafa6c58486ec08403f903a7":[6,2,6,18,18],
-"class_ogre_1_1_matrix4.html#a08a798c0d8c8290dbc0287ca6561f549":[6,2,6,18,51],
-"class_ogre_1_1_matrix4.html#a0d9aaf75aa94b65f4ec5fe1afb0cf4d1":[6,2,6,18,50],
-"class_ogre_1_1_matrix4.html#a0da0cacf5f846f642152e149a965a03d":[6,2,6,18,5]
+"class_ogre_1_1_matrix4.html#a08a798c0d8c8290dbc0287ca6561f549":[6,2,6,18,51]
 };

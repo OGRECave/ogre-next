@@ -20,6 +20,7 @@ var class_ogre_1_1_item =
     [ "setSkeletonEnabled", "class_ogre_1_1_item.html#a4d85d65361a3e2d37610e65894bd5478", null ],
     [ "sharesSkeletonInstance", "class_ogre_1_1_item.html#abb10bdbe0252561405bdea834b238a98", null ],
     [ "stopUsingSkeletonInstanceFromMaster", "class_ogre_1_1_item.html#a78b7d68ed7d7f0010c80328cc61f459a", null ],
+    [ "unloadingComplete", "class_ogre_1_1_item.html#adcb410cf5a3c98e3445f87c877e06a05", null ],
     [ "useSkeletonInstanceFrom", "class_ogre_1_1_item.html#a736ea929c4f8401f8a4d5c54552efba7", null ],
     [ "ItemFactory", "class_ogre_1_1_item.html#a67415cb80794ff8ba8debfdae5c5fbdf", null ],
     [ "SubItem", "class_ogre_1_1_item.html#a59fad8564d612b23eaef3489bca32f51", null ]

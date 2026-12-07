@@ -1,5 +1,7 @@
 var NAVTREEINDEX49 =
 {
+"class_ogre_1_1_linear_force_affector.html#af4649d3e69885908f4639a02d9977504":[7,0,0,583,5],
+"class_ogre_1_1_linear_force_affector.html#af4649d3e69885908f4639a02d9977504":[8,0,0,553,5],
 "class_ogre_1_1_linear_force_affector.html#afda639dd7ecccb57f5d138d95e419f85":[7,0,0,583,2],
 "class_ogre_1_1_linear_force_affector.html#afda639dd7ecccb57f5d138d95e419f85":[8,0,0,553,2],
 "class_ogre_1_1_linear_force_affector.html#afda639dd7ecccb57f5d138d95e419f85a1068684cc58cba9faf1524387019622c":[7,0,0,583,2,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX49 =
 "class_ogre_1_1_lod_strategy_manager.html#ac7be62977a9f4e76f44e573594c9e228":[6,2,4,7,3],
 "class_ogre_1_1_lod_strategy_manager.html#acdafbd7ef0504b0ffe5c1538626e7a45":[6,2,4,7,5],
 "class_ogre_1_1_lod_strategy_manager.html#ad0f3abdeaf9eff0367af964af64661f2":[6,2,4,7,6],
-"class_ogre_1_1_lod_strategy_manager.html#ae0e46b7b70199f285a5520f2de34e483":[6,2,4,7,2],
-"class_ogre_1_1_lod_strategy_manager.html#ae533e1c38e38eb12b377a534363262f6":[6,2,4,7,11],
-"class_ogre_1_1_lod_strategy_manager.html#ae6200e09fc9abc18e90ccba210931f3e":[6,2,4,7,10]
+"class_ogre_1_1_lod_strategy_manager.html#ae0e46b7b70199f285a5520f2de34e483":[6,2,4,7,2]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX80 =
 {
+"class_ogre_1_1_stream_serialiser.html#a49f031773228cdd832db5c52e7e0ea72":[6,2,10,124,53],
+"class_ogre_1_1_stream_serialiser.html#a517e99ed59380c90a1d29caf5d34df67":[6,2,10,124,8],
 "class_ogre_1_1_stream_serialiser.html#a53163836004961bea4bb7ab73819b322":[6,2,10,124,43],
 "class_ogre_1_1_stream_serialiser.html#a5435ad86ff5851f9012191d3b5179a55":[6,2,10,124,47],
 "class_ogre_1_1_stream_serialiser.html#a596a55c0496333afcfa6af3e51e36e64":[6,2,10,124,46],
@@ -247,7 +249,5 @@ var NAVTREEINDEX80 =
 "class_ogre_1_1_technique.html#a67154e6706213a946623bef7f2b65450":[6,2,5,19,24],
 "class_ogre_1_1_technique.html#a6bf13fe8cf298d0efee4718231736824":[6,2,5,19,60],
 "class_ogre_1_1_technique.html#a6fe998209ba33ea38fdcef68743d678c":[6,2,5,19,47],
-"class_ogre_1_1_technique.html#a715dcaf72c316918dd18220299c666f3":[6,2,5,19,40],
-"class_ogre_1_1_technique.html#a72dce0deac9c1c09de783b116f0d634e":[6,2,5,19,14],
-"class_ogre_1_1_technique.html#a7913e8419619f0b074e67a638d54eb0f":[6,2,5,19,68]
+"class_ogre_1_1_technique.html#a715dcaf72c316918dd18220299c666f3":[6,2,5,19,40]
 };

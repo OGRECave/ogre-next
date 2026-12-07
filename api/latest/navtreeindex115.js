@@ -1,5 +1,7 @@
 var NAVTREEINDEX115 =
 {
+"group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7ae8e3858cc965ec9093b0aad6bfa03fc0":[6,2,9,46,25],
+"group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7ae8fdd30a9983339fa7c1878ddbd35bf9":[6,2,9,46,49],
 "group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7aebcbd40961005d03633650880f6716ca":[6,2,9,46,64],
 "group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7aec6de082b73a8d76a9e5c7522bf99c86":[6,2,9,46,67],
 "group___render_system.html#gga3d2965b7f378ebdcfe8a4a6cf74c3de7aedc680ed5b99636dd91aeeab936829ec":[6,2,9,46,60],
@@ -247,7 +249,5 @@ var NAVTREEINDEX115 =
 "hlms.html#HlmsPreprocessorSyntaxValue":[4,1,1,4,0,3],
 "hlms.html#HlmsRuntimeRendering":[4,1,1,6],
 "hlms.html#HlmsRuntimeRenderingFillBuffersFor":[4,1,1,6,1],
-"hlms.html#HlmsRuntimeRenderingPreparePassHash":[4,1,1,6,0],
-"hlms.html#HlmsTemplates":[4,1,1,3],
-"hlms.html#HlmsTextureManager":[4,1,1,8]
+"hlms.html#HlmsRuntimeRenderingPreparePassHash":[4,1,1,6,0]
 };

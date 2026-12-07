@@ -1,5 +1,7 @@
 var NAVTREEINDEX84 =
 {
+"class_ogre_1_1_vao_manager.html#a1d060170f4a1b7ff1e750f869a9e6298":[7,0,0,989,49],
+"class_ogre_1_1_vao_manager.html#a1d060170f4a1b7ff1e750f869a9e6298":[8,0,0,959,49],
 "class_ogre_1_1_vao_manager.html#a1dce3c8cb8c7d08ff77e6c4776fed1f4":[7,0,0,989,30],
 "class_ogre_1_1_vao_manager.html#a1dce3c8cb8c7d08ff77e6c4776fed1f4":[8,0,0,959,30],
 "class_ogre_1_1_vao_manager.html#a204c8055903cea82fe38e6a9fbc62f6d":[7,0,0,989,22],
@@ -247,7 +249,5 @@ var NAVTREEINDEX84 =
 "class_ogre_1_1_vct_material.html#aaef0bcb3269d43d7e4b687a8669a2fc0":[8,0,0,965,1],
 "class_ogre_1_1_vct_material.html#ac1d874682cd4c2c753517922c8c97969":[7,0,0,995,6],
 "class_ogre_1_1_vct_material.html#ac1d874682cd4c2c753517922c8c97969":[8,0,0,965,6],
-"class_ogre_1_1_vct_material.html#acf4c5651a997f3a6ec673e82d1c24b7b":[7,0,0,995,4],
-"class_ogre_1_1_vct_material.html#acf4c5651a997f3a6ec673e82d1c24b7b":[8,0,0,965,4],
-"class_ogre_1_1_vct_voxelizer.html":[7,0,0,996]
+"class_ogre_1_1_vct_material.html#acf4c5651a997f3a6ec673e82d1c24b7b":[7,0,0,995,4]
 };
