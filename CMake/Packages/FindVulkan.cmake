@@ -136,7 +136,7 @@ else()
 			"$ENV{VULKAN_SDK}/lib"
 		)
 	find_library(Vulkan_SHADERC_LIB_REL
-		NAMES shaderc_combined shaderc_shared
+		NAMES shaderc_combined
 		HINTS
 			"${OGRE_DEPENDENCIES_DIR}/lib" "${ENV_OGRE_DEPENDENCIES_DIR}/lib"
 			"${OGRE_SOURCE}/Dependencies/lib"
@@ -152,21 +152,38 @@ else()
 		)
 endif()
 
-set(Vulkan_LIBRARIES ${Vulkan_LIBRARY} optimized ${Vulkan_SHADERC_LIB_REL} debug ${Vulkan_SHADERC_LIB_DBG})
-set(Vulkan_INCLUDE_DIRS ${Vulkan_INCLUDE_DIR} ${Vulkan_SHADERC_INCLUDE_DIR})
+set(Vulkan_INCLUDE_DIRS ${Vulkan_INCLUDE_DIR})
+unset(Vulkan_SHADER_LIBRARIES)
+if(NOT WIN32 AND (NOT Vulkan_SHADERC_LIB_REL OR Vulkan_SHADERC_LIB_REL MATCHES "/libshaderc_shared[.][^/]+$"))
+	# Ogre calls glslang and its SPIR-V generator directly.
+	find_package(glslang CONFIG QUIET HINTS
+		"${OGRE_DEPENDENCIES_DIR}" "${ENV_OGRE_DEPENDENCIES_DIR}"
+		"${OGRE_SOURCE}/Dependencies" "${OGRE_VULKAN_SDK}/${VK_ARCH}" "$ENV{VULKAN_SDK}")
+	if(TARGET glslang::SPIRV AND TARGET glslang::glslang)
+		set(Vulkan_SHADER_LIBRARIES glslang::SPIRV glslang::glslang)
+	endif()
+elseif(Vulkan_SHADERC_LIB_REL AND Vulkan_SHADERC_LIB_DBG)
+	set(Vulkan_SHADER_LIBRARIES optimized ${Vulkan_SHADERC_LIB_REL} debug ${Vulkan_SHADERC_LIB_DBG})
+	if(Vulkan_SHADERC_INCLUDE_DIR)
+		list(APPEND Vulkan_INCLUDE_DIRS ${Vulkan_SHADERC_INCLUDE_DIR})
+	endif()
+endif()
+
+set(Vulkan_LIBRARIES ${Vulkan_LIBRARY} ${Vulkan_SHADER_LIBRARIES})
 
 include(FindPackageHandleStandardArgs)
 find_package_handle_standard_args(Vulkan
   DEFAULT_MSG
-  Vulkan_LIBRARY Vulkan_SHADERC_LIB_REL Vulkan_SHADERC_LIB_DBG Vulkan_INCLUDE_DIR)
+  Vulkan_LIBRARY Vulkan_SHADER_LIBRARIES Vulkan_INCLUDE_DIR)
 
 mark_as_advanced(Vulkan_INCLUDE_DIR Vulkan_LIBRARY Vulkan_SHADERC_INCLUDE_DIR Vulkan_SHADERC_LIB_REL Vulkan_SHADERC_LIB_DBG Vulkan_GLSLC_EXECUTABLE)
 
 if(Vulkan_FOUND AND NOT TARGET Vulkan::Vulkan)
   add_library(Vulkan::Vulkan UNKNOWN IMPORTED)
   set_target_properties(Vulkan::Vulkan PROPERTIES
-    IMPORTED_LOCATION "${Vulkan_LIBRARIES}"
+    IMPORTED_LOCATION "${Vulkan_LIBRARY}"
     INTERFACE_INCLUDE_DIRECTORIES "${Vulkan_INCLUDE_DIRS}")
+  target_link_libraries(Vulkan::Vulkan INTERFACE ${Vulkan_SHADER_LIBRARIES})
 endif()
 
 if(Vulkan_FOUND AND Vulkan_GLSLC_EXECUTABLE AND NOT TARGET Vulkan::glslc)
