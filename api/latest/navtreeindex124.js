@@ -1,5 +1,6 @@
 var NAVTREEINDEX124 =
 {
+"struct_ogre_1_1_hlms_base_prop.html#a635853be5e7b80e14b463c00b47cfe9f":[6,2,10,63,40],
 "struct_ogre_1_1_hlms_base_prop.html#a6ddfaf8cda44b0cc3a4ca3d6d2179e4a":[6,2,10,63,102],
 "struct_ogre_1_1_hlms_base_prop.html#a6ed33d451345cc19508791f74adbc17c":[6,2,10,63,117],
 "struct_ogre_1_1_hlms_base_prop.html#a6fba3acb9cb9f6e4a75351dd329603f4":[6,2,10,63,80],
@@ -248,6 +249,5 @@ var NAVTREEINDEX124 =
 "struct_ogre_1_1_hlms_pso.html#a35e506592f35b36c39b83e90333aa754aaac3149532551d289761a55c443e44c8":[6,2,10,79,0,1],
 "struct_ogre_1_1_hlms_pso.html#a516c97b4cd1a313f491e521d1fa29324":[6,2,10,79,20],
 "struct_ogre_1_1_hlms_pso.html#a52cdf4434222602ce1a7b90c9f7be51f":[6,2,10,79,2],
-"struct_ogre_1_1_hlms_pso.html#a5b992d10857a9d5dc699b56983966917":[6,2,10,79,10],
-"struct_ogre_1_1_hlms_pso.html#a5dd6c4910676b36f7d1846bb12ddfc26":[6,2,10,79,5]
+"struct_ogre_1_1_hlms_pso.html#a5b992d10857a9d5dc699b56983966917":[6,2,10,79,10]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX126 =
 {
+"struct_ogre_1_1_lod_data.html#af95ac40c4f3bdd402aa2e0cc1e25fc9c":[7,0,0,596,27],
 "struct_ogre_1_1_lod_data.html#af95ac40c4f3bdd402aa2e0cc1e25fc9c":[8,0,0,566,27],
 "struct_ogre_1_1_lod_data.html#aff7b5cabe66e52756ffc1449b72672ac":[7,0,0,596,20],
 "struct_ogre_1_1_lod_data.html#aff7b5cabe66e52756ffc1449b72672ac":[8,0,0,566,20],
@@ -248,6 +249,5 @@ var NAVTREEINDEX126 =
 "struct_ogre_1_1_metal_device.html#a3c2914a26f607a4e1f2264f0cf5c3200":[8,0,0,623,5],
 "struct_ogre_1_1_metal_device.html#a50f9c00467fa7f7cd0367466dee54c4e":[7,0,0,653,13],
 "struct_ogre_1_1_metal_device.html#a50f9c00467fa7f7cd0367466dee54c4e":[8,0,0,623,13],
-"struct_ogre_1_1_metal_device.html#a57db350efd3f3b4ce38457d7b83bcb21":[7,0,0,653,3],
-"struct_ogre_1_1_metal_device.html#a57db350efd3f3b4ce38457d7b83bcb21":[8,0,0,623,3]
+"struct_ogre_1_1_metal_device.html#a57db350efd3f3b4ce38457d7b83bcb21":[7,0,0,653,3]
 };

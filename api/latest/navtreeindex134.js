@@ -1,5 +1,6 @@
 var NAVTREEINDEX134 =
 {
+"struct_ogre_1_1_vulkan_vao_manager_1_1_dirty_block.html#aa96e0480c7786220a236d7c25db937ea":[8,0,0,1048,1,5],
 "struct_ogre_1_1_vulkan_vao_manager_1_1_dirty_block.html#aae71dddd1bd5507d0eadf46fe6906287":[7,0,0,1078,1,2],
 "struct_ogre_1_1_vulkan_vao_manager_1_1_dirty_block.html#aae71dddd1bd5507d0eadf46fe6906287":[8,0,0,1048,1,2],
 "struct_ogre_1_1_vulkan_vao_manager_1_1_stride_changer.html":[7,0,0,1078,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX134 =
 "struct_ogre_1_1v1_1_1_vertex_bone_assignment__s.html":[7,0,0,30,130],
 "struct_ogre_1_1v1_1_1_vertex_bone_assignment__s.html":[8,0,0,2,130],
 "struct_ogre_1_1v1_1_1_vertex_bone_assignment__s.html#a0b75671027d6663490eb35375c3bab9c":[7,0,0,30,130,2],
-"struct_ogre_1_1v1_1_1_vertex_bone_assignment__s.html#a0b75671027d6663490eb35375c3bab9c":[8,0,0,2,130,2],
-"struct_ogre_1_1v1_1_1_vertex_bone_assignment__s.html#a734e6e3f60de59f1d571b6114151ac03":[7,0,0,30,130,0]
+"struct_ogre_1_1v1_1_1_vertex_bone_assignment__s.html#a0b75671027d6663490eb35375c3bab9c":[8,0,0,2,130,2]
 };

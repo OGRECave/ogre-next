@@ -141,6 +141,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a1b6e9c4ba6c9805abc9c530848857d3d" id="r_a1b6e9c4ba6c9805abc9c530848857d3d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b6e9c4ba6c9805abc9c530848857d3d">releaseReservation</a> (<a class="el" href="class_ogre_1_1_planar_reflection_actor.html">PlanarReflectionActor</a> *actor)</td></tr>
 <tr class="memdesc:a1b6e9c4ba6c9805abc9c530848857d3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases a reservation made with <a class="el" href="#a348398b976bbd1bc920a1949cb6daa0e" title="Reserves a particular slot (i.e.">reserve()</a>.  <br /></td></tr>
 <tr class="memitem:ab4446a0ebad33a188b5768db4c2ea813" id="r_ab4446a0ebad33a188b5768db4c2ea813"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab4446a0ebad33a188b5768db4c2ea813">removeRenderable</a> (<a class="el" href="class_ogre_1_1_renderable.html">Renderable</a> *renderable)</td></tr>
+<tr class="memitem:a110135d87055a4f7adb04f038db12c85" id="r_a110135d87055a4f7adb04f038db12c85"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a110135d87055a4f7adb04f038db12c85">removeRenderablesOf</a> (const <a class="el" href="class_ogre_1_1_movable_object.html">MovableObject</a> *movableObject)</td></tr>
+<tr class="memdesc:a110135d87055a4f7adb04f038db12c85"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all the Renderables added with this <a class="el" href="class_ogre_1_1_movable_object.html" title="Abstract class defining a movable object in a scene.">MovableObject</a>, without touching them: they may be destroyed already.  <br /></td></tr>
 <tr class="memitem:a348398b976bbd1bc920a1949cb6daa0e" id="r_a348398b976bbd1bc920a1949cb6daa0e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a348398b976bbd1bc920a1949cb6daa0e">reserve</a> (<a class="el" href="namespace_ogre.html#a119732ea9d1e88bbddc47b4ac0fa21cb">uint8</a> activeActorSlot, <a class="el" href="class_ogre_1_1_planar_reflection_actor.html">PlanarReflectionActor</a> *actor)</td></tr>
 <tr class="memdesc:a348398b976bbd1bc920a1949cb6daa0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reserves a particular slot (i.e.  <br /></td></tr>
 <tr class="memitem:a3a58842a57fece487fd4601d1845f8f2" id="r_a3a58842a57fece487fd4601d1845f8f2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a58842a57fece487fd4601d1845f8f2">setMaxActiveActors</a> (<a class="el" href="namespace_ogre.html#a119732ea9d1e88bbddc47b4ac0fa21cb">uint8</a> maxActiveActors, <a class="el" href="struct_ogre_1_1_id_string.html">IdString</a> workspaceName, bool useAccurateLighting, <a class="el" href="namespace_ogre.html#adf2a0cf2e77143b5ee1d38a75e289545">uint32</a> width, <a class="el" href="namespace_ogre.html#adf2a0cf2e77143b5ee1d38a75e289545">uint32</a> height, bool withMipmaps, <a class="el" href="group___image.html#ga71f09fe41a1db41186262f1aa5814a18">PixelFormatGpu</a> pixelFormat, bool mipmapMethodCompute)</td></tr>
@@ -311,7 +313,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Once you add a <a class="el" href="class_ogre_1_1_renderable.html" title="Abstract class defining the interface all renderable objects must implement.">Renderable</a>, we will automatically update its PBS material to use reflection if it's close to any active actor. </p>
-<p>If no active actor is close, we'll disable the reflections for that frame. </p><dl class="section remark"><dt>Remarks</dt><dd>You must call removeRenderable before destroying the <a class="el" href="class_ogre_1_1_renderable.html" title="Abstract class defining the interface all renderable objects must implement.">Renderable</a>. You can use PlanarReflections::hasPlanarReflections( renderable ) to tell whether this <a class="el" href="class_ogre_1_1_renderable.html" title="Abstract class defining the interface all renderable objects must implement.">Renderable</a> has already been added. </dd></dl>
+<p>If no active actor is close, we'll disable the reflections for that frame. </p><dl class="section remark"><dt>Remarks</dt><dd>You must call removeRenderable before destroying the <a class="el" href="class_ogre_1_1_renderable.html" title="Abstract class defining the interface all renderable objects must implement.">Renderable</a>, or removeRenderablesOf right after. You can use PlanarReflections::hasPlanarReflections( renderable ) to tell whether this <a class="el" href="class_ogre_1_1_renderable.html" title="Abstract class defining the interface all renderable objects must implement.">Renderable</a> has already been added. </dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">trackedRenderable</td><td>See <a class="el" href="struct_ogre_1_1_planar_reflections_1_1_tracked_renderable.html#a91574f77ade702510dde14dbe0198110">TrackedRenderable::TrackedRenderable</a>. </td></tr>
@@ -611,6 +613,27 @@ Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a110135d87055a4f7adb04f038db12c85" name="a110135d87055a4f7adb04f038db12c85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a110135d87055a4f7adb04f038db12c85">&#9670;&#160;</a></span>removeRenderablesOf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t Ogre::PlanarReflections::removeRenderablesOf </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_ogre_1_1_movable_object.html">MovableObject</a> *</td>          <td class="paramname"><span class="paramname"><em>movableObject</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Removes all the Renderables added with this <a class="el" href="class_ogre_1_1_movable_object.html" title="Abstract class defining a movable object in a scene.">MovableObject</a>, without touching them: they may be destroyed already. </p>
+<dl class="section return"><dt>Returns</dt><dd>How many were removed. </dd></dl>
+<dl class="section remark"><dt>Remarks</dt><dd>An <a class="el" href="class_ogre_1_1_item.html" title="Defines an instance of a discrete, movable object based on a Mesh.">Item</a> destroys its SubItems when its <a class="el" href="class_ogre_1_1_mesh.html" title="Resource holding data about 3D mesh.">Mesh</a> is unloaded, in <a class="el" href="class_ogre_1_1_resource_1_1_listener.html#a9f8cdeb73a65a6a1c018e5ac783dfafe" title="Called whenever the resource has been unloaded.">Resource::Listener::unloadingComplete</a>. Call this from your own unloadingComplete, which may run before or after the <a class="el" href="class_ogre_1_1_item.html" title="Defines an instance of a discrete, movable object based on a Mesh.">Item</a>'s, and add the new SubItems once the <a class="el" href="class_ogre_1_1_mesh.html" title="Resource holding data about 3D mesh.">Mesh</a> is loaded again and the <a class="el" href="class_ogre_1_1_item.html" title="Defines an instance of a discrete, movable object based on a Mesh.">Item</a> has rebuilt them (after its loadingComplete). </dd></dl>
 
 </div>
 </div>

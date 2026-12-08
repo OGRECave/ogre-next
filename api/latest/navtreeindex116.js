@@ -1,5 +1,6 @@
 var NAVTREEINDEX116 =
 {
+"hlms.html#HlmsRuntimeRenderingPreparePassHash":[4,1,1,6,0],
 "hlms.html#HlmsTemplates":[4,1,1,3],
 "hlms.html#HlmsTextureManager":[4,1,1,8],
 "hlms.html#HlmsTextureManagerAutomaticBatching":[4,1,1,8,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX116 =
 "namespace_ogre.html#a384a85abe4c776359b5b4cf2771af367":[7,0,0,1404],
 "namespace_ogre.html#a398609fc7f66939c990741e6878792aa":[7,0,0,1428],
 "namespace_ogre.html#a3af18a4129f2043729eb4aeb2c9a70e6":[7,0,0,1291],
-"namespace_ogre.html#a3d9f5c00761ed1ff7885a805d82f942c":[7,0,0,1122],
-"namespace_ogre.html#a3eb75c921356f9d97d3362299dc6a9ea":[7,0,0,1131]
+"namespace_ogre.html#a3d9f5c00761ed1ff7885a805d82f942c":[7,0,0,1122]
 };

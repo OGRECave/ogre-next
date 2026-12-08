@@ -1,5 +1,6 @@
 var NAVTREEINDEX106 =
 {
+"class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_alignment.html":[6,2,8,13,0],
 "class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_alignment.html#a81484657affb7843974880fb627d3b2a":[6,2,8,13,0,1],
 "class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_alignment.html#aaa09055d52170be84f5ca9ef463937a1":[6,2,8,13,0,0],
 "class_ogre_1_1v1_1_1_text_area_overlay_element_1_1_cmd_caption.html":[6,2,8,13,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX106 =
 "class_ogre_1_1v1_1_1_vulkan_hardware_buffer_manager_base.html#aef37e9cc2f7b5b54ef29e0a37f08ee06":[8,0,0,2,141,3],
 "class_ogre_1_1v1_1_1_vulkan_hardware_buffer_manager_base.html#aff1c6e5ddc82493933afb514832d9379":[7,0,0,30,141,1],
 "class_ogre_1_1v1_1_1_vulkan_hardware_buffer_manager_base.html#aff1c6e5ddc82493933afb514832d9379":[8,0,0,2,141,1],
-"class_ogre_1_1v1_1_1_vulkan_hardware_index_buffer.html":[7,0,0,30,142],
-"class_ogre_1_1v1_1_1_vulkan_hardware_index_buffer.html":[8,0,0,2,142]
+"class_ogre_1_1v1_1_1_vulkan_hardware_index_buffer.html":[7,0,0,30,142]
 };

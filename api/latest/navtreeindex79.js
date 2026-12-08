@@ -1,5 +1,6 @@
 var NAVTREEINDEX79 =
 {
+"class_ogre_1_1_small_vector_template_common.html#a87ee5ad0c88dbd163e58835d7990ef32":[7,0,0,927,20],
 "class_ogre_1_1_small_vector_template_common.html#a87ee5ad0c88dbd163e58835d7990ef32":[8,0,0,897,20],
 "class_ogre_1_1_small_vector_template_common.html#a8985bda74ea85da34c90a7356586e0c4":[7,0,0,927,9],
 "class_ogre_1_1_small_vector_template_common.html#a8985bda74ea85da34c90a7356586e0c4":[8,0,0,897,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX79 =
 "class_ogre_1_1_stream_serialiser.html#a3173c30a36415d10b4daf6e130953e0e":[6,2,10,124,20],
 "class_ogre_1_1_stream_serialiser.html#a32788255718a172dd040cf6766e8e32a":[6,2,10,124,14],
 "class_ogre_1_1_stream_serialiser.html#a4397c12bc7f970bd559d0d24a0116b36":[6,2,10,124,38],
-"class_ogre_1_1_stream_serialiser.html#a456b335842b528abb03c953049cac7ad":[6,2,10,124,41],
-"class_ogre_1_1_stream_serialiser.html#a46bcb952e488697f41786e1156c00979":[6,2,10,124,23]
+"class_ogre_1_1_stream_serialiser.html#a456b335842b528abb03c953049cac7ad":[6,2,10,124,41]
 };

@@ -27,6 +27,7 @@ var class_ogre_1_1_planar_reflections =
     [ "hasPlanarReflections", "class_ogre_1_1_planar_reflections.html#a115bdf1bc345cec24869a367e2d14fcc", null ],
     [ "releaseReservation", "class_ogre_1_1_planar_reflections.html#a1b6e9c4ba6c9805abc9c530848857d3d", null ],
     [ "removeRenderable", "class_ogre_1_1_planar_reflections.html#ab4446a0ebad33a188b5768db4c2ea813", null ],
+    [ "removeRenderablesOf", "class_ogre_1_1_planar_reflections.html#a110135d87055a4f7adb04f038db12c85", null ],
     [ "reserve", "class_ogre_1_1_planar_reflections.html#a348398b976bbd1bc920a1949cb6daa0e", null ],
     [ "setMaxActiveActors", "class_ogre_1_1_planar_reflections.html#a3a58842a57fece487fd4601d1845f8f2", null ],
     [ "setMaxDistance", "class_ogre_1_1_planar_reflections.html#a2771ce1222f8acb51cda2d9c84274d85", null ],
