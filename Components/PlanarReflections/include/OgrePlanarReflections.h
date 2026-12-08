@@ -237,7 +237,8 @@ namespace Ogre
             reflection if it's close to any active actor. If no active actor is close, we'll
             disable the reflections for that frame.
         @remarks
-            You must call removeRenderable before destroying the Renderable.
+            You must call removeRenderable before destroying the Renderable,
+            or removeRenderablesOf right after.
             You can use PlanarReflections::hasPlanarReflections( renderable ) to tell
             whether this Renderable has already been added.
         @param trackedRenderable
@@ -245,6 +246,19 @@ namespace Ogre
         */
         void addRenderable( const TrackedRenderable &trackedRenderable );
         void removeRenderable( Renderable *renderable );
+
+        /** Removes all the Renderables added with this MovableObject, without touching them:
+            they may be destroyed already.
+        @return
+            How many were removed.
+        @remarks
+            An Item destroys its SubItems when its Mesh is unloaded, in
+            Resource::Listener::unloadingComplete. Call this from your own unloadingComplete,
+            which may run before or after the Item's, and add the new SubItems once the Mesh
+            is loaded again and the Item has rebuilt them (after its loadingComplete).
+        */
+        size_t removeRenderablesOf( const MovableObject *movableObject );
+
         void _notifyRenderableFlushedHlmsDatablock( Renderable *renderable );
 
         void beginFrame();

@@ -408,6 +408,23 @@ namespace Ogre
         }
     }
     //-----------------------------------------------------------------------------------
+    size_t PlanarReflections::removeRenderablesOf( const MovableObject *movableObject )
+    {
+        const size_t prevSize = mTrackedRenderables.size();
+        TrackedRenderableArray::iterator itor = mTrackedRenderables.begin();
+
+        while( itor != mTrackedRenderables.end() )
+        {
+            // Compare pointers only, the Renderable may be gone
+            if( itor->movableObject == movableObject )
+                itor = efficientVectorRemove( mTrackedRenderables, itor );
+            else
+                ++itor;
+        }
+
+        return prevSize - mTrackedRenderables.size();
+    }
+    //-----------------------------------------------------------------------------------
     void PlanarReflections::_notifyRenderableFlushedHlmsDatablock( Renderable *renderable )
     {
         if( !mUpdatingRenderablesHlms )
