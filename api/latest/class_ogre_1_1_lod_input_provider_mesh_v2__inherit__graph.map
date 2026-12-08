@@ -1,0 +1,5 @@
+<map id="Ogre::LodInputProviderMeshV2" name="Ogre::LodInputProviderMeshV2">
+<area shape="rect" id="Node000001" title="Reads geometry directly from a v2 Mesh&#39;s SubMesh VAOs (no v1 mesh involved at any point) and populate..." alt="" coords="5,81,228,109"/>
+<area shape="rect" id="Node000002" href="$class_ogre_1_1_lod_input_provider.html" title=" " alt="" coords="31,5,202,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,47,119,82,114,79,115,51"/>
+</map>

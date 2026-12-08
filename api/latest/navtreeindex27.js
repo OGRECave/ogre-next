@@ -1,5 +1,7 @@
 var NAVTREEINDEX27 =
 {
+"class_ogre_1_1_data_stream.html#aff0243c8ad8f5de00bf8e0887d0f034f":[6,2,10,28,11],
+"class_ogre_1_1_decal.html":[7,0,0,281],
 "class_ogre_1_1_decal.html":[8,0,0,251],
 "class_ogre_1_1_decal.html#a1ce521035e5c57bf8db060d48710702a":[7,0,0,281,12],
 "class_ogre_1_1_decal.html#a1ce521035e5c57bf8db060d48710702a":[8,0,0,251,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX27 =
 "class_ogre_1_1_deflate_stream.html#aeadc550c492afc94492bc7f65a26c4f8":[7,0,0,295,4],
 "class_ogre_1_1_deflate_stream.html#aeadc550c492afc94492bc7f65a26c4f8":[8,0,0,265,4],
 "class_ogre_1_1_deflate_stream.html#af7e9f5f2e04d788bb5e3dc733e4ccea3":[7,0,0,295,11],
-"class_ogre_1_1_deflate_stream.html#af7e9f5f2e04d788bb5e3dc733e4ccea3":[8,0,0,265,11],
-"class_ogre_1_1_deflector_plane_affector.html":[7,0,0,296],
-"class_ogre_1_1_deflector_plane_affector.html":[8,0,0,266]
+"class_ogre_1_1_deflate_stream.html#af7e9f5f2e04d788bb5e3dc733e4ccea3":[8,0,0,265,11]
 };

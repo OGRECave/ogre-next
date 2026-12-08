@@ -11,6 +11,7 @@ var class_ogre_1_1_mesh =
     [ "_setBounds", "class_ogre_1_1_mesh.html#a8a78f8b8a9e4d96ec3b1182f9dcc3b97", null ],
     [ "_setHashForCaches", "class_ogre_1_1_mesh.html#a193d6556289c597ae0c44d56e773bc18", null ],
     [ "_setLodInfo", "class_ogre_1_1_mesh.html#afb7b4cf2de4c641b5122ac88fdd47c97", null ],
+    [ "_setLodValues", "class_ogre_1_1_mesh.html#a8add352808cd2f511a50fa2d3796cb5b", null ],
     [ "_setVaoManager", "class_ogre_1_1_mesh.html#a30306bd1ff8ccb94f9704b375f9c0457", null ],
     [ "_updateBoundsFromVertexBuffers", "class_ogre_1_1_mesh.html#a9345131a9086bfd19b2c3217bdea0b97", null ],
     [ "addBoneAssignment", "class_ogre_1_1_mesh.html#a05554a4e54cbb820a243f5b9f5967cc8", null ],

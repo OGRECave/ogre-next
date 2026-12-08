@@ -1,5 +1,7 @@
 var NAVTREEINDEX5 =
 {
+"_ogre_string_vector_8h.html":[9,0,2,0,265],
+"_ogre_sub_entity_8h.html":[9,0,2,0,266],
 "_ogre_sub_item_8h.html":[9,0,2,0,267],
 "_ogre_sub_mesh2_8h.html":[9,0,2,0,269],
 "_ogre_sub_mesh_8h.html":[9,0,2,0,268],
@@ -187,8 +189,8 @@ var NAVTREEINDEX5 =
 "_ogre_vector2_8h.html":[9,0,2,0,283],
 "_ogre_vector3_8h.html":[9,0,2,0,284],
 "_ogre_vector4_8h.html":[9,0,2,0,285],
-"_ogre_vector_set_8h.html":[9,0,0,3,0,26],
-"_ogre_vector_set_impl_8h.html":[9,0,0,3,0,27],
+"_ogre_vector_set_8h.html":[9,0,0,3,0,28],
+"_ogre_vector_set_impl_8h.html":[9,0,0,3,0,29],
 "_ogre_vertex_array_object_8h.html":[9,0,2,0,13,12],
 "_ogre_vertex_bone_assignment_8h.html":[9,0,2,0,286],
 "_ogre_vertex_buffer_download_helper_8h.html":[9,0,2,0,13,13],
@@ -247,7 +249,5 @@ var NAVTREEINDEX5 =
 "_ogre_vulkan_hardware_buffer_common_8h.html":[9,0,4,5,0,11],
 "_ogre_vulkan_hardware_buffer_manager_8h.html":[9,0,4,5,0,12],
 "_ogre_vulkan_hardware_index_buffer_8h.html":[9,0,4,5,0,13],
-"_ogre_vulkan_hardware_vertex_buffer_8h.html":[9,0,4,5,0,14],
-"_ogre_vulkan_hlms_pso_8h.html":[9,0,4,5,0,15],
-"_ogre_vulkan_mappings_8h.html":[9,0,4,5,0,16]
+"_ogre_vulkan_hardware_vertex_buffer_8h.html":[9,0,4,5,0,14]
 };

@@ -1,7 +1,9 @@
 <map id="Ogre::LodInputProvider" name="Ogre::LodInputProvider">
-<area shape="rect" id="Node000001" title=" " alt="" coords="141,5,311,33"/>
-<area shape="rect" id="Node000002" href="$class_ogre_1_1_lod_input_provider_buffer.html" title=" " alt="" coords="5,81,215,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,41,132,83,129,78,190,42"/>
-<area shape="rect" id="Node000003" href="$class_ogre_1_1_lod_input_provider_mesh.html" title=" " alt="" coords="239,81,445,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="260,39,324,81,319,80,259,44"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,57,176,85"/>
+<area shape="rect" id="Node000002" href="$class_ogre_1_1_lod_input_provider_buffer.html" title=" " alt="" coords="230,5,440,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,51,269,32,264,35,175,56"/>
+<area shape="rect" id="Node000003" href="$class_ogre_1_1_lod_input_provider_mesh.html" title=" " alt="" coords="232,57,438,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="191,69,234,71,229,72,191,74"/>
+<area shape="rect" id="Node000004" href="$class_ogre_1_1_lod_input_provider_mesh_v2.html" title="Reads geometry directly from a v2 Mesh&#39;s SubMesh VAOs (no v1 mesh involved at any point) and populate..." alt="" coords="224,109,446,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="174,86,269,108,264,109,174,92"/>
 </map>

@@ -1,5 +1,7 @@
 var NAVTREEINDEX30 =
 {
+"class_ogre_1_1_ellipsoid_emitter.html#acf92ea5d6c849eafdebeb499b32b3a16":[7,0,0,326,0],
+"class_ogre_1_1_ellipsoid_emitter.html#acf92ea5d6c849eafdebeb499b32b3a16":[8,0,0,296,0],
 "class_ogre_1_1_ellipsoid_emitter2.html":[7,0,0,327],
 "class_ogre_1_1_ellipsoid_emitter2.html":[8,0,0,297],
 "class_ogre_1_1_ellipsoid_emitter2.html#a09a346cee302ed12370de97ddf9a8376":[7,0,0,327,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX30 =
 "class_ogre_1_1_exception.html#a82249d342184fd23af4dd1c0ac589c57":[6,2,2,43,3],
 "class_ogre_1_1_exception.html#a91dda308ce9e14136c0d5024ffbaa046":[6,2,2,43,5],
 "class_ogre_1_1_exception.html#a9bdf9b8a0a83b95818d676848beaa29b":[6,2,2,43,0],
-"class_ogre_1_1_exception.html#a9bdf9b8a0a83b95818d676848beaa29ba359c10b8abe9abf39f84550a903e4698":[6,2,2,43,0,2],
-"class_ogre_1_1_exception.html#a9bdf9b8a0a83b95818d676848beaa29ba55da7c9771a98e7c96c3900028f02703":[6,2,2,43,0,3],
-"class_ogre_1_1_exception.html#a9bdf9b8a0a83b95818d676848beaa29ba65ef64423bae408d90e0af0166bac152":[6,2,2,43,0,6]
+"class_ogre_1_1_exception.html#a9bdf9b8a0a83b95818d676848beaa29ba359c10b8abe9abf39f84550a903e4698":[6,2,2,43,0,2]
 };

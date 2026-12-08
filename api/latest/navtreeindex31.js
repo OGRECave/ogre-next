@@ -1,5 +1,7 @@
 var NAVTREEINDEX31 =
 {
+"class_ogre_1_1_exception.html#a9bdf9b8a0a83b95818d676848beaa29ba55da7c9771a98e7c96c3900028f02703":[6,2,2,43,0,3],
+"class_ogre_1_1_exception.html#a9bdf9b8a0a83b95818d676848beaa29ba65ef64423bae408d90e0af0166bac152":[6,2,2,43,0,6],
 "class_ogre_1_1_exception.html#a9bdf9b8a0a83b95818d676848beaa29ba69f87eaf2ef88aabef0d5d11666b6705":[6,2,2,43,0,10],
 "class_ogre_1_1_exception.html#a9bdf9b8a0a83b95818d676848beaa29ba932168f4c4ae1a90391233de8a21ab1a":[6,2,2,43,0,4],
 "class_ogre_1_1_exception.html#a9bdf9b8a0a83b95818d676848beaa29ba946e7d147a09d8db65b6143d1d348c99":[6,2,2,43,0,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX31 =
 "class_ogre_1_1_font.html#a847b5fa1668cee1943651d3bb496f243":[6,2,10,40,11],
 "class_ogre_1_1_font.html#a97480c17800578be97dc6a432983d3f2":[6,2,10,40,25],
 "class_ogre_1_1_font.html#a980575244e71724d73a3cfafd3ebccc9":[6,2,10,40,21],
-"class_ogre_1_1_font.html#a9915203be62b8bd2feda436cc9f08cb0":[6,2,10,40,5],
-"class_ogre_1_1_font.html#aa455a399457bd458852555c696b28f6a":[6,2,10,40,2],
-"class_ogre_1_1_font.html#aa80b463afd8a361e240a5a6856e892e3":[6,2,10,40,24]
+"class_ogre_1_1_font.html#a9915203be62b8bd2feda436cc9f08cb0":[6,2,10,40,5]
 };

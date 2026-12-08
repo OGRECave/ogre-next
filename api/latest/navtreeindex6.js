@@ -1,5 +1,7 @@
 var NAVTREEINDEX6 =
 {
+"_ogre_vulkan_hlms_pso_8h.html":[9,0,4,5,0,15],
+"_ogre_vulkan_mappings_8h.html":[9,0,4,5,0,16],
 "_ogre_vulkan_multi_source_vertex_buffer_pool_8h.html":[9,0,4,5,0,0,4],
 "_ogre_vulkan_pixel_format_to_shader_type_8h.html":[9,0,4,5,0,17],
 "_ogre_vulkan_plugin_8h.html":[9,0,4,5,0,18],
@@ -247,7 +249,5 @@ var NAVTREEINDEX6 =
 "_samples.html#SMAA":[4,4,47],
 "_samples.html#animationtagpoints":[4,4,5],
 "_samples.html#arealighapprox":[4,4,6],
-"_samples.html#autolod":[4,4,16],
-"_samples.html#autopcc":[4,4,18],
-"_samples.html#compute01":[4,4,39]
+"_samples.html#autolod":[4,4,16]
 };

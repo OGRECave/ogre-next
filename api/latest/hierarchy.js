@@ -682,7 +682,8 @@ var hierarchy =
     [ "Ogre::LodInputBuffer::Submesh", "struct_ogre_1_1_lod_input_buffer_1_1_submesh.html", null ],
     [ "Ogre::LodInputProvider", "class_ogre_1_1_lod_input_provider.html", [
       [ "Ogre::LodInputProviderBuffer", "class_ogre_1_1_lod_input_provider_buffer.html", null ],
-      [ "Ogre::LodInputProviderMesh", "class_ogre_1_1_lod_input_provider_mesh.html", null ]
+      [ "Ogre::LodInputProviderMesh", "class_ogre_1_1_lod_input_provider_mesh.html", null ],
+      [ "Ogre::LodInputProviderMeshV2", "class_ogre_1_1_lod_input_provider_mesh_v2.html", null ]
     ] ],
     [ "Ogre::LodLevel", "struct_ogre_1_1_lod_level.html", null ],
     [ "Ogre::LodListener", "class_ogre_1_1_lod_listener.html", null ],
@@ -693,7 +694,8 @@ var hierarchy =
       [ "Ogre::LodOutputProviderCompressedMesh", "class_ogre_1_1_lod_output_provider_compressed_mesh.html", [
         [ "Ogre::LodOutputProviderCompressedBuffer", "class_ogre_1_1_lod_output_provider_compressed_buffer.html", null ]
       ] ],
-      [ "Ogre::LodOutputProviderMesh", "class_ogre_1_1_lod_output_provider_mesh.html", null ]
+      [ "Ogre::LodOutputProviderMesh", "class_ogre_1_1_lod_output_provider_mesh.html", null ],
+      [ "Ogre::LodOutputProviderMeshV2", "class_ogre_1_1_lod_output_provider_mesh_v2.html", null ]
     ] ],
     [ "Ogre::LodOutsideMarker", "class_ogre_1_1_lod_outside_marker.html", null ],
     [ "Ogre::LodVertexBuffer", "struct_ogre_1_1_lod_vertex_buffer.html", null ],

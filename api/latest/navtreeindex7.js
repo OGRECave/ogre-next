@@ -1,5 +1,7 @@
 var NAVTREEINDEX7 =
 {
+"_samples.html#autopcc":[4,4,18],
+"_samples.html#compute01":[4,4,39],
 "_samples.html#compute02":[4,4,40],
 "_samples.html#customrenderable":[4,4,7],
 "_samples.html#decals":[4,4,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX7 =
 "class_ogre_1_1_android_e_g_l_window.html":[8,0,0,13],
 "class_ogre_1_1_android_e_g_l_window.html#a206f786f94627bd90664c801acced5be":[7,0,0,43,4],
 "class_ogre_1_1_android_e_g_l_window.html#a206f786f94627bd90664c801acced5be":[8,0,0,13,4],
-"class_ogre_1_1_android_e_g_l_window.html#aaf55192c5c1fc75968c494f59452a545":[7,0,0,43,2],
-"class_ogre_1_1_android_e_g_l_window.html#aaf55192c5c1fc75968c494f59452a545":[8,0,0,13,2],
-"class_ogre_1_1_android_e_g_l_window.html#ab420af385b00963b3ce8337be6405fb5":[7,0,0,43,1]
+"class_ogre_1_1_android_e_g_l_window.html#aaf55192c5c1fc75968c494f59452a545":[7,0,0,43,2]
 };

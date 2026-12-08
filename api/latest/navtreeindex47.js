@@ -1,5 +1,7 @@
 var NAVTREEINDEX47 =
 {
+"class_ogre_1_1_instant_radiosity.html#a88be82adc4d4a1178264e82e2f47bd7d":[6,0,0,13,14],
+"class_ogre_1_1_instant_radiosity.html#a8ac4a5fd36c41fae9bcd8fe59fefd954":[6,0,0,13,2],
 "class_ogre_1_1_instant_radiosity.html#a9d14b46f09cd5840ecff90833ce5f662":[6,0,0,13,26],
 "class_ogre_1_1_instant_radiosity.html#a9e2c6db21dd5b6a50e1b88ff99705b5d":[6,0,0,13,20],
 "class_ogre_1_1_instant_radiosity.html#a9f8f8701a7c1bbf9a68b6dac504db7d9":[6,0,0,13,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX47 =
 "class_ogre_1_1_iterator_wrapper.html#aaf01f897bea391797dc2bb9fb8374a5f":[8,0,0,541,9],
 "class_ogre_1_1_iterator_wrapper.html#abd1f3f1f5143828a6296347d5b0b9d04":[7,0,0,571,8],
 "class_ogre_1_1_iterator_wrapper.html#abd1f3f1f5143828a6296347d5b0b9d04":[8,0,0,541,8],
-"class_ogre_1_1_kf_transform_array_memory_manager.html":[7,0,0,574],
-"class_ogre_1_1_kf_transform_array_memory_manager.html":[8,0,0,544],
-"class_ogre_1_1_kf_transform_array_memory_manager.html#a2cb021538ea5c89a6d80287eb4ab05bb":[7,0,0,574,0]
+"class_ogre_1_1_kf_transform_array_memory_manager.html":[7,0,0,574]
 };

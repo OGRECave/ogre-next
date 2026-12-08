@@ -154,6 +154,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a193d6556289c597ae0c44d56e773bc18"><td class="mdescLeft">&#160;</td><td class="mdescRight">Explicitly set a hash for caches. See <a class="el" href="#a4ce31b4c1e236b5a859c0f6bef9f1e12" title="Returns an array of [2] containing a hash for use in caches.">Mesh::getHashForCaches</a>.  <br /></td></tr>
 <tr class="memitem:afb7b4cf2de4c641b5122ac88fdd47c97" id="r_afb7b4cf2de4c641b5122ac88fdd47c97"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb7b4cf2de4c641b5122ac88fdd47c97">_setLodInfo</a> (unsigned short numLevels)</td></tr>
 <tr class="memdesc:afb7b4cf2de4c641b5122ac88fdd47c97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Internal methods for loading LOD, do not use.  <br /></td></tr>
+<tr class="memitem:a8add352808cd2f511a50fa2d3796cb5b" id="r_a8add352808cd2f511a50fa2d3796cb5b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8add352808cd2f511a50fa2d3796cb5b">_setLodValues</a> (const <a class="el" href="#a755ff206ec856db92062df2669a0b6d1">LodValueArray</a> &amp;lodValues)</td></tr>
+<tr class="memdesc:a8add352808cd2f511a50fa2d3796cb5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Internal methods for loading LOD, do not use.  <br /></td></tr>
 <tr class="memitem:a30306bd1ff8ccb94f9704b375f9c0457" id="r_a30306bd1ff8ccb94f9704b375f9c0457"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a30306bd1ff8ccb94f9704b375f9c0457">_setVaoManager</a> (<a class="el" href="class_ogre_1_1_vao_manager.html">VaoManager</a> *vaoManager)</td></tr>
 <tr class="memdesc:a30306bd1ff8ccb94f9704b375f9c0457"><td class="mdescLeft">&#160;</td><td class="mdescRight">will manually set the vao manager the mesh will use when it loads.  <br /></td></tr>
 <tr class="memitem:a9345131a9086bfd19b2c3217bdea0b97" id="r_a9345131a9086bfd19b2c3217bdea0b97"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9345131a9086bfd19b2c3217bdea0b97">_updateBoundsFromVertexBuffers</a> (bool pad=false)</td></tr>
@@ -218,7 +220,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ac513ed6d6761681189866e4d4cd91f88"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives a name to a <a class="el" href="class_ogre_1_1_sub_mesh.html" title="Defines a part of a complete mesh.">SubMesh</a>. Note, only first 65536 submeshes could be named.  <br /></td></tr>
 <tr class="memitem:af92113ada1cba0d20b60b66a9ad07b3e" id="r_af92113ada1cba0d20b60b66a9ad07b3e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af92113ada1cba0d20b60b66a9ad07b3e">prepareForShadowMapping</a> (bool forceSameBuffers)</td></tr>
 <tr class="memitem:a9c80b78b0930cc91b2977599eebf46aa" id="r_a9c80b78b0930cc91b2977599eebf46aa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c80b78b0930cc91b2977599eebf46aa">removeLodLevels</a> ()</td></tr>
-<tr class="memdesc:a9c80b78b0930cc91b2977599eebf46aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Internal methods for loading LOD, do not use.  <br /></td></tr>
+<tr class="memdesc:a9c80b78b0930cc91b2977599eebf46aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all LOD data from this <a class="el" href="class_ogre_1_1_mesh.html" title="Resource holding data about 3D mesh.">Mesh</a>.  <br /></td></tr>
 <tr class="memitem:a0e049d142003ebaea3e05ebb85d6cae6" id="r_a0e049d142003ebaea3e05ebb85d6cae6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e049d142003ebaea3e05ebb85d6cae6">setIndexBufferPolicy</a> (<a class="el" href="namespace_ogre.html#a579e6aa73b3f580b1227a5c80991dbc9">BufferType</a> bufferType, bool shadowBuffer=false)</td></tr>
 <tr class="memdesc:a0e049d142003ebaea3e05ebb85d6cae6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the policy for the index buffers to be used when loading this <a class="el" href="class_ogre_1_1_mesh.html" title="Resource holding data about 3D mesh.">Mesh</a>.  <br /></td></tr>
 <tr class="memitem:a363cb760e7cf54f5d6c47ec8fcc4e449" id="r_a363cb760e7cf54f5d6c47ec8fcc4e449"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a363cb760e7cf54f5d6c47ec8fcc4e449">setLodStrategyName</a> (const <a class="el" href="namespace_ogre.html#af73bbdc8bed8a3e6fcd56bb8fa188c45">String</a> &amp;name)</td></tr>
@@ -597,6 +599,33 @@ Additional Inherited Members</h2></td></tr>
 <p>Internal methods for loading LOD, do not use. </p>
 
 <p class="reference">Referenced by <a class="el" href="class_ogre_1_1_lod0_stripifier.html#aa593f9fb11eedbbe253a4d8f210176b5">Ogre::Lod0Stripifier::StripLod0Vertices()</a>.</p>
+
+</div>
+</div>
+<a id="a8add352808cd2f511a50fa2d3796cb5b" name="a8add352808cd2f511a50fa2d3796cb5b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8add352808cd2f511a50fa2d3796cb5b">&#9670;&#160;</a></span>_setLodValues()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Ogre::Mesh::_setLodValues </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a755ff206ec856db92062df2669a0b6d1">LodValueArray</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>lodValues</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Internal methods for loading LOD, do not use. </p>
+<p>Sets the per-LOD-level switch values for this mesh directly. </p><dl class="section remark"><dt>Remarks</dt><dd>Unlike <a class="el" href="#afb7b4cf2de4c641b5122ac88fdd47c97" title="Internal methods for loading LOD, do not use.">_setLodInfo()</a> (which historically only carried a level count and was never completed for v2 meshes &ndash; see its implementation), this sets the actual transformed <a class="el" href="class_ogre_1_1_lod_strategy.html" title="Strategy for determining level of detail.">LodStrategy</a> values used at render time to pick which entry of <a class="el" href="class_ogre_1_1_sub_mesh.html#aabb9329bbb4f4d4e75254cbdf87c4512" title="VAO to render the submesh.">SubMesh::mVao</a>[...] to render (see <a class="el" href="class_ogre_1_1_lod_strategy.html#a2400dc929b5f7727f0d69336b3b1e05d">LodStrategy::lodSet</a> and RenderQueue::addRenderable). </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">lodValues</td><td>One value per LOD level, sorted from most to least detail, starting with the base (full detail) level. Must have the same number of entries as every <a class="el" href="class_ogre_1_1_sub_mesh.html#aabb9329bbb4f4d4e75254cbdf87c4512" title="VAO to render the submesh.">SubMesh::mVao</a>[VpNormal]/[VpShadow] in this mesh, or rendering will read out of bounds (see the assert in RenderQueue::addRenderable). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt></dt><dd>Intended to be called by LOD generators (e.g. <a class="el" href="class_ogre_1_1_mesh_lod_generator.html">MeshLodGenerator</a>'s v2 output provider) once every <a class="el" href="class_ogre_1_1_sub_mesh.html" title="Defines a part of a complete mesh.">SubMesh</a> has had its LOD VAOs appended via <a class="el" href="class_ogre_1_1_sub_mesh.html#aabb9329bbb4f4d4e75254cbdf87c4512" title="VAO to render the submesh.">SubMesh::mVao</a>[...].push_back(). Not intended for general use. </dd></dl>
 
 </div>
 </div>
@@ -1435,7 +1464,6 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Internal methods for loading LOD, do not use. </p>
 <p>Removes all LOD data from this <a class="el" href="class_ogre_1_1_mesh.html" title="Resource holding data about 3D mesh.">Mesh</a>. </p>
 
 </div>

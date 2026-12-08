@@ -1,0 +1,5 @@
+<map id="Ogre::LodOutputProviderMeshV2" name="Ogre::LodOutputProviderMeshV2">
+<area shape="rect" id="Node000001" title="Writes generated LOD levels directly onto a v2 Mesh&#39;s SubMesh::mVao arrays." alt="" coords="5,81,239,109"/>
+<area shape="rect" id="Node000002" href="$class_ogre_1_1_lod_output_provider.html" title=" " alt="" coords="31,5,213,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,47,124,82,120,79,120,51"/>
+</map>
