@@ -144,6 +144,12 @@ namespace Ogre
 
         void updateFlushedRenderables();
 
+        /// Flags for a flush the tracked Renderables whose Hlms hash is none of the ones we
+        /// cached, or flagged by another PlanarReflections: the Hlms recalculated it after a
+        /// change to their datablock and notified only the PlanarReflections set on HlmsPbs
+        /// at that time, maybe another one or none.
+        void flagRenderablesFlushedExternally();
+
     public:
         /**
         @param sceneManager

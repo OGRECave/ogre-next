@@ -396,10 +396,13 @@ namespace Ogre
 
         if( itor != end )
         {
-            if( !hasFlushPending( itor->renderable ) )
+            // Restore the Hlms setting if it's still the one with reflections we set. If a flush
+            // is pending, or the Hlms set a hash we didn't cache, it's newer than our
+            // TrackedRenderable::hlmsHashes[0].
+            const uint32 hash = itor->renderable->getHlmsHash();
+            if( !hasFlushPending( itor->renderable ) && hash == itor->hlmsHashes[1] &&
+                hash != itor->hlmsHashes[0] )
             {
-                // Restore the Hlms setting. If a flush is pending, then it's already up to date,
-                // and our TrackedRenderable::hlmsHashes[0] could be out of date.
                 itor->renderable->_setHlmsHashes( itor->hlmsHashes[0],
                                                   itor->renderable->getHlmsCasterHash() );
             }
@@ -431,6 +434,26 @@ namespace Ogre
         {
             renderable->mCustomParameter = FlushPending;
             mAnyPendingFlushRenderable = true;
+        }
+    }
+    //-----------------------------------------------------------------------------------
+    void PlanarReflections::flagRenderablesFlushedExternally()
+    {
+        TrackedRenderableArray::const_iterator itor = mTrackedRenderables.begin();
+        TrackedRenderableArray::const_iterator endt = mTrackedRenderables.end();
+
+        while( itor != endt )
+        {
+            // Another PlanarReflections may have flagged it, without flagging us
+            Renderable *renderable = itor->renderable;
+            const uint32 hash = renderable->getHlmsHash();
+            if( hasFlushPending( renderable ) ||
+                ( hash != itor->hlmsHashes[0] && hash != itor->hlmsHashes[1] ) )
+            {
+                renderable->mCustomParameter = FlushPending;
+                mAnyPendingFlushRenderable = true;
+            }
+            ++itor;
         }
     }
     //-----------------------------------------------------------------------------------
@@ -475,6 +498,7 @@ namespace Ogre
             return;
         }*/
 
+        flagRenderablesFlushedExternally();
         if( mAnyPendingFlushRenderable )
         {
             updateFlushedRenderables();
