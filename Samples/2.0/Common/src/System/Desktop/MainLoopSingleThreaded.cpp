@@ -132,24 +132,31 @@ int Demo::MainEntryPoints::mainAppSingleThreaded( int argc, const char *argv[] )
         Ogre::uint64 startTime = timer.getMicroseconds();
         double accumulator = MainEntryPoints::Frametime;
 
-        double timeSinceLast = 1.0 / 60.0;
+        double timeSinceLast = 0.0;
 
         while( !graphicsSystem->getQuit() )
         {
+            graphicsSystem->setAccumTimeSinceLastLogicFrame( accumulator );
+
             while( accumulator >= MainEntryPoints::Frametime && logicSystem )
             {
+                const bool hadAvailableTransform = logicSystem->hasAvailableTransformIdx();
+
                 logicSystem->beginFrameParallel();
                 logicSystem->update( static_cast<float>( MainEntryPoints::Frametime ) );
-                logicSystem->finishFrameParallel();
+                logicSystem->finishFrameParallel( 0ul );
 
                 logicSystem->finishFrame();
                 graphicsSystem->finishFrame();
 
                 accumulator -= MainEntryPoints::Frametime;
+
+                if( hadAvailableTransform )
+                    graphicsSystem->setAccumTimeSinceLastLogicFrame( accumulator );
             }
 
             graphicsSystem->beginFrameParallel();
-            graphicsSystem->update( static_cast<float>( timeSinceLast ) );
+            graphicsSystem->update( 0ul, static_cast<float>( timeSinceLast ) );
             graphicsSystem->finishFrameParallel();
             if( !logicSystem )
                 graphicsSystem->finishFrame();

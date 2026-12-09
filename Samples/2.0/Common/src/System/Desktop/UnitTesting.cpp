@@ -629,7 +629,7 @@ namespace Demo
                 {
                     logicSystem->beginFrameParallel();
                     logicSystem->update( static_cast<float>( MainEntryPoints::Frametime ) );
-                    logicSystem->finishFrameParallel();
+                    logicSystem->finishFrameParallel( 0ul );
 
                     logicSystem->finishFrame();
                     graphicsSystem->finishFrame();
@@ -664,7 +664,7 @@ namespace Demo
                     }
                     mBlockInputForwarding = true;
                 }
-                graphicsSystem->update( static_cast<float>( MainEntryPoints::Frametime ) );
+                graphicsSystem->update( 0ul, static_cast<float>( MainEntryPoints::Frametime ) );
                 graphicsSystem->finishFrameParallel();
                 if( !logicSystem )
                     graphicsSystem->finishFrame();

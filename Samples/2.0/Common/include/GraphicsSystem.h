@@ -62,6 +62,7 @@ namespace Demo
         #ifdef AUTO_TESTING
             std::string renderer;
         #endif
+        uint64_t             mLastLogicTime;
         /// Tracks the amount of elapsed time since we last
         /// heard from the LogicSystem finishing a frame
         float                mAccumTimeSinceLastLogicFrame;
@@ -125,7 +126,7 @@ namespace Demo
         void initialize( const Ogre::String &windowTitle );
         void deinitialize() override;
 
-        void update( float timeSinceLast );
+        void update( const uint64_t timeInGraphics, const float timeSinceLast );
 
         /** Updates the SceneNodes of all the game entities in the container,
             interpolating them according to weight, reading the transforms from
@@ -164,6 +165,8 @@ namespace Demo
 
         void setQuit() { mQuit = true; }
         bool getQuit() const { return mQuit; }
+
+        void setAccumTimeSinceLastLogicFrame( float x ) { mAccumTimeSinceLastLogicFrame = x; }
 
         float getAccumTimeSinceLastLogicFrame() const { return mAccumTimeSinceLastLogicFrame; }
 

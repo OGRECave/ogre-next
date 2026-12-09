@@ -226,20 +226,27 @@ namespace Demo
             timeSinceLast = std::min( 1.0, timeSinceLast );  // Prevent from going haywire.
             mStartTime = endTime;
 
+            mGraphicsSystem->setAccumTimeSinceLastLogicFrame( mAccumulator );
+
             while( mAccumulator >= MainEntryPoints::Frametime && mLogicSystem )
             {
+                const bool hadAvailableTransform = mLogicSystem->hasAvailableTransformIdx();
+
                 mLogicSystem->beginFrameParallel();
                 mLogicSystem->update( static_cast<float>( MainEntryPoints::Frametime ) );
-                mLogicSystem->finishFrameParallel();
+                mLogicSystem->finishFrameParallel( 0ul );
 
                 mLogicSystem->finishFrame();
                 mGraphicsSystem->finishFrame();
 
                 mAccumulator -= MainEntryPoints::Frametime;
+
+                if( hadAvailableTransform )
+                    mGraphicsSystem->setAccumTimeSinceLastLogicFrame( mAccumulator );
             }
 
             mGraphicsSystem->beginFrameParallel();
-            mGraphicsSystem->update( static_cast<float>( timeSinceLast ) );
+            mGraphicsSystem->update( 0ul, static_cast<float>( timeSinceLast ) );
             mGraphicsSystem->finishFrameParallel();
             if( !mLogicSystem )
                 mGraphicsSystem->finishFrame();

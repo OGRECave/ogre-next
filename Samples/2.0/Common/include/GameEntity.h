@@ -8,7 +8,7 @@
 
 namespace Demo
 {
-#define NUM_GAME_ENTITY_BUFFERS 4
+#define NUM_GAME_ENTITY_BUFFERS 5
 
     enum MovableObjectType
     {

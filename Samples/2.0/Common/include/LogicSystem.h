@@ -30,7 +30,9 @@ namespace Demo
         void _notifyGraphicsSystem( BaseSystem *graphicsSystem ) { mGraphicsSystem = graphicsSystem; }
         void _notifyGameEntityManager( GameEntityManager *mgr ) { mGameEntityManager = mgr; }
 
-        void finishFrameParallel();
+        void finishFrameParallel( const uint64_t timeInGraphics );
+
+        bool hasAvailableTransformIdx() const { return !mAvailableTransformIdx.empty(); }
 
         GameEntityManager *getGameEntityManager() { return mGameEntityManager; }
         Ogre::uint32       getCurrentTransformIdx() const { return mCurrentTransformIdx; }

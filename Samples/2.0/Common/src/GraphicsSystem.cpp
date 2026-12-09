@@ -5,6 +5,7 @@
 #    include "SdlInputHandler.h"
 #endif
 #include "GameEntity.h"
+#include "System/MainEntryPoints.h"
 
 #include "OgreAbiUtils.h"
 #include "OgreConfigFile.h"
@@ -78,7 +79,8 @@ namespace Demo
         mPluginsFolder( "./" ),
         mResourcePath( resourcePath ),
         mOverlaySystem( 0 ),
-        mAccumTimeSinceLastLogicFrame( 0 ),
+        mLastLogicTime( 0ul ),
+        mAccumTimeSinceLastLogicFrame( static_cast<float>( MainEntryPoints::Frametime ) ),
         mCurrentTransformIdx( 0 ),
         mThreadGameEntityToUpdate( 0 ),
         mThreadWeight( 0 ),
@@ -428,8 +430,18 @@ namespace Demo
 #endif
     }
     //-----------------------------------------------------------------------------------
-    void GraphicsSystem::update( float timeSinceLast )
+    void GraphicsSystem::update( const uint64_t timeInGraphics, const float timeSinceLast )
     {
+        // Single Threaded version manipulates mAccumTimeSinceLastLogicFrame directly because that
+        // information is already easily available and thus sets these two values 0ul.
+        // Multi-threaded version relies on communicating the tick times through message passing and
+        // we cross fingers not enough time has elapsed between that to be noticeable.
+        if( timeInGraphics != 0ul && mLastLogicTime != 0ul )
+        {
+            mAccumTimeSinceLastLogicFrame = float(
+                ( double( std::max( timeInGraphics, mLastLogicTime ) - mLastLogicTime ) / 1000000.0 ) );
+        }
+
         Ogre::WindowEventUtilities::messagePump();
 
 #if OGRE_USE_SDL2
@@ -457,8 +469,6 @@ namespace Demo
 
         if( mRenderWindow->isVisible() )
             mQuit |= !mRoot->renderOneFrame();
-
-        mAccumTimeSinceLastLogicFrame += timeSinceLast;
 
         // SDL_SetWindowPosition( mSdlWindow, 0, 0 );
         /*SDL_Rect rect;
@@ -517,21 +527,30 @@ namespace Demo
         {
         case Mq::LOGICFRAME_FINISHED:
         {
-            Ogre::uint32 newIdx = *reinterpret_cast<const Ogre::uint32 *>( data );
+            const uint64_t newIdx = reinterpret_cast<const uint64_t *>( data )[0];
+            const uint64_t timeInGraphics = reinterpret_cast<const uint64_t *>( data )[1];
 
             if( newIdx != std::numeric_limits<Ogre::uint32>::max() )
             {
-                mAccumTimeSinceLastLogicFrame = 0;
-                // Tell the LogicSystem we're no longer using the index previous to the current one.
-                this->queueSendMessage(
-                    mLogicSystem, Mq::LOGICFRAME_FINISHED,
+                mLastLogicTime = timeInGraphics;
+                // Tell the LogicSystem we're no longer using the index previous to the current one. We
+                // must do it ASAP to avoid stutter. queueSendMessage() delays the message for too long.
+                mLogicSystem->receiveMessageImmediately(
+                    Mq::LOGICFRAME_FINISHED,
                     ( mCurrentTransformIdx + NUM_GAME_ENTITY_BUFFERS - 1 ) % NUM_GAME_ENTITY_BUFFERS );
 
                 assert( ( mCurrentTransformIdx + 1 ) % NUM_GAME_ENTITY_BUFFERS == newIdx &&
                         "Graphics is receiving indices out of order!!!" );
 
                 // Get the new index the LogicSystem is telling us to use.
-                mCurrentTransformIdx = newIdx;
+                mCurrentTransformIdx = static_cast<Ogre::uint32>( newIdx );
+            }
+            else
+            {
+                // Logic is (rarely) starved of transform buffers and didn't publish a
+                // frame. It waits for a free buffer before its next frame, so this is at
+                // most one duplicated frame.
+                // fprintf( stderr, "STARVED\n" );
             }
         }
         break;

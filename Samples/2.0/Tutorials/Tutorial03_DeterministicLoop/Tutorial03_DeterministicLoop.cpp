@@ -114,7 +114,7 @@ int mainApp( int argc, const char *argv[] )
     while( !graphicsSystem.getQuit() )
     {
         graphicsSystem.beginFrameParallel();
-        graphicsSystem.update( static_cast<float>( cFrametime[gCurrentFrameTimeIdx] ) );
+        graphicsSystem.update( 0ul, static_cast<float>( cFrametime[gCurrentFrameTimeIdx] ) );
         graphicsSystem.finishFrameParallel();
         graphicsSystem.finishFrame();
 

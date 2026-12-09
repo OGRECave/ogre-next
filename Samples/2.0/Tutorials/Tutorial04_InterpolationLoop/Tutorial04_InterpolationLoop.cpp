@@ -85,17 +85,21 @@ int mainApp( int argc, const char *argv[] )
     Ogre::uint64 startTime = timer.getMicroseconds();
     double accumulator = cFrametime;
 
-    double timeSinceLast = 1.0 / 60.0;
+    double timeSinceLast = 0.0;
 
     while( !graphicsSystem.getQuit() )
     {
+        graphicsSystem.setAccumTimeSinceLastLogicFrame( accumulator );
+
         while( accumulator >= cFrametime )
         {
+            const bool hadAvailableTransform = logicSystem.hasAvailableTransformIdx();
+
             graphicsSystem.beginFrameParallel();
 
             logicSystem.beginFrameParallel();
             logicSystem.update( static_cast<float>( cFrametime ) );
-            logicSystem.finishFrameParallel();
+            logicSystem.finishFrameParallel( 0ul );
 
             graphicsSystem.finishFrameParallel();
 
@@ -104,12 +108,15 @@ int mainApp( int argc, const char *argv[] )
 
             accumulator -= cFrametime;
 
+            if( hadAvailableTransform )
+                graphicsSystem.setAccumTimeSinceLastLogicFrame( accumulator );
+
             if( gFakeSlowmo )
                 Ogre::Threads::Sleep( 40 );
         }
 
         graphicsSystem.beginFrameParallel();
-        graphicsSystem.update( (float)timeSinceLast );
+        graphicsSystem.update( 0ul, (float)timeSinceLast );
         graphicsSystem.finishFrameParallel();
 
         if( !renderWindow->isVisible() )

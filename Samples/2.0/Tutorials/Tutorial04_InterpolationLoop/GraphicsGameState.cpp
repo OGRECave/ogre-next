@@ -56,7 +56,6 @@ namespace Demo
         if( mDisplayHelpMode != 0 )
         {
             float weight = mGraphicsSystem->getAccumTimeSinceLastLogicFrame() / (float)cFrametime;
-            weight = std::min( 1.0f, weight );
 
             if( !mEnableInterpolation )
                 weight = 0;
@@ -69,7 +68,6 @@ namespace Demo
     void GraphicsGameState::update( float timeSinceLast )
     {
         float weight = mGraphicsSystem->getAccumTimeSinceLastLogicFrame() / (float)cFrametime;
-        weight = std::min( 1.0f, weight );
 
         if( !mEnableInterpolation )
             weight = 0;

@@ -122,7 +122,7 @@ using namespace Demo;
     _startTime = endTime;
 
     _graphicsSystem->beginFrameParallel();
-    _graphicsSystem->update( _timeSinceLast );
+    _graphicsSystem->update( 0ul, _timeSinceLast );
     _graphicsSystem->finishFrameParallel();
     _graphicsSystem->finishFrame();
 }

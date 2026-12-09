@@ -39,7 +39,7 @@ namespace Demo
     //-----------------------------------------------------------------------------------
     LogicSystem::~LogicSystem() {}
     //-----------------------------------------------------------------------------------
-    void LogicSystem::finishFrameParallel()
+    void LogicSystem::finishFrameParallel( const uint64_t timeInGraphics )
     {
         if( mGameEntityManager )
             mGameEntityManager->finishFrameParallel();
@@ -64,7 +64,9 @@ namespace Demo
                 mAvailableTransformIdx.pop_front();
             }
 
-            this->queueSendMessage( mGraphicsSystem, Mq::LOGICFRAME_FINISHED, idxToSend );
+            const uint64_t dataToSend[2] = { idxToSend, timeInGraphics };
+
+            this->queueSendMessage( mGraphicsSystem, Mq::LOGICFRAME_FINISHED, dataToSend );
         }
 
         BaseSystem::finishFrameParallel();

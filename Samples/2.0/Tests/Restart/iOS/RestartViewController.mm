@@ -158,20 +158,27 @@ using namespace Demo;
     _timeSinceLast = std::min( 1.0, _timeSinceLast );  // Prevent from going haywire.
     _startTime = endTime;
 
+    _graphicsSystem->setAccumTimeSinceLastLogicFrame( _accumulator );
+
     while( _accumulator >= MainEntryPoints::Frametime && _logicSystem )
     {
+        const bool hadAvailableTransform = _logicSystem->hasAvailableTransformIdx();
+
         _logicSystem->beginFrameParallel();
         _logicSystem->update( static_cast<float>( MainEntryPoints::Frametime ) );
-        _logicSystem->finishFrameParallel();
+        _logicSystem->finishFrameParallel( 0ul );
 
         _logicSystem->finishFrame();
         _graphicsSystem->finishFrame();
 
         _accumulator -= MainEntryPoints::Frametime;
+
+        if( hadAvailableTransform )
+            _graphicsSystem->setAccumTimeSinceLastLogicFrame( _accumulator );
     }
 
     _graphicsSystem->beginFrameParallel();
-    _graphicsSystem->update( _timeSinceLast );
+    _graphicsSystem->update( 0ul, _timeSinceLast );
     _graphicsSystem->finishFrameParallel();
     if( !_logicSystem )
         _graphicsSystem->finishFrame();

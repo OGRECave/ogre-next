@@ -49,6 +49,8 @@ THE SOFTWARE.
 
 using namespace Demo;
 
+Ogre::Timer g_graphicsTimer;
+
 unsigned long renderThread( Ogre::ThreadHandle *threadHandle );
 unsigned long logicThread( Ogre::ThreadHandle *threadHandle );
 THREAD_DECLARE( renderThread );
@@ -116,6 +118,8 @@ unsigned long renderThreadApp( Ogre::ThreadHandle *threadHandle )
     GraphicsSystem *graphicsSystem = threadData->graphicsSystem;
     Ogre::Barrier *barrier = threadData->barrier;
 
+    g_graphicsTimer.reset();
+
     graphicsSystem->initialize( "Tutorial 06: Multithreading" );
     barrier->sync();
 
@@ -144,16 +148,14 @@ unsigned long renderThreadApp( Ogre::ThreadHandle *threadHandle )
 
     Ogre::Window *renderWindow = graphicsSystem->getRenderWindow();
 
-    Ogre::Timer timer;
-
-    Ogre::uint64 startTime = timer.getMicroseconds();
+    Ogre::uint64 startTime = g_graphicsTimer.getMicroseconds();
 
     double timeSinceLast = 1.0 / 60.0;
 
     while( !graphicsSystem->getQuit() )
     {
         graphicsSystem->beginFrameParallel();
-        graphicsSystem->update( static_cast<float>( timeSinceLast ) );
+        graphicsSystem->update( startTime, static_cast<float>( timeSinceLast ) );
         graphicsSystem->finishFrameParallel();
 
         if( !renderWindow->isVisible() )
@@ -162,7 +164,7 @@ unsigned long renderThreadApp( Ogre::ThreadHandle *threadHandle )
             Ogre::Threads::Sleep( 500 );
         }
 
-        Ogre::uint64 endTime = timer.getMicroseconds();
+        Ogre::uint64 endTime = g_graphicsTimer.getMicroseconds();
         timeSinceLast = double( endTime - startTime ) / 1000000.0;
         timeSinceLast = std::min( 1.0, timeSinceLast );  // Prevent from going haywire.
         startTime = endTime;
@@ -235,7 +237,7 @@ unsigned long logicThread( Ogre::ThreadHandle *threadHandle )
     {
         logicSystem->beginFrameParallel();
         logicSystem->update( static_cast<float>( MainEntryPoints::Frametime ) );
-        logicSystem->finishFrameParallel();
+        logicSystem->finishFrameParallel( g_graphicsTimer.getMicroseconds() );
 
         logicSystem->finishFrame();
 

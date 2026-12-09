@@ -142,7 +142,7 @@ extern int gCurrentFrameTimeIdx;
         ogreMetalView.presentationTime = presentationTime;
 
         _graphicsSystem->beginFrameParallel();
-        _graphicsSystem->update( static_cast<float>( cFrametime[gCurrentFrameTimeIdx] ) );
+        _graphicsSystem->update( 0ul, static_cast<float>( cFrametime[gCurrentFrameTimeIdx] ) );
         _graphicsSystem->finishFrameParallel();
         _graphicsSystem->finishFrame();
 
