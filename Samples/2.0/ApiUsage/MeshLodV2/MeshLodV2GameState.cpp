@@ -33,8 +33,6 @@
 #include "Vao/OgreVertexArrayObject.h"
 #include "Vao/OgreVertexBufferPacked.h"
 
-#include <SDL_keycode.h>
-
 using namespace Demo;
 
 namespace
