@@ -146,7 +146,7 @@ unsigned long renderThreadApp( Ogre::ThreadHandle *threadHandle )
         }
 
         if( gFakeFrameskip )
-            Ogre::Threads::Sleep( 120 );
+            Ogre::Threads::Sleep( 40 );
 
         Ogre::uint64 endTime = g_graphicsTimer.getMicroseconds();
         timeSinceLast = double( endTime - startTime ) / 1000000.0;
@@ -225,7 +225,7 @@ unsigned long logicThread( Ogre::ThreadHandle *threadHandle )
         logicSystem->finishFrame();
 
         if( gFakeSlowmo )
-            Ogre::Threads::Sleep( 120 );
+            Ogre::Threads::Sleep( 40 );
 
         if( !renderWindow->isVisible() )
         {

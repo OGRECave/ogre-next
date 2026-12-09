@@ -24,9 +24,9 @@ namespace Demo
     void GraphicsGameState::generateDebugText( float timeSinceLast, Ogre::String &outText )
     {
         TutorialGameState::generateDebugText( timeSinceLast, outText );
-        outText += "\nPress F2 to fake a GPU bottleneck (frame skip). ";
+        outText += "\nPress F2 to fake a GPU / CPU (Graphics) bottleneck (frame skip). ";
         outText += gFakeFrameskip ? "[On]" : "[Off]";
-        outText += "\nPress F3 to fake a CPU Logic bottleneck. ";
+        outText += "\nPress F3 to fake a CPU Simulation Logic bottleneck. ";
         outText += gFakeSlowmo ? "[On]" : "[Off]";
         outText += "\nPress F4 to enable interpolation. ";
         outText += mEnableInterpolation ? "[On]" : "[Off]";
@@ -51,7 +51,7 @@ namespace Demo
         float weight = mGraphicsSystem->getAccumTimeSinceLastLogicFrame() / (float)cFrametime;
 
         if( !mEnableInterpolation )
-            weight = 0;
+            weight = 1;
 
         mGraphicsSystem->updateGameEntities( mGraphicsSystem->getGameEntities( Ogre::SCENE_DYNAMIC ),
                                              weight );
