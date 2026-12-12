@@ -338,6 +338,7 @@ This section describes the common attributes of all particle emitters. Specific 
 -   [colour](@ref ParticleEmitterAttributes_colour)
 -   [colour_range_start](@ref ParticleEmitterAttributes_colour_range_start)
 -   [colour_range_end](@ref ParticleEmitterAttributes_colour_range_start)
+-   [colour_range_randomization](@ref ParticleEmitterAttributes_colour_range_randomization)
 -   [direction](@ref ParticleEmitterAttributes_direction)
 -   [direction_position_reference](@ref ParticleEmitterAttributes_direction_position_reference)
 -   [emission_rate](@ref ParticleEmitterAttributes_emission_rate)
@@ -386,6 +387,29 @@ example (generates random colours between red and blue):
    colour_range_end 0 0 1
 default: both 1 1 1 1
 ```
+
+## colour\_range\_randomization {#ParticleEmitterAttributes_colour_range_randomization}
+
+Controls how the colour of each emitted particle is chosen between [colour_range_start and colour_range_end](@ref ParticleEmitterAttributes_colour_range_start). This attribute has no effect when both range values are equal.
+
+```cpp
+format:  colour_range_randomization <box|linear>
+example: colour_range_randomization linear
+default: box
+```
+
+The options are:
+
+<dl compact="compact">
+<dt>box</dt> <dd>
+
+Randomizes each RGBA channel independently. This is the default behaviour for backwards compatibility, though often undesired unless you're trying to simulate colourful effects like fireworks. Because every channel gets its own random value, the resulting colour can lie anywhere inside the RGBA box defined by the two stops, not necessarily on the line between them. For example, a white-to-orange range can produce colours such as pink.
+
+</dd> <dt>linear</dt> <dd>
+
+Uses a single random value to interpolate all RGBA channels along the line between the two stops. The resulting colour is always on the line between `colour_range_start` and `colour_range_end`. This is usually what you want for effects such as sparks or fire, where the colour should transition cleanly between the two stops without drifting to unrelated hues.
+
+</dd> </dl>
 
 ## direction {#ParticleEmitterAttributes_direction}
 

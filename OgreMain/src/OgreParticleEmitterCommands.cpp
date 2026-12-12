@@ -80,6 +80,24 @@ namespace Ogre
                 StringConverter::parseColourValue( val ) );
         }
         //-----------------------------------------------------------------------
+        String CmdColourRangeRandomization::doGet( const void *target ) const
+        {
+            return static_cast<const ParticleEmitter *>( target )->getColourRangeRandomizationLinear()
+                       ? "linear"
+                       : "box";
+        }
+        void CmdColourRangeRandomization::doSet( void *target, const String &val )
+        {
+            if( val == "linear" )
+            {
+                static_cast<ParticleEmitter *>( target )->setColourRangeRandomizationLinear( true );
+            }
+            else if( val == "box" )
+            {
+                static_cast<ParticleEmitter *>( target )->setColourRangeRandomizationLinear( false );
+            }
+        }
+        //-----------------------------------------------------------------------
         String CmdDirection::doGet( const void *target ) const
         {
             return StringConverter::toString(

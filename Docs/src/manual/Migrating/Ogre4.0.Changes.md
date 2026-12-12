@@ -118,6 +118,16 @@ compositor_node RenderingNodeMsaa
 }
 ```
 
+## Particle emitter colour range randomization
+
+Particle emitters have a new `colour_range_randomization` script attribute that controls how colours are chosen between `colour_range_start` and `colour_range_end`:
+
+```text
+colour_range_randomization box|linear
+```
+
+`box` randomizes each RGBA channel independently and is the default, preserving the previous behaviour. `linear` uses a single random value to interpolate all channels along the line between both stops, avoiding colours that lie outside that line (for example, pink appearing between white and orange). Use `linear` for effects such as sparks where the colour should stay between the two stops.
+
 ## New initialization step
 
 If you plan on using Alpha Hashing, we provide both blue and white noise.

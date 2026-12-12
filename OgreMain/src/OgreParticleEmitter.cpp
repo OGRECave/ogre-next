@@ -38,6 +38,7 @@ namespace Ogre
     EmitterCommands::CmdColour ParticleEmitter::msColourCmd;
     EmitterCommands::CmdColourRangeStart ParticleEmitter::msColourRangeStartCmd;
     EmitterCommands::CmdColourRangeEnd ParticleEmitter::msColourRangeEndCmd;
+    EmitterCommands::CmdColourRangeRandomization ParticleEmitter::msColourRangeRandomizationCmd;
     EmitterCommands::CmdDirection ParticleEmitter::msDirectionCmd;
     EmitterCommands::CmdUp ParticleEmitter::msUpCmd;
     EmitterCommands::CmdDirPositionRef ParticleEmitter::msDirPositionRefCmd;
@@ -79,6 +80,7 @@ namespace Ogre
         mMaxTTL = mMinTTL = 5;
         mPosition = Vector3::ZERO;
         mColourRangeStart = mColourRangeEnd = ColourValue::White;
+        mColourRangeRandomizationLinear = false;
         mEnabled = true;
         mRemainder = 0;
         mName = BLANKSTRING;
@@ -303,16 +305,26 @@ namespace Ogre
     {
         if( mColourRangeStart != mColourRangeEnd )
         {
-            // Randomise
-            // Real t = Math::UnitRandom();
-            destColour.r = mColourRangeStart.r +
-                           ( Math::UnitRandom() * ( mColourRangeEnd.r - mColourRangeStart.r ) );
-            destColour.g = mColourRangeStart.g +
-                           ( Math::UnitRandom() * ( mColourRangeEnd.g - mColourRangeStart.g ) );
-            destColour.b = mColourRangeStart.b +
-                           ( Math::UnitRandom() * ( mColourRangeEnd.b - mColourRangeStart.b ) );
-            destColour.a = mColourRangeStart.a +
-                           ( Math::UnitRandom() * ( mColourRangeEnd.a - mColourRangeStart.a ) );
+            if( mColourRangeRandomizationLinear )
+            {
+                // Use a single random value so the result always lies on the line between the
+                // range start and end.
+                const Real t = Math::UnitRandom();
+                destColour = mColourRangeStart + ( mColourRangeEnd - mColourRangeStart ) * t;
+            }
+            else
+            {
+                // Randomise each channel independently. This is the legacy behaviour and allows
+                // colours outside the line between the range start and end.
+                destColour.r = mColourRangeStart.r +
+                               ( Math::UnitRandom() * ( mColourRangeEnd.r - mColourRangeStart.r ) );
+                destColour.g = mColourRangeStart.g +
+                               ( Math::UnitRandom() * ( mColourRangeEnd.g - mColourRangeStart.g ) );
+                destColour.b = mColourRangeStart.b +
+                               ( Math::UnitRandom() * ( mColourRangeEnd.b - mColourRangeStart.b ) );
+                destColour.a = mColourRangeStart.a +
+                               ( Math::UnitRandom() * ( mColourRangeEnd.a - mColourRangeStart.a ) );
+            }
         }
         else
         {
@@ -345,6 +357,14 @@ namespace Ogre
                           "The end of a range of colours to be assigned to emitted particles.",
                           PT_COLOURVALUE ),
             &msColourRangeEndCmd );
+
+        dict->addParameter(
+            ParameterDef( "colour_range_randomization",
+                          "How colours are chosen between colour_range_start and colour_range_end. "
+                          "Options are 'box' (randomize each RGBA channel independently; default) "
+                          "and 'linear' (interpolate along the line between both colours).",
+                          PT_STRING ),
+            &msColourRangeRandomizationCmd );
 
         dict->addParameter(
             ParameterDef( "direction", "The base direction of the emitter.", PT_VECTOR3 ),
@@ -475,6 +495,16 @@ namespace Ogre
     void ParticleEmitter::setColourRangeStart( const ColourValue &val ) { mColourRangeStart = val; }
     //-----------------------------------------------------------------------
     void ParticleEmitter::setColourRangeEnd( const ColourValue &val ) { mColourRangeEnd = val; }
+    //-----------------------------------------------------------------------
+    void ParticleEmitter::setColourRangeRandomizationLinear( bool linear )
+    {
+        mColourRangeRandomizationLinear = linear;
+    }
+    //-----------------------------------------------------------------------
+    bool ParticleEmitter::getColourRangeRandomizationLinear() const
+    {
+        return mColourRangeRandomizationLinear;
+    }
     //-----------------------------------------------------------------------
     void ParticleEmitter::setEnabled( bool enabled )
     {

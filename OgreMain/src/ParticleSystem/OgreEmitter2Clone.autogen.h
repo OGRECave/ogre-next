@@ -20,6 +20,7 @@ void EmitterDefData::_cloneFrom( const EmitterDefData *_original )
     this->mMaxTTL = original->mMaxTTL;
     this->mColourRangeStart = original->mColourRangeStart;
     this->mColourRangeEnd = original->mColourRangeEnd;
+    this->mColourRangeRandomizationLinear = original->mColourRangeRandomizationLinear;
     this->mEnabled = original->mEnabled;
     this->mStartTime = original->mStartTime;
     this->mDurationMin = original->mDurationMin;

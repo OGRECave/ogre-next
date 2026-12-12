@@ -73,6 +73,14 @@ namespace Ogre
         };
 
         /// Command object for particle emitter  - see ParamCommand
+        class _OgreExport CmdColourRangeRandomization final : public ParamCommand
+        {
+        public:
+            String doGet( const void *target ) const override;
+            void   doSet( void *target, const String &val ) override;
+        };
+
+        /// Command object for particle emitter  - see ParamCommand
         class _OgreExport CmdDirection final : public ParamCommand
         {
         public:

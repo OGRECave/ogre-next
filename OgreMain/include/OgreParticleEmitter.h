@@ -72,29 +72,30 @@ namespace Ogre
     {
     protected:
         // Command object for setting / getting parameters
-        static EmitterCommands::CmdAngle            msAngleCmd;
-        static EmitterCommands::CmdColour           msColourCmd;
-        static EmitterCommands::CmdColourRangeStart msColourRangeStartCmd;
-        static EmitterCommands::CmdColourRangeEnd   msColourRangeEndCmd;
-        static EmitterCommands::CmdDirection        msDirectionCmd;
-        static EmitterCommands::CmdUp               msUpCmd;
-        static EmitterCommands::CmdDirPositionRef   msDirPositionRefCmd;
-        static EmitterCommands::CmdEmissionRate     msEmissionRateCmd;
-        static EmitterCommands::CmdMaxTTL           msMaxTTLCmd;
-        static EmitterCommands::CmdMaxVelocity      msMaxVelocityCmd;
-        static EmitterCommands::CmdMinTTL           msMinTTLCmd;
-        static EmitterCommands::CmdMinVelocity      msMinVelocityCmd;
-        static EmitterCommands::CmdPosition         msPositionCmd;
-        static EmitterCommands::CmdTTL              msTTLCmd;
-        static EmitterCommands::CmdVelocity         msVelocityCmd;
-        static EmitterCommands::CmdDuration         msDurationCmd;
-        static EmitterCommands::CmdMinDuration      msMinDurationCmd;
-        static EmitterCommands::CmdMaxDuration      msMaxDurationCmd;
-        static EmitterCommands::CmdRepeatDelay      msRepeatDelayCmd;
-        static EmitterCommands::CmdMinRepeatDelay   msMinRepeatDelayCmd;
-        static EmitterCommands::CmdMaxRepeatDelay   msMaxRepeatDelayCmd;
-        static EmitterCommands::CmdName             msNameCmd;
-        static EmitterCommands::CmdEmittedEmitter   msEmittedEmitterCmd;
+        static EmitterCommands::CmdAngle                    msAngleCmd;
+        static EmitterCommands::CmdColour                   msColourCmd;
+        static EmitterCommands::CmdColourRangeStart         msColourRangeStartCmd;
+        static EmitterCommands::CmdColourRangeEnd           msColourRangeEndCmd;
+        static EmitterCommands::CmdDirection                msDirectionCmd;
+        static EmitterCommands::CmdUp                       msUpCmd;
+        static EmitterCommands::CmdDirPositionRef           msDirPositionRefCmd;
+        static EmitterCommands::CmdEmissionRate             msEmissionRateCmd;
+        static EmitterCommands::CmdMaxTTL                   msMaxTTLCmd;
+        static EmitterCommands::CmdMaxVelocity              msMaxVelocityCmd;
+        static EmitterCommands::CmdMinTTL                   msMinTTLCmd;
+        static EmitterCommands::CmdMinVelocity              msMinVelocityCmd;
+        static EmitterCommands::CmdPosition                 msPositionCmd;
+        static EmitterCommands::CmdTTL                      msTTLCmd;
+        static EmitterCommands::CmdVelocity                 msVelocityCmd;
+        static EmitterCommands::CmdDuration                 msDurationCmd;
+        static EmitterCommands::CmdMinDuration              msMinDurationCmd;
+        static EmitterCommands::CmdMaxDuration              msMaxDurationCmd;
+        static EmitterCommands::CmdRepeatDelay              msRepeatDelayCmd;
+        static EmitterCommands::CmdMinRepeatDelay           msMinRepeatDelayCmd;
+        static EmitterCommands::CmdMaxRepeatDelay           msMaxRepeatDelayCmd;
+        static EmitterCommands::CmdName                     msNameCmd;
+        static EmitterCommands::CmdEmittedEmitter           msEmittedEmitterCmd;
+        static EmitterCommands::CmdColourRangeRandomization msColourRangeRandomizationCmd;
 
         /// Parent particle system
         ParticleSystem *mParent;
@@ -128,6 +129,10 @@ namespace Ogre
         ColourValue mColourRangeStart;
         /// Initial colour of particles (range end)
         ColourValue mColourRangeEnd;
+        /// When true, a single random value interpolates all RGBA channels along the line between
+        /// mColourRangeStart and mColourRangeEnd. When false (default), each channel is randomized
+        /// independently, producing colours anywhere inside the RGBA box.
+        bool mColourRangeRandomizationLinear;
 
         /// Whether this emitter is currently enabled (defaults to true)
         bool mEnabled;
@@ -395,6 +400,16 @@ namespace Ogre
         virtual const ColourValue &getColourRangeStart() const;
         /** Gets the maximum colour of particles to be emitted. */
         virtual const ColourValue &getColourRangeEnd() const;
+
+        /** Sets how colours are randomized between the colour range start and end.
+        @param linear
+            When true, a single random value interpolates all RGBA channels along the line between
+            the range start and end. When false (default), each channel is randomized independently,
+            producing colours anywhere inside the RGBA box.
+        */
+        void setColourRangeRandomizationLinear( bool linear );
+        /** Gets whether colours are randomized linearly between the range start and end. */
+        bool getColourRangeRandomizationLinear() const;
 
         /** Gets the number of particles which this emitter would like to emit based on the time elapsed.
         @remarks
