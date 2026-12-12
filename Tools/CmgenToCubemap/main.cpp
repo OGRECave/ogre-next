@@ -165,7 +165,11 @@ int main( int argc, const char *argv[] )
                 // Mip 0 Face 0 was already loaded
                 filename.clear();
                 filename.a( "m", mip, faceNames[face], ".", extension );
-                loadIntoImage( folderPath, filename.c_str(), faceImage );
+                if( !loadIntoImage( folderPath, filename.c_str(), faceImage ) )
+                {
+                    fprintf( stderr, "Could not open %s%s\n", folderPath.c_str(), filename.c_str() );
+                    return -1;
+                }
             }
 
             TextureBox srcBox = faceImage.getData( 0u );
