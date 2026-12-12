@@ -1,5 +1,13 @@
 var NAVTREEINDEX60 =
 {
+"class_ogre_1_1_node.html#ade4a8283f41882f4b6c70acbe9f27c61":[6,0,1,34,62],
+"class_ogre_1_1_node.html#ade4a8283f41882f4b6c70acbe9f27c61":[6,2,11,34,62],
+"class_ogre_1_1_node.html#ae17b2a4b91e5213ca68c106a3b6f79a4":[6,0,1,34,66],
+"class_ogre_1_1_node.html#ae17b2a4b91e5213ca68c106a3b6f79a4":[6,2,11,34,66],
+"class_ogre_1_1_node.html#ae4bfe1d06442abf69042794c75d783fe":[6,0,1,34,75],
+"class_ogre_1_1_node.html#ae4bfe1d06442abf69042794c75d783fe":[6,2,11,34,75],
+"class_ogre_1_1_node.html#ae7fb5e2347952b43bfb7b91139364e2b":[6,0,1,34,12],
+"class_ogre_1_1_node.html#ae7fb5e2347952b43bfb7b91139364e2b":[6,2,11,34,12],
 "class_ogre_1_1_node.html#ae81ba6d6e1e81661f6eff1b2729caaa5":[6,0,1,34,55],
 "class_ogre_1_1_node.html#ae81ba6d6e1e81661f6eff1b2729caaa5":[6,2,11,34,55],
 "class_ogre_1_1_node.html#ae98ec089fda531aa72b7200d4bc98f03":[6,0,1,34,45],
@@ -241,13 +249,5 @@ var NAVTREEINDEX60 =
 "class_ogre_1_1_p_s_s_m_shadow_camera_setup.html":[6,0,1,38],
 "class_ogre_1_1_p_s_s_m_shadow_camera_setup.html":[6,2,11,38],
 "class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a250c5d3f160670c9631a765c4b149dd8":[6,0,1,38,3],
-"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a250c5d3f160670c9631a765c4b149dd8":[6,2,11,38,3],
-"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a37346e8bd4782596307ab361d6160d30":[6,0,1,38,4],
-"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a37346e8bd4782596307ab361d6160d30":[6,2,11,38,4],
-"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a4f16797f8c4fcee30141e5dd0690e647":[6,0,1,38,12],
-"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a4f16797f8c4fcee30141e5dd0690e647":[6,2,11,38,12],
-"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a5000b20f43bea556bcdd994550f1f0ab":[6,0,1,38,13],
-"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a5000b20f43bea556bcdd994550f1f0ab":[6,2,11,38,13],
-"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a5548d4c6f2efe9e45e1ba0229e97f458":[6,0,1,38,6],
-"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a5548d4c6f2efe9e45e1ba0229e97f458":[6,2,11,38,6]
+"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a250c5d3f160670c9631a765c4b149dd8":[6,2,11,38,3]
 };

@@ -389,7 +389,7 @@ Emitting Emitters</h2>
 </dl>
 <dl class="section note"><dt>Note</dt><dd><b>PFX2:</b> It is not currently possible to emit emitters.</dd></dl>
 <p><a class="anchor" id="Particle-Emitter-Attributes"></a> <a class="anchor" id="Particle-Emitter-Attributes-1"></a></p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md121"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md122"></a>
 Common Emitter Attributes</h2>
 <p>This section describes the common attributes of all particle emitters. Specific emitter types may also support their own extra attributes.</p>
 <ul>
@@ -397,6 +397,7 @@ Common Emitter Attributes</h2>
 <li><a class="el" href="#ParticleEmitterAttributes_colour">colour</a></li>
 <li><a class="el" href="#ParticleEmitterAttributes_colour_range_start">colour_range_start</a></li>
 <li><a class="el" href="#ParticleEmitterAttributes_colour_range_start">colour_range_end</a></li>
+<li><a class="el" href="#ParticleEmitterAttributes_colour_range_randomization">colour_range_randomization</a></li>
 <li><a class="el" href="#ParticleEmitterAttributes_direction">direction</a></li>
 <li><a class="el" href="#ParticleEmitterAttributes_direction_position_reference">direction_position_reference</a></li>
 <li><a class="el" href="#ParticleEmitterAttributes_emission_rate">emission_rate</a></li>
@@ -434,7 +435,26 @@ colour_range_start &amp; colour_range_end</h2>
 <div class="line">   colour_range_start 1 0 0</div>
 <div class="line">   colour_range_end 0 0 1</div>
 <div class="line">default: both 1 1 1 1</div>
-</div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="ParticleEmitterAttributes_direction"></a>
+</div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="ParticleEmitterAttributes_colour_range_randomization"></a>
+colour_range_randomization</h2>
+<p>Controls how the colour of each emitted particle is chosen between <a class="el" href="#ParticleEmitterAttributes_colour_range_start">colour_range_start and colour_range_end</a>. This attribute has no effect when both range values are equal.</p>
+<div class="fragment"><div class="line">format:  colour_range_randomization &lt;box|linear&gt;</div>
+<div class="line">example: colour_range_randomization linear</div>
+<div class="line"><span class="keywordflow">default</span>: box</div>
+</div><!-- fragment --><p>The options are:</p>
+<dl compact="compact">
+<dt>box </dt>
+<dd><p class="startdd"></p>
+<p class="interdd">Randomizes each RGBA channel independently. This is the default behaviour for backwards compatibility, though often undesired unless you're trying to simulate colourful effects like fireworks. Because every channel gets its own random value, the resulting colour can lie anywhere inside the RGBA box defined by the two stops, not necessarily on the line between them. For example, a white-to-orange range can produce colours such as pink.</p>
+<p class="enddd"></p>
+</dd>
+<dt>linear </dt>
+<dd><p class="startdd"></p>
+<p class="interdd">Uses a single random value to interpolate all RGBA channels along the line between the two stops. The resulting colour is always on the line between <span class="tt">colour_range_start</span> and <span class="tt">colour_range_end</span>. This is usually what you want for effects such as sparks or fire, where the colour should transition cleanly between the two stops without drifting to unrelated hues.</p>
+<p class="enddd"></p>
+</dd>
+</dl>
+<h2 class="doxsection"><a class="anchor" id="ParticleEmitterAttributes_direction"></a>
 direction</h2>
 <p>Sets the direction of the emitter. This is relative to the SceneNode which the particle system is attached to, meaning that as with other movable objects changing the orientation of the node will also move the emitter.</p>
 <div class="fragment"><div class="line">format:  direction &lt;x&gt; &lt;y&gt; &lt;z&gt;</div>

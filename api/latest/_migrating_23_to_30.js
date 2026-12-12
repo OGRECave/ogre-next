@@ -1,8 +1,8 @@
 var _migrating_23_to_30 =
 [
     [ "Resolving Merge Conflicts in Ogre-Next 3.0", "_resolving_merge_conflicts30.html", [
-      [ "Notes:", "_resolving_merge_conflicts30.html#autotoc_md84", null ],
-      [ "Batch Script", "_resolving_merge_conflicts30.html#autotoc_md85", null ]
+      [ "Notes:", "_resolving_merge_conflicts30.html#autotoc_md85", null ],
+      [ "Batch Script", "_resolving_merge_conflicts30.html#autotoc_md86", null ]
     ] ],
     [ "What's new in Ogre-Next 3.0", "_ogre30_changes.html", [
       [ "Ogre to OgreNext name migration", "_ogre30_changes.html#autotoc_md52", null ],
@@ -12,23 +12,23 @@ var _migrating_23_to_30 =
       [ "Move to C++11 and general cleanup", "_ogre30_changes.html#autotoc_md56", null ]
     ] ],
     [ "PBR / PBS Changes in 3.0", "_p_b_s_changes_in30.html", [
-      [ "Short version", "_p_b_s_changes_in30.html#autotoc_md71", null ],
-      [ "Long version", "_p_b_s_changes_in30.html#autotoc_md72", [
-        [ "Direct Lighting", "_p_b_s_changes_in30.html#autotoc_md73", [
-          [ "Fresnel Diffuse is no longer considered", "_p_b_s_changes_in30.html#autotoc_md74", [
-            [ "Raffaele's comments:", "_p_b_s_changes_in30.html#autotoc_md75", null ],
-            [ "Default-enable to diffuse fresnel", "_p_b_s_changes_in30.html#autotoc_md76", null ]
+      [ "Short version", "_p_b_s_changes_in30.html#autotoc_md72", null ],
+      [ "Long version", "_p_b_s_changes_in30.html#autotoc_md73", [
+        [ "Direct Lighting", "_p_b_s_changes_in30.html#autotoc_md74", [
+          [ "Fresnel Diffuse is no longer considered", "_p_b_s_changes_in30.html#autotoc_md75", [
+            [ "Raffaele's comments:", "_p_b_s_changes_in30.html#autotoc_md76", null ],
+            [ "Default-enable to diffuse fresnel", "_p_b_s_changes_in30.html#autotoc_md77", null ]
           ] ],
-          [ "Geometric Term change", "_p_b_s_changes_in30.html#autotoc_md77", null ],
-          [ "Metalness change", "_p_b_s_changes_in30.html#autotoc_md78", null ]
+          [ "Geometric Term change", "_p_b_s_changes_in30.html#autotoc_md78", null ],
+          [ "Metalness change", "_p_b_s_changes_in30.html#autotoc_md79", null ]
         ] ],
-        [ "IBL", "_p_b_s_changes_in30.html#autotoc_md79", [
-          [ "IBL Diffuse", "_p_b_s_changes_in30.html#autotoc_md80", [
-            [ "Multiplication by PI", "_p_b_s_changes_in30.html#autotoc_md81", null ]
+        [ "IBL", "_p_b_s_changes_in30.html#autotoc_md80", [
+          [ "IBL Diffuse", "_p_b_s_changes_in30.html#autotoc_md81", [
+            [ "Multiplication by PI", "_p_b_s_changes_in30.html#autotoc_md82", null ]
           ] ],
-          [ "IBL Specular", "_p_b_s_changes_in30.html#autotoc_md82", null ]
+          [ "IBL Specular", "_p_b_s_changes_in30.html#autotoc_md83", null ]
         ] ]
       ] ],
-      [ "Hemisphere Ambient Lighting changes", "_p_b_s_changes_in30.html#autotoc_md83", null ]
+      [ "Hemisphere Ambient Lighting changes", "_p_b_s_changes_in30.html#autotoc_md84", null ]
     ] ]
 ];

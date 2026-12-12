@@ -1,5 +1,13 @@
 var NAVTREEINDEX45 =
 {
+"class_ogre_1_1_hlms_manager.html#a74c97e1023368e51fc88a06d3c562f04":[6,2,10,75,40],
+"class_ogre_1_1_hlms_manager.html#a793b59a32f71b92f6424f09e4c0e1d7e":[6,2,10,75,1],
+"class_ogre_1_1_hlms_manager.html#a83128e403b0090b767d408b07914cdb7":[6,2,10,75,51],
+"class_ogre_1_1_hlms_manager.html#a853ebd3c26ffb6e1ebc0563536a80c05":[6,2,10,75,8],
+"class_ogre_1_1_hlms_manager.html#a885e5bb4bf16c313adec6d194aa37fd9":[6,2,10,75,46],
+"class_ogre_1_1_hlms_manager.html#a88b378bdbc02a1ab192e2bf3eb41ef62":[6,2,10,75,17],
+"class_ogre_1_1_hlms_manager.html#a8a2d293e9ccbaf4da452c4cab3bf9a67":[6,2,10,75,0],
+"class_ogre_1_1_hlms_manager.html#a8db5df7807fd1f755fbc4e350daca9e7":[6,2,10,75,50],
 "class_ogre_1_1_hlms_manager.html#a9055920cdff6205026786e77f142b3b1":[6,2,10,75,10],
 "class_ogre_1_1_hlms_manager.html#a927435e4f15dd43dba69e754848c0bd9":[6,2,10,75,23],
 "class_ogre_1_1_hlms_manager.html#a9609ef7f01a693e43b34c3fb4151ace3":[6,2,10,75,4],
@@ -241,13 +249,5 @@ var NAVTREEINDEX45 =
 "class_ogre_1_1_hollow_ellipsoid_emitter.html":[8,0,0,492],
 "class_ogre_1_1_hollow_ellipsoid_emitter.html#a1bdc5012eeece3f155dbf97262b983c2":[7,0,0,522,9],
 "class_ogre_1_1_hollow_ellipsoid_emitter.html#a1bdc5012eeece3f155dbf97262b983c2":[8,0,0,492,9],
-"class_ogre_1_1_hollow_ellipsoid_emitter.html#a4bbd4a5d8fbd1eba9c15ffefaf480f0d":[7,0,0,522,6],
-"class_ogre_1_1_hollow_ellipsoid_emitter.html#a4bbd4a5d8fbd1eba9c15ffefaf480f0d":[8,0,0,492,6],
-"class_ogre_1_1_hollow_ellipsoid_emitter.html#a4ccd235ed9b9b77b70792a79fd02a00d":[7,0,0,522,7],
-"class_ogre_1_1_hollow_ellipsoid_emitter.html#a4ccd235ed9b9b77b70792a79fd02a00d":[8,0,0,492,7],
-"class_ogre_1_1_hollow_ellipsoid_emitter.html#a50872b5c1f21dbb89abb5ed9588bd503":[7,0,0,522,5],
-"class_ogre_1_1_hollow_ellipsoid_emitter.html#a50872b5c1f21dbb89abb5ed9588bd503":[8,0,0,492,5],
-"class_ogre_1_1_hollow_ellipsoid_emitter.html#a564431ca11aafbe0c83f5bb753fddd5c":[7,0,0,522,8],
-"class_ogre_1_1_hollow_ellipsoid_emitter.html#a564431ca11aafbe0c83f5bb753fddd5c":[8,0,0,492,8],
-"class_ogre_1_1_hollow_ellipsoid_emitter.html#a79332712d3aa045e1b459970c4236f34":[7,0,0,522,4]
+"class_ogre_1_1_hollow_ellipsoid_emitter.html#a4bbd4a5d8fbd1eba9c15ffefaf480f0d":[7,0,0,522,6]
 };

@@ -1,0 +1,5 @@
+<map id="Ogre::EmitterCommands::CmdColourRangeRandomization" name="Ogre::EmitterCommands::CmdColourRangeRandomization">
+<area shape="rect" id="Node000001" title="Command object for particle emitter &#45; see ParamCommand." alt="" coords="5,81,246,126"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="41,5,210,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,47,128,81,123,79,124,51"/>
+</map>

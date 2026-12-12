@@ -1,5 +1,7 @@
 var NAVTREEINDEX21 =
 {
+"class_ogre_1_1_compositor_workspace_listener.html#aa48c3669cc7eea1407af04641a48b955":[6,2,1,36,5],
+"class_ogre_1_1_compositor_workspace_listener.html#aad6aea0f666028295c3efa9dc41eaceb":[6,2,1,36,8],
 "class_ogre_1_1_compositor_workspace_listener.html#aafb1faa16a3a3f920edf5d356160ed3e":[6,2,1,36,3],
 "class_ogre_1_1_compositor_workspace_translator.html":[6,2,2,24],
 "class_ogre_1_1_compositor_workspace_translator.html#a2c1cd98d1ae16bfbac6d8dfd0684e463":[6,2,2,24,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX21 =
 "class_ogre_1_1_create_high_level_gpu_program_script_compiler_event.html#a10457733cc1c4d6240ec83f8646053dd":[6,2,2,36,3],
 "class_ogre_1_1_create_high_level_gpu_program_script_compiler_event.html#a19f3cdde73274ca712b7920dce8e43a5":[6,2,2,36,4],
 "class_ogre_1_1_create_high_level_gpu_program_script_compiler_event.html#a34dd09b89f48c5049996ad1bbb658871":[6,2,2,36,6],
-"class_ogre_1_1_create_high_level_gpu_program_script_compiler_event.html#a581f63322ca90c89720be8fe682e0346":[6,2,2,36,7],
-"class_ogre_1_1_create_high_level_gpu_program_script_compiler_event.html#a7c525a5b56ad39bd0fbb64486e153b7b":[6,2,2,36,0],
-"class_ogre_1_1_create_high_level_gpu_program_script_compiler_event.html#a84d7987ba8fcf1a4360b073e65245513":[6,2,2,36,1]
+"class_ogre_1_1_create_high_level_gpu_program_script_compiler_event.html#a581f63322ca90c89720be8fe682e0346":[6,2,2,36,7]
 };

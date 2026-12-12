@@ -1,5 +1,15 @@
 var NAVTREEINDEX126 =
 {
+"struct_ogre_1_1_lod_config_1_1_advanced.html#af0b0ebeed034ed3d63ea1bfc3c36fab0":[8,0,0,564,0,4],
+"struct_ogre_1_1_lod_data.html":[7,0,0,596],
+"struct_ogre_1_1_lod_data.html":[8,0,0,566],
+"struct_ogre_1_1_lod_data.html#a099655da5bd76120d177aeface26d335":[7,0,0,596,17],
+"struct_ogre_1_1_lod_data.html#a099655da5bd76120d177aeface26d335":[8,0,0,566,17],
+"struct_ogre_1_1_lod_data.html#a0f4bf72e9fc1962cbc394affa672451a":[7,0,0,596,21],
+"struct_ogre_1_1_lod_data.html#a0f4bf72e9fc1962cbc394affa672451a":[8,0,0,566,21],
+"struct_ogre_1_1_lod_data.html#a1b374936692e279550e2a49760f70c39":[7,0,0,596,13],
+"struct_ogre_1_1_lod_data.html#a1b374936692e279550e2a49760f70c39":[8,0,0,566,13],
+"struct_ogre_1_1_lod_data.html#a32cd8e13260aee70438200ab684d235c":[7,0,0,596,14],
 "struct_ogre_1_1_lod_data.html#a32cd8e13260aee70438200ab684d235c":[8,0,0,566,14],
 "struct_ogre_1_1_lod_data.html#a3cb3b991e80bfd68dae64c445b9743ed":[7,0,0,596,25],
 "struct_ogre_1_1_lod_data.html#a3cb3b991e80bfd68dae64c445b9743ed":[8,0,0,566,25],
@@ -239,15 +249,5 @@ var NAVTREEINDEX126 =
 "struct_ogre_1_1_lw_string_1_1_float.html#a4d2b51c6b067dbf24f881a184279f88f":[8,0,0,595,1,0],
 "struct_ogre_1_1_lw_string_1_1_float.html#a9368637d8d9f4b9c67f9e9d3a51b60ba":[7,0,0,625,1,1],
 "struct_ogre_1_1_lw_string_1_1_float.html#a9368637d8d9f4b9c67f9e9d3a51b60ba":[8,0,0,595,1,1],
-"struct_ogre_1_1_lw_string_1_1_float.html#a9c747d7f6f5e6e39aeaa9713f6496e89":[7,0,0,625,1,3],
-"struct_ogre_1_1_lw_string_1_1_float.html#a9c747d7f6f5e6e39aeaa9713f6496e89":[8,0,0,595,1,3],
-"struct_ogre_1_1_lw_string_1_1_float.html#ad593bbf5c32819d9c0cd976318b3040d":[7,0,0,625,1,2],
-"struct_ogre_1_1_lw_string_1_1_float.html#ad593bbf5c32819d9c0cd976318b3040d":[8,0,0,595,1,2],
-"struct_ogre_1_1_material_script_program_definition.html":[6,2,5,16],
-"struct_ogre_1_1_material_script_program_definition.html#a108548c87a44d6966a929252ee1e31e6":[6,2,5,16,6],
-"struct_ogre_1_1_material_script_program_definition.html#a4fdff24708148cef3ede00b2e6abade8":[6,2,5,16,9],
-"struct_ogre_1_1_material_script_program_definition.html#a634973d853b04b2cf2af2133d504b257":[6,2,5,16,1],
-"struct_ogre_1_1_material_script_program_definition.html#a71d6628fda7a428d149f7f53dcbf86dc":[6,2,5,16,3],
-"struct_ogre_1_1_material_script_program_definition.html#a7d0607b541edd5abfc19a1e933eed431":[6,2,5,16,5],
-"struct_ogre_1_1_material_script_program_definition.html#a8392666564161eed2e77efed86ead9fd":[6,2,5,16,8]
+"struct_ogre_1_1_lw_string_1_1_float.html#a9c747d7f6f5e6e39aeaa9713f6496e89":[7,0,0,625,1,3]
 };

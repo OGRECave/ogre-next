@@ -1,5 +1,13 @@
 var NAVTREEINDEX61 =
 {
+"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a37346e8bd4782596307ab361d6160d30":[6,0,1,38,4],
+"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a37346e8bd4782596307ab361d6160d30":[6,2,11,38,4],
+"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a4f16797f8c4fcee30141e5dd0690e647":[6,0,1,38,12],
+"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a4f16797f8c4fcee30141e5dd0690e647":[6,2,11,38,12],
+"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a5000b20f43bea556bcdd994550f1f0ab":[6,0,1,38,13],
+"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a5000b20f43bea556bcdd994550f1f0ab":[6,2,11,38,13],
+"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a5548d4c6f2efe9e45e1ba0229e97f458":[6,0,1,38,6],
+"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a5548d4c6f2efe9e45e1ba0229e97f458":[6,2,11,38,6],
 "class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a8c61310445509a180778b3971c057958":[6,0,1,38,2],
 "class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a8c61310445509a180778b3971c057958":[6,2,11,38,2],
 "class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a9375773578b060cca8cb221cfffc387f":[6,0,1,38,10],
@@ -241,13 +249,5 @@ var NAVTREEINDEX61 =
 "class_ogre_1_1_paged_world_section.html#a7acdd052956514f680b7ad2ec103d522":[6,1,0,9,17],
 "class_ogre_1_1_paged_world_section.html#a8079567efda9298ba00516ddd41b0911":[6,1,0,9,36],
 "class_ogre_1_1_paged_world_section.html#a871d56cd48e818c61bd4b3bae305e063":[6,1,0,9,0],
-"class_ogre_1_1_paged_world_section.html#a9479d0ae02a6b258f7eea12526561cb2":[6,1,0,9,6],
-"class_ogre_1_1_paged_world_section.html#a95709472b243e346dd0be46b05927beb":[6,1,0,9,39],
-"class_ogre_1_1_paged_world_section.html#aa05961d63f7a427e11b96ec9e03578d0":[6,1,0,9,22],
-"class_ogre_1_1_paged_world_section.html#aaa6b154867333965d148b184c5bffb0b":[6,1,0,9,21],
-"class_ogre_1_1_paged_world_section.html#ab6144d3304276aedd2e78d3c0da044cc":[6,1,0,9,28],
-"class_ogre_1_1_paged_world_section.html#ab719550f4970c6ec32e949bd0ab79b4a":[6,1,0,9,7],
-"class_ogre_1_1_paged_world_section.html#abcbf4e5ec184b0b71263a4cbf64a0e17":[6,1,0,9,20],
-"class_ogre_1_1_paged_world_section.html#abdc7575c0502aa8bd7ecb736eb7eb64e":[6,1,0,9,23],
-"class_ogre_1_1_paged_world_section.html#abe9c62faaf0626e67cd74237e24677cb":[6,1,0,9,16]
+"class_ogre_1_1_paged_world_section.html#a9479d0ae02a6b258f7eea12526561cb2":[6,1,0,9,6]
 };

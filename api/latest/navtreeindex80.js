@@ -1,5 +1,15 @@
 var NAVTREEINDEX80 =
 {
+"class_ogre_1_1_static_cache.html#a5b61f6d3a1c376811aedbd7718890d99":[7,0,0,938,2],
+"class_ogre_1_1_static_cache.html#a5b61f6d3a1c376811aedbd7718890d99":[8,0,0,908,2],
+"class_ogre_1_1_static_cache.html#a98387ba5e5f61b22c0933ed2f3dfb303":[7,0,0,938,5],
+"class_ogre_1_1_static_cache.html#a98387ba5e5f61b22c0933ed2f3dfb303":[8,0,0,908,5],
+"class_ogre_1_1_static_cache.html#abf9d854f82e9e25fb410be84941890ee":[7,0,0,938,3],
+"class_ogre_1_1_static_cache.html#abf9d854f82e9e25fb410be84941890ee":[8,0,0,908,3],
+"class_ogre_1_1_static_cache.html#af58d3151d8bbfa0a07d6fefad4df0b99":[7,0,0,938,1],
+"class_ogre_1_1_static_cache.html#af58d3151d8bbfa0a07d6fefad4df0b99":[8,0,0,908,1],
+"class_ogre_1_1_std_list.html":[7,0,0,940],
+"class_ogre_1_1_std_list.html":[8,0,0,910],
 "class_ogre_1_1_std_map.html":[7,0,0,941],
 "class_ogre_1_1_std_map.html":[8,0,0,911],
 "class_ogre_1_1_std_multi_map.html":[7,0,0,942],
@@ -239,15 +249,5 @@ var NAVTREEINDEX80 =
 "class_ogre_1_1_tag_point.html#a3f5d5fdda5165b719eae12aac7447ab7":[6,2,0,9,6],
 "class_ogre_1_1_tag_point.html#a46c521c0f9d2bd52844e9131644aac6b":[6,2,0,9,4],
 "class_ogre_1_1_tag_point.html#a7610cd7b83d0a9845331970be5b8ad49":[6,2,0,9,2],
-"class_ogre_1_1_tag_point.html#a8e764733599dad131c89eca095e9d707":[6,2,0,9,0],
-"class_ogre_1_1_tag_point.html#afb6cdccc2e12dada84db117b08caf6ea":[6,2,0,9,1],
-"class_ogre_1_1_technique.html":[6,2,5,19],
-"class_ogre_1_1_technique.html#a068bd590e6390aa545c0925794e2fef8":[6,2,5,19,41],
-"class_ogre_1_1_technique.html#a0add9d092f47eb2b654d936a66902d00":[6,2,5,19,71],
-"class_ogre_1_1_technique.html#a0e0fe6b1b297d9c8e81287d7c7a7b377":[6,2,5,19,9],
-"class_ogre_1_1_technique.html#a143e24ce9f2412aa99e64da0101ca9b2":[6,2,5,19,33],
-"class_ogre_1_1_technique.html#a15b0ff1c5aae7bf25bfd4620255dd1af":[6,2,5,19,31],
-"class_ogre_1_1_technique.html#a1704efc5ffa8d56a0640b37eb08bd8fe":[6,2,5,19,35],
-"class_ogre_1_1_technique.html#a177ced7bb28cba1562a6d036a1b692f9":[6,2,5,19,57],
-"class_ogre_1_1_technique.html#a1a69aed1ab0b98872e0c7dd7111ab2b3":[6,2,5,19,36]
+"class_ogre_1_1_tag_point.html#a8e764733599dad131c89eca095e9d707":[6,2,0,9,0]
 };

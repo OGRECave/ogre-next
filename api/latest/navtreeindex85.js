@@ -1,5 +1,15 @@
 var NAVTREEINDEX85 =
 {
+"class_ogre_1_1_vct_lighting.html#ab3ab15dcfc71d891888452b6e5e34ef2":[8,0,0,966,5],
+"class_ogre_1_1_vct_lighting.html#ab44804b70c87cc09e19a2b93e28cb978":[7,0,0,996,14],
+"class_ogre_1_1_vct_lighting.html#ab44804b70c87cc09e19a2b93e28cb978":[8,0,0,966,14],
+"class_ogre_1_1_vct_lighting.html#ab74daaae1515055e32973d2b5846e7d9":[7,0,0,996,0],
+"class_ogre_1_1_vct_lighting.html#ab74daaae1515055e32973d2b5846e7d9":[8,0,0,966,0],
+"class_ogre_1_1_vct_lighting.html#abc73d3c76695021e1391fd6641ee7843":[7,0,0,996,12],
+"class_ogre_1_1_vct_lighting.html#abc73d3c76695021e1391fd6641ee7843":[8,0,0,966,12],
+"class_ogre_1_1_vct_lighting.html#abe0c843c456dc032983f1aebe56e7ac9":[7,0,0,996,28],
+"class_ogre_1_1_vct_lighting.html#abe0c843c456dc032983f1aebe56e7ac9":[8,0,0,966,28],
+"class_ogre_1_1_vct_lighting.html#abe3557846da87bde3fbac283bf94aff4":[7,0,0,996,18],
 "class_ogre_1_1_vct_lighting.html#abe3557846da87bde3fbac283bf94aff4":[8,0,0,966,18],
 "class_ogre_1_1_vct_lighting.html#ac07f1f0e4a70c6a2ef2fdf1c38e8bdf3":[7,0,0,996,7],
 "class_ogre_1_1_vct_lighting.html#ac07f1f0e4a70c6a2ef2fdf1c38e8bdf3":[8,0,0,966,7],
@@ -239,15 +249,5 @@ var NAVTREEINDEX85 =
 "class_ogre_1_1_vector4.html#a019e80f62dd12ea37b27b2d2a05aed64":[6,2,6,37,6],
 "class_ogre_1_1_vector4.html#a03602820524f998bdfb184b281ace780":[6,2,6,37,29],
 "class_ogre_1_1_vector4.html#a0b5ca52b1c0aefcfb875d36aca48643f":[6,2,6,37,32],
-"class_ogre_1_1_vector4.html#a11f71dbd36235bdfe5c2c709d2a6cfe2":[6,2,6,37,19],
-"class_ogre_1_1_vector4.html#a179e4c25ce7a268aab4eb2c76b437bc3":[6,2,6,37,23],
-"class_ogre_1_1_vector4.html#a2315ed71332b712c287a7d4523665751":[6,2,6,37,27],
-"class_ogre_1_1_vector4.html#a2317bf4e2eaba843fa3f402b5337ca23":[6,2,6,37,43],
-"class_ogre_1_1_vector4.html#a28efcff06858b5011bbc4250230539f0":[6,2,6,37,39],
-"class_ogre_1_1_vector4.html#a299d194697fd0ab74fec1961beed0715":[6,2,6,37,36],
-"class_ogre_1_1_vector4.html#a2a5b3004cb77cfbe19821c7a67351d5d":[6,2,6,37,33],
-"class_ogre_1_1_vector4.html#a2dd10da814b39dc369ac4f96d0055a54":[6,2,6,37,42],
-"class_ogre_1_1_vector4.html#a2e8dae854a7801e2aaa97bbed0b27374":[6,2,6,37,2],
-"class_ogre_1_1_vector4.html#a389cf99ed365e8ec1d823c0a0cf52da3":[6,2,6,37,47],
-"class_ogre_1_1_vector4.html#a3b35dcf7e7dac7dae4fa8854ad16ed0f":[6,2,6,37,25]
+"class_ogre_1_1_vector4.html#a11f71dbd36235bdfe5c2c709d2a6cfe2":[6,2,6,37,19]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX23 =
 {
+"class_ogre_1_1_d3_d11_device.html#a2624f7e7b7dcba2d0cf183df824b8f3f":[7,0,0,241,3],
+"class_ogre_1_1_d3_d11_device.html#a2624f7e7b7dcba2d0cf183df824b8f3f":[8,0,0,211,3],
 "class_ogre_1_1_d3_d11_device.html#a36bbf1c2f62d833a9310d2d91c54c61b":[7,0,0,241,20],
 "class_ogre_1_1_d3_d11_device.html#a36bbf1c2f62d833a9310d2d91c54c61b":[8,0,0,211,20],
 "class_ogre_1_1_d3_d11_device.html#a4cf8ada386418ea9740a632ec9a5622a":[7,0,0,241,18],
@@ -247,7 +249,5 @@ var NAVTREEINDEX23 =
 "class_ogre_1_1_d3_d11_hardware_occlusion_query.html":[7,0,0,249],
 "class_ogre_1_1_d3_d11_hardware_occlusion_query.html":[8,0,0,219],
 "class_ogre_1_1_d3_d11_hardware_occlusion_query.html#a28807e76d3a658b19f1728aac5b97bdd":[7,0,0,249,3],
-"class_ogre_1_1_d3_d11_hardware_occlusion_query.html#a28807e76d3a658b19f1728aac5b97bdd":[8,0,0,219,3],
-"class_ogre_1_1_d3_d11_hardware_occlusion_query.html#a6c8b1de9c318c1d95d58a87b43feb14e":[7,0,0,249,5],
-"class_ogre_1_1_d3_d11_hardware_occlusion_query.html#a6c8b1de9c318c1d95d58a87b43feb14e":[8,0,0,219,5]
+"class_ogre_1_1_d3_d11_hardware_occlusion_query.html#a28807e76d3a658b19f1728aac5b97bdd":[8,0,0,219,3]
 };

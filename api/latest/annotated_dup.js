@@ -5,6 +5,7 @@ var annotated_dup =
         [ "CmdAngle", "class_ogre_1_1_emitter_commands_1_1_cmd_angle.html", "class_ogre_1_1_emitter_commands_1_1_cmd_angle" ],
         [ "CmdColour", "class_ogre_1_1_emitter_commands_1_1_cmd_colour.html", "class_ogre_1_1_emitter_commands_1_1_cmd_colour" ],
         [ "CmdColourRangeEnd", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_end.html", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_end" ],
+        [ "CmdColourRangeRandomization", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_randomization.html", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_randomization" ],
         [ "CmdColourRangeStart", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_start.html", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_start" ],
         [ "CmdDirection", "class_ogre_1_1_emitter_commands_1_1_cmd_direction.html", "class_ogre_1_1_emitter_commands_1_1_cmd_direction" ],
         [ "CmdDirPositionRef", "class_ogre_1_1_emitter_commands_1_1_cmd_dir_position_ref.html", "class_ogre_1_1_emitter_commands_1_1_cmd_dir_position_ref" ],

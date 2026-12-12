@@ -1,5 +1,6 @@
 var NAVTREEINDEX4 =
 {
+"_ogre_particle_iterator_8h.html":[9,0,2,0,176],
 "_ogre_particle_system2_8h.html":[9,0,2,0,11,5],
 "_ogre_particle_system_8h.html":[9,0,2,0,177],
 "_ogre_particle_system_manager2_8h.html":[9,0,2,0,11,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX4 =
 "_ogre_std_headers_8h.html":[9,0,2,0,260],
 "_ogre_stream_serialiser_8h.html":[9,0,2,0,261],
 "_ogre_string_8h.html":[9,0,2,0,262],
-"_ogre_string_converter_8h.html":[9,0,2,0,263],
-"_ogre_string_interface_8h.html":[9,0,2,0,264]
+"_ogre_string_converter_8h.html":[9,0,2,0,263]
 };

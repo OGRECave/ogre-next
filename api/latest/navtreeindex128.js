@@ -1,5 +1,15 @@
 var NAVTREEINDEX128 =
 {
+"struct_ogre_1_1_pbs_property.html#a1e74f9025a6a9a9c30f6c3f4df693512":[6,0,0,16,98],
+"struct_ogre_1_1_pbs_property.html#a1f7d89aa19b43dd351694df06b72442c":[6,0,0,16,11],
+"struct_ogre_1_1_pbs_property.html#a22e5d4bbf625dbabb50d98bd94d93e1a":[6,0,0,16,50],
+"struct_ogre_1_1_pbs_property.html#a2a4bb081db8a662e8a19c6d080241c5a":[6,0,0,16,92],
+"struct_ogre_1_1_pbs_property.html#a2bb4d3193b265849f7c275fd78b8c95b":[6,0,0,16,28],
+"struct_ogre_1_1_pbs_property.html#a2bc062dee15d6b508a252ec35b9866d0":[6,0,0,16,66],
+"struct_ogre_1_1_pbs_property.html#a2c6bc51ef3eb2a2ea293544efe06f48a":[6,0,0,16,74],
+"struct_ogre_1_1_pbs_property.html#a2fbb8d6eea1abe16699d53a5dc830e5f":[6,0,0,16,29],
+"struct_ogre_1_1_pbs_property.html#a3316a6e95bed9036eb42c29bdd11d11d":[6,0,0,16,90],
+"struct_ogre_1_1_pbs_property.html#a36edaac4ed84336253dcf00ca19ef165":[6,0,0,16,113],
 "struct_ogre_1_1_pbs_property.html#a3775d430326255fd382d73fb205bcff8":[6,0,0,16,117],
 "struct_ogre_1_1_pbs_property.html#a3d39a567fa8751b46ad1b6cc63a7183b":[6,0,0,16,47],
 "struct_ogre_1_1_pbs_property.html#a44084ff587ec40308f179aa6e71eaf8f":[6,0,0,16,20],
@@ -239,15 +249,5 @@ var NAVTREEINDEX128 =
 "struct_ogre_1_1_resource_group_manager_1_1_resource_declaration.html":[6,2,10,117,0],
 "struct_ogre_1_1_resource_group_manager_1_1_resource_declaration.html#a9322aeaf8777145d9fb4d71d30d133f3":[6,2,10,117,0,0],
 "struct_ogre_1_1_resource_group_manager_1_1_resource_declaration.html#aae401b65d364881e950953a3a15e2977":[6,2,10,117,0,3],
-"struct_ogre_1_1_resource_group_manager_1_1_resource_declaration.html#ae2e29633ab1798c3f99151618b963d73":[6,2,10,117,0,2],
-"struct_ogre_1_1_resource_group_manager_1_1_resource_declaration.html#af4c80eff88505c4aa6a24fedb7411c56":[6,2,10,117,0,1],
-"struct_ogre_1_1_resource_group_manager_1_1_resource_location.html":[6,2,10,117,1],
-"struct_ogre_1_1_resource_group_manager_1_1_resource_location.html#a6c67405ce5274cbf9e7ecefc1840539b":[6,2,10,117,1,0],
-"struct_ogre_1_1_resource_group_manager_1_1_resource_location.html#a89980295496fa459796c2561d0a40f3f":[6,2,10,117,1,1],
-"struct_ogre_1_1_resource_status.html":[6,2,10,120],
-"struct_ogre_1_1_resource_status.html#a2c7d5e06a053baa33611c5a30587ab45":[6,2,10,120,2],
-"struct_ogre_1_1_resource_status.html#a316fbb63a9309939a4a690b4f33a45e3":[6,2,10,120,0],
-"struct_ogre_1_1_resource_status.html#a4195e0f810edfb05ee5fb174fb839620":[6,2,10,120,1],
-"struct_ogre_1_1_resource_status.html#a8d72804bfbcebf3513e884fe3c782e9d":[6,2,10,120,3],
-"struct_ogre_1_1_resource_transition.html":[6,2,10,121]
+"struct_ogre_1_1_resource_group_manager_1_1_resource_declaration.html#ae2e29633ab1798c3f99151618b963d73":[6,2,10,117,0,2]
 };

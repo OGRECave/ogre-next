@@ -1,5 +1,15 @@
 var NAVTREEINDEX71 =
 {
+"class_ogre_1_1_resource.html#a1e90ade99935ef70ec5b199243bf995b":[6,2,10,114,17],
+"class_ogre_1_1_resource.html#a226a47031e0f573d37c28f005d5f4958":[6,2,10,114,11],
+"class_ogre_1_1_resource.html#a2cf9e1f9757b9e5c7a1687f6e2cb7296":[6,2,10,114,8],
+"class_ogre_1_1_resource.html#a350b287fa3e83a389221274f68760008":[6,2,10,114,30],
+"class_ogre_1_1_resource.html#a367f6fe60bb211cb4c32e3825ca67e4c":[6,2,10,114,13],
+"class_ogre_1_1_resource.html#a3af26f716731b64850ea50cfa4d2edef":[6,2,10,114,24],
+"class_ogre_1_1_resource.html#a3c49142f739ba8fb56d6e7b3db235fb7":[6,2,10,114,32],
+"class_ogre_1_1_resource.html#a3d111616339484f39c9456eeec6fd843":[6,2,10,114,9],
+"class_ogre_1_1_resource.html#a3d7c930b0f10ae74a8d7e8dc215c5b6f":[6,2,10,114,29],
+"class_ogre_1_1_resource.html#a5016aec1762b026997ddd346775879ef":[6,2,10,114,31],
 "class_ogre_1_1_resource.html#a5513ffce404b14cff72846318b018d32":[6,2,10,114,10],
 "class_ogre_1_1_resource.html#a56edd0c30626f35a88ecd3f62638a78d":[6,2,10,114,18],
 "class_ogre_1_1_resource.html#a62315645afd22a32a5bc9af1a79d7f38":[6,2,10,114,20],
@@ -239,15 +249,5 @@ var NAVTREEINDEX71 =
 "class_ogre_1_1_ring_emitter_1_1_cmd_inner_x.html#a65d7c19d618c5d1ce9b1135a72e98f28":[7,0,0,854,0,1],
 "class_ogre_1_1_ring_emitter_1_1_cmd_inner_x.html#a65d7c19d618c5d1ce9b1135a72e98f28":[8,0,0,824,0,1],
 "class_ogre_1_1_ring_emitter_1_1_cmd_inner_x.html#af116870994510f32c27988a4509d948b":[7,0,0,854,0,0],
-"class_ogre_1_1_ring_emitter_1_1_cmd_inner_x.html#af116870994510f32c27988a4509d948b":[8,0,0,824,0,0],
-"class_ogre_1_1_ring_emitter_1_1_cmd_inner_y.html":[7,0,0,854,1],
-"class_ogre_1_1_ring_emitter_1_1_cmd_inner_y.html":[8,0,0,824,1],
-"class_ogre_1_1_ring_emitter_1_1_cmd_inner_y.html#ab7b8ca734ea152e8a7e83665a4fe7e79":[7,0,0,854,1,1],
-"class_ogre_1_1_ring_emitter_1_1_cmd_inner_y.html#ab7b8ca734ea152e8a7e83665a4fe7e79":[8,0,0,824,1,1],
-"class_ogre_1_1_ring_emitter_1_1_cmd_inner_y.html#abfc4f4baa0f7dadda0ccca0ded9c0b81":[7,0,0,854,1,0],
-"class_ogre_1_1_ring_emitter_1_1_cmd_inner_y.html#abfc4f4baa0f7dadda0ccca0ded9c0b81":[8,0,0,824,1,0],
-"class_ogre_1_1_ring_emitter_factory.html":[7,0,0,856],
-"class_ogre_1_1_ring_emitter_factory.html":[8,0,0,826],
-"class_ogre_1_1_ring_emitter_factory.html#a4b16f2bd3a592a8cb93f1808f26b2a1f":[7,0,0,856,0],
-"class_ogre_1_1_ring_emitter_factory.html#a4b16f2bd3a592a8cb93f1808f26b2a1f":[8,0,0,826,0]
+"class_ogre_1_1_ring_emitter_1_1_cmd_inner_x.html#af116870994510f32c27988a4509d948b":[8,0,0,824,0,0]
 };

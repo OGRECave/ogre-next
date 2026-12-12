@@ -1,5 +1,13 @@
 var NAVTREEINDEX44 =
 {
+"class_ogre_1_1_hlms_compute.html":[6,0,0,5],
+"class_ogre_1_1_hlms_compute.html#a058423db107aba685c917623d5bb3f19":[6,0,0,5,13],
+"class_ogre_1_1_hlms_compute.html#a128775f130a0541cde12245710aeec97":[6,0,0,5,0],
+"class_ogre_1_1_hlms_compute.html#a19d123d24c9b65b537262c4e82a83dac":[6,0,0,5,4],
+"class_ogre_1_1_hlms_compute.html#a289fc643da6927c17dd2be2c279f9ce3":[6,0,0,5,11],
+"class_ogre_1_1_hlms_compute.html#a324be537ffc5fee9b0ca6e80d63b5348":[6,0,0,5,6],
+"class_ogre_1_1_hlms_compute.html#a35057572019147d8656524e54a73914b":[6,0,0,5,9],
+"class_ogre_1_1_hlms_compute.html#a41328d851293f9e705d72a306a7ea4d8":[6,0,0,5,3],
 "class_ogre_1_1_hlms_compute.html#a4d12f5e1b68cad3a707188abbbea5d4a":[6,0,0,5,1],
 "class_ogre_1_1_hlms_compute.html#a7c6528886d3beae8a5a7cfe506b1a474":[6,0,0,5,14],
 "class_ogre_1_1_hlms_compute.html#a8dcd0c203b2c9763d66159456335a1a9":[6,0,0,5,5],
@@ -241,13 +249,5 @@ var NAVTREEINDEX44 =
 "class_ogre_1_1_hlms_manager.html#a5a83f7df92b5b08d7540b43314579d69":[6,2,10,75,7],
 "class_ogre_1_1_hlms_manager.html#a5ec0425181dc58be1782439e3b66da4a":[6,2,10,75,37],
 "class_ogre_1_1_hlms_manager.html#a627a340f018c7ffa28a2bbeb2ba8e058":[6,2,10,75,12],
-"class_ogre_1_1_hlms_manager.html#a70024cb492f6df78f9d8254e1b5a7043":[6,2,10,75,11],
-"class_ogre_1_1_hlms_manager.html#a74c97e1023368e51fc88a06d3c562f04":[6,2,10,75,40],
-"class_ogre_1_1_hlms_manager.html#a793b59a32f71b92f6424f09e4c0e1d7e":[6,2,10,75,1],
-"class_ogre_1_1_hlms_manager.html#a83128e403b0090b767d408b07914cdb7":[6,2,10,75,51],
-"class_ogre_1_1_hlms_manager.html#a853ebd3c26ffb6e1ebc0563536a80c05":[6,2,10,75,8],
-"class_ogre_1_1_hlms_manager.html#a885e5bb4bf16c313adec6d194aa37fd9":[6,2,10,75,46],
-"class_ogre_1_1_hlms_manager.html#a88b378bdbc02a1ab192e2bf3eb41ef62":[6,2,10,75,17],
-"class_ogre_1_1_hlms_manager.html#a8a2d293e9ccbaf4da452c4cab3bf9a67":[6,2,10,75,0],
-"class_ogre_1_1_hlms_manager.html#a8db5df7807fd1f755fbc4e350daca9e7":[6,2,10,75,50]
+"class_ogre_1_1_hlms_manager.html#a70024cb492f6df78f9d8254e1b5a7043":[6,2,10,75,11]
 };

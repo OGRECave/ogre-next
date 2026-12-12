@@ -1,5 +1,6 @@
 var NAVTREEINDEX5 =
 {
+"_ogre_string_interface_8h.html":[9,0,2,0,264],
 "_ogre_string_vector_8h.html":[9,0,2,0,265],
 "_ogre_sub_entity_8h.html":[9,0,2,0,266],
 "_ogre_sub_item_8h.html":[9,0,2,0,267],
@@ -248,6 +249,5 @@ var NAVTREEINDEX5 =
 "_ogre_vulkan_gpu_program_manager_8h.html":[9,0,4,5,0,10],
 "_ogre_vulkan_hardware_buffer_common_8h.html":[9,0,4,5,0,11],
 "_ogre_vulkan_hardware_buffer_manager_8h.html":[9,0,4,5,0,12],
-"_ogre_vulkan_hardware_index_buffer_8h.html":[9,0,4,5,0,13],
-"_ogre_vulkan_hardware_vertex_buffer_8h.html":[9,0,4,5,0,14]
+"_ogre_vulkan_hardware_index_buffer_8h.html":[9,0,4,5,0,13]
 };

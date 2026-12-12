@@ -1,5 +1,6 @@
 var NAVTREEINDEX3 =
 {
+"_ogre_hlms_pbs_prerequisites_8h.html#ad5d5ade8ee86f3897553ceaec74dff0d":[9,0,0,1,1,0,8,0],
 "_ogre_hlms_pso_8h.html":[9,0,2,0,113],
 "_ogre_hlms_samplerblock_8h.html":[9,0,2,0,114],
 "_ogre_hlms_texture_base_class_8h.html":[9,0,0,1,0,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "_ogre_particle_f_x2_prerequisites_8h.html#a27896b266c7428d26b7acc40d79c96d7":[9,0,3,2,0,13,0],
 "_ogre_particle_f_x_plugin_8h.html":[9,0,3,1,0,23],
 "_ogre_particle_f_x_prerequisites_8h.html":[9,0,3,1,0,24],
-"_ogre_particle_f_x_prerequisites_8h.html#a27fcc50572846f64f2a53a10dda7e094":[9,0,3,1,0,24,0],
-"_ogre_particle_iterator_8h.html":[9,0,2,0,176]
+"_ogre_particle_f_x_prerequisites_8h.html#a27fcc50572846f64f2a53a10dda7e094":[9,0,3,1,0,24,0]
 };

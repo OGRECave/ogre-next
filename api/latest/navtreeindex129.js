@@ -1,5 +1,15 @@
 var NAVTREEINDEX129 =
 {
+"struct_ogre_1_1_resource_group_manager_1_1_resource_declaration.html#af4c80eff88505c4aa6a24fedb7411c56":[6,2,10,117,0,1],
+"struct_ogre_1_1_resource_group_manager_1_1_resource_location.html":[6,2,10,117,1],
+"struct_ogre_1_1_resource_group_manager_1_1_resource_location.html#a6c67405ce5274cbf9e7ecefc1840539b":[6,2,10,117,1,0],
+"struct_ogre_1_1_resource_group_manager_1_1_resource_location.html#a89980295496fa459796c2561d0a40f3f":[6,2,10,117,1,1],
+"struct_ogre_1_1_resource_status.html":[6,2,10,120],
+"struct_ogre_1_1_resource_status.html#a2c7d5e06a053baa33611c5a30587ab45":[6,2,10,120,2],
+"struct_ogre_1_1_resource_status.html#a316fbb63a9309939a4a690b4f33a45e3":[6,2,10,120,0],
+"struct_ogre_1_1_resource_status.html#a4195e0f810edfb05ee5fb174fb839620":[6,2,10,120,1],
+"struct_ogre_1_1_resource_status.html#a8d72804bfbcebf3513e884fe3c782e9d":[6,2,10,120,3],
+"struct_ogre_1_1_resource_transition.html":[6,2,10,121],
 "struct_ogre_1_1_resource_transition.html#a0c57229b01460249c527751b8ab41b2e":[6,2,10,121,4],
 "struct_ogre_1_1_resource_transition.html#a32f813d9a49cc94253de6daf7b3f1bad":[6,2,10,121,5],
 "struct_ogre_1_1_resource_transition.html#a41266fce2a214bf806753d86587f5b6a":[6,2,10,121,6],
@@ -239,15 +249,5 @@ var NAVTREEINDEX129 =
 "struct_ogre_1_1_t_rect.html#a8eb31a62c22984e237d810c1eca91cfc":[6,2,2,127,7],
 "struct_ogre_1_1_t_rect.html#a91f3cea3b1851f9b4b9004df78822678":[6,2,2,127,0],
 "struct_ogre_1_1_t_rect.html#aaf94532ce0aaa722ff067be346fa15b1":[6,2,2,127,2],
-"struct_ogre_1_1_t_rect.html#aee06d09a12b3a5acba200976aa6386ea":[6,2,2,127,5],
-"struct_ogre_1_1_technique_1_1_g_p_u_device_name_rule.html":[6,2,5,19,0],
-"struct_ogre_1_1_technique_1_1_g_p_u_device_name_rule.html#a3425c07d9ce84c5a7fa0c765b7dde8db":[6,2,5,19,0,3],
-"struct_ogre_1_1_technique_1_1_g_p_u_device_name_rule.html#a36e883f304b07d95ca55fea67f416d05":[6,2,5,19,0,2],
-"struct_ogre_1_1_technique_1_1_g_p_u_device_name_rule.html#a5f70092f87cc455575f83813afb0ce53":[6,2,5,19,0,1],
-"struct_ogre_1_1_technique_1_1_g_p_u_device_name_rule.html#ad912c591fde5ff1b38c2db11ae44d74c":[6,2,5,19,0,0],
-"struct_ogre_1_1_technique_1_1_g_p_u_device_name_rule.html#afa5cd604584285e1d9dfe42734461673":[6,2,5,19,0,4],
-"struct_ogre_1_1_technique_1_1_g_p_u_vendor_rule.html":[6,2,5,19,1],
-"struct_ogre_1_1_technique_1_1_g_p_u_vendor_rule.html#a60cb77ded55eb1fd08da385acf4ad903":[6,2,5,19,1,2],
-"struct_ogre_1_1_technique_1_1_g_p_u_vendor_rule.html#a79d34dde82e07466421e7fb2660d3db7":[6,2,5,19,1,3],
-"struct_ogre_1_1_technique_1_1_g_p_u_vendor_rule.html#abe3caaaf5e149694cbd1b9b77ca3e6b1":[6,2,5,19,1,0]
+"struct_ogre_1_1_t_rect.html#aee06d09a12b3a5acba200976aa6386ea":[6,2,2,127,5]
 };

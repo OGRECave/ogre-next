@@ -1,5 +1,15 @@
 var NAVTREEINDEX66 =
 {
+"class_ogre_1_1_pixel_count_lod_strategy_base.html#a4492769c54a586cb910fc586575f6011":[6,2,4,9,0],
+"class_ogre_1_1_pixel_count_lod_strategy_base.html#ae7b143d13aae0c28062ff2a0fe45d2d2":[6,2,4,9,3],
+"class_ogre_1_1_pixel_count_lod_strategy_base.html#af0c990d58542bc3e55f2d102c351fc9f":[6,2,4,9,1],
+"class_ogre_1_1_pixel_count_lod_strategy_base.html#af7ff86d9c52df53610ce9ec4986c764c":[6,2,4,9,2],
+"class_ogre_1_1_pixel_format_gpu_utils.html":[6,2,3,9],
+"class_ogre_1_1_pixel_format_gpu_utils.html#a03fb412b5d3d058f7de015eb50f29e40":[6,2,3,9,39],
+"class_ogre_1_1_pixel_format_gpu_utils.html#a0a8ca9a557c4f038c3ae0e1fcf086618":[6,2,3,9,9],
+"class_ogre_1_1_pixel_format_gpu_utils.html#a0bc4d3bfe92fa6ba3544f2c35f90be19":[6,2,3,9,30],
+"class_ogre_1_1_pixel_format_gpu_utils.html#a149256951b768b57b5f51d4bff7d67fa":[6,2,3,9,13],
+"class_ogre_1_1_pixel_format_gpu_utils.html#a149cf18d86716856ffe487e40fada9d3":[6,2,3,9,17],
 "class_ogre_1_1_pixel_format_gpu_utils.html#a19c5422c171a259ffdc5967d1aead7c0":[6,2,3,9,0],
 "class_ogre_1_1_pixel_format_gpu_utils.html#a19c5422c171a259ffdc5967d1aead7c0a1b7bc8de85b2017e7328df3fb0c98a30":[6,2,3,9,0,0],
 "class_ogre_1_1_pixel_format_gpu_utils.html#a19c5422c171a259ffdc5967d1aead7c0a2183ada21ac76e523bbee4bb48b198d9":[6,2,3,9,0,1],
@@ -239,15 +249,5 @@ var NAVTREEINDEX66 =
 "class_ogre_1_1_polygon.html#a6c6bde3911911e1bdf7ff2ed93209eda":[6,2,6,23,18],
 "class_ogre_1_1_polygon.html#a7ce008c85c18f7c28776a7e6b5fb60f3":[6,2,6,23,4],
 "class_ogre_1_1_polygon.html#a820a2030d0864cace5d649e1dc607838":[6,2,6,23,16],
-"class_ogre_1_1_polygon.html#a86fb38e409c2792034bb6754ff373dc0":[6,2,6,23,5],
-"class_ogre_1_1_polygon.html#a8853087632d98ac16fa4e1c04e537353":[6,2,6,23,11],
-"class_ogre_1_1_polygon.html#a88ae238bdf4e4074d76bffa45b587e37":[6,2,6,23,13],
-"class_ogre_1_1_polygon.html#a9405d8c298356e329363ed663d2fbd20":[6,2,6,23,0],
-"class_ogre_1_1_polygon.html#ab790017a0ed88f903c3f08680a3a570e":[6,2,6,23,9],
-"class_ogre_1_1_polygon.html#abc7c0f8e319e3a5a14c3a875eb5ab56c":[6,2,6,23,15],
-"class_ogre_1_1_polygon.html#ac18f8f762f8f931ce1d4975d7232e559":[6,2,6,23,7],
-"class_ogre_1_1_polygon.html#ac32b2d0a6e7c0cee21471fdaf6da13c4":[6,2,6,23,10],
-"class_ogre_1_1_pool.html":[7,0,0,792],
-"class_ogre_1_1_pool.html":[8,0,0,762],
-"class_ogre_1_1_pool.html#a31c74c47be2a3c8e5abe93a8ac061bc7":[7,0,0,792,4]
+"class_ogre_1_1_polygon.html#a86fb38e409c2792034bb6754ff373dc0":[6,2,6,23,5]
 };

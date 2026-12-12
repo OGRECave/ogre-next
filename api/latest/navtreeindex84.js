@@ -1,5 +1,15 @@
 var NAVTREEINDEX84 =
 {
+"class_ogre_1_1_user_object_bindings.html#a0c457a6127a7db1e332655858a530f91":[6,0,1,62,1],
+"class_ogre_1_1_user_object_bindings.html#a0c457a6127a7db1e332655858a530f91":[6,2,11,62,1],
+"class_ogre_1_1_user_object_bindings.html#a1554d1b7631d415fa13e07d20243f42a":[6,0,1,62,2],
+"class_ogre_1_1_user_object_bindings.html#a1554d1b7631d415fa13e07d20243f42a":[6,2,11,62,2],
+"class_ogre_1_1_user_object_bindings.html#a295f525083392808e8d1d3fa914bd12f":[6,0,1,62,0],
+"class_ogre_1_1_user_object_bindings.html#a295f525083392808e8d1d3fa914bd12f":[6,2,11,62,0],
+"class_ogre_1_1_user_object_bindings.html#a3c01d7c2b562b39487fff224e89bf4b6":[6,0,1,62,8],
+"class_ogre_1_1_user_object_bindings.html#a3c01d7c2b562b39487fff224e89bf4b6":[6,2,11,62,8],
+"class_ogre_1_1_user_object_bindings.html#a6f14cf16371d9cbb2194ed31dfa96207":[6,0,1,62,6],
+"class_ogre_1_1_user_object_bindings.html#a6f14cf16371d9cbb2194ed31dfa96207":[6,2,11,62,6],
 "class_ogre_1_1_user_object_bindings.html#a9617cc379147ea7e5e316c1caf44f05f":[6,0,1,62,3],
 "class_ogre_1_1_user_object_bindings.html#a9617cc379147ea7e5e316c1caf44f05f":[6,2,11,62,3],
 "class_ogre_1_1_user_object_bindings.html#ac6d05bbca44c5c3b44860c36205f9a68":[6,0,1,62,7],
@@ -239,15 +249,5 @@ var NAVTREEINDEX84 =
 "class_ogre_1_1_vct_lighting.html#a9b10546edc1b4f0c0ab833bdf7b3413e":[8,0,0,966,2],
 "class_ogre_1_1_vct_lighting.html#aa370c6c3f45f178325d49eacd059a456":[7,0,0,996,4],
 "class_ogre_1_1_vct_lighting.html#aa370c6c3f45f178325d49eacd059a456":[8,0,0,966,4],
-"class_ogre_1_1_vct_lighting.html#ab3ab15dcfc71d891888452b6e5e34ef2":[7,0,0,996,5],
-"class_ogre_1_1_vct_lighting.html#ab3ab15dcfc71d891888452b6e5e34ef2":[8,0,0,966,5],
-"class_ogre_1_1_vct_lighting.html#ab44804b70c87cc09e19a2b93e28cb978":[7,0,0,996,14],
-"class_ogre_1_1_vct_lighting.html#ab44804b70c87cc09e19a2b93e28cb978":[8,0,0,966,14],
-"class_ogre_1_1_vct_lighting.html#ab74daaae1515055e32973d2b5846e7d9":[7,0,0,996,0],
-"class_ogre_1_1_vct_lighting.html#ab74daaae1515055e32973d2b5846e7d9":[8,0,0,966,0],
-"class_ogre_1_1_vct_lighting.html#abc73d3c76695021e1391fd6641ee7843":[7,0,0,996,12],
-"class_ogre_1_1_vct_lighting.html#abc73d3c76695021e1391fd6641ee7843":[8,0,0,966,12],
-"class_ogre_1_1_vct_lighting.html#abe0c843c456dc032983f1aebe56e7ac9":[7,0,0,996,28],
-"class_ogre_1_1_vct_lighting.html#abe0c843c456dc032983f1aebe56e7ac9":[8,0,0,966,28],
-"class_ogre_1_1_vct_lighting.html#abe3557846da87bde3fbac283bf94aff4":[7,0,0,996,18]
+"class_ogre_1_1_vct_lighting.html#ab3ab15dcfc71d891888452b6e5e34ef2":[7,0,0,996,5]
 };

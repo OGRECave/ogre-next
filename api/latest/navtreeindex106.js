@@ -1,5 +1,15 @@
 var NAVTREEINDEX106 =
 {
+"class_ogre_1_1v1_1_1_temp_blended_buffer_info.html#a36bb9539b65101ad347f3ddc61bd1f56":[6,2,9,29,0],
+"class_ogre_1_1v1_1_1_temp_blended_buffer_info.html#a38314bd8d363d42b3f8fd2cc05efa887":[6,2,9,29,1],
+"class_ogre_1_1v1_1_1_temp_blended_buffer_info.html#a4b86462a2cbcc5fcabc328b1f84d7448":[6,2,9,29,4],
+"class_ogre_1_1v1_1_1_temp_blended_buffer_info.html#a9ffd53d61a6e44fa130e451a440f6a83":[6,2,9,29,5],
+"class_ogre_1_1v1_1_1_text_area_overlay_element.html":[6,2,8,13],
+"class_ogre_1_1v1_1_1_text_area_overlay_element.html#a07e35ac50851f333be52cd60fcb17fc8":[6,2,8,13,31],
+"class_ogre_1_1v1_1_1_text_area_overlay_element.html#a10cc7ca0ebb3afe4b2ef7cc644281f97":[6,2,8,13,16],
+"class_ogre_1_1v1_1_1_text_area_overlay_element.html#a11283cc176cc7baf009f892a6fcf5500":[6,2,8,13,13],
+"class_ogre_1_1v1_1_1_text_area_overlay_element.html#a2f154d326570a6be5adfc1a401373e30":[6,2,8,13,15],
+"class_ogre_1_1v1_1_1_text_area_overlay_element.html#a32cb4f3ddd047be384227530f76a70b5":[6,2,8,13,23],
 "class_ogre_1_1v1_1_1_text_area_overlay_element.html#a3cc1f8cfa314410a1a712ed6f700e9dc":[6,2,8,13,34],
 "class_ogre_1_1v1_1_1_text_area_overlay_element.html#a48d758533b8127a227c9314361e63409":[6,2,8,13,12],
 "class_ogre_1_1v1_1_1_text_area_overlay_element.html#a569c49c276579a6cdbba82be3911d478":[6,2,8,13,20],
@@ -239,15 +249,5 @@ var NAVTREEINDEX106 =
 "class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#a4e39d290776a2745850ee1cada9daabb":[7,0,0,30,139,10],
 "class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#a4e39d290776a2745850ee1cada9daabb":[8,0,0,2,139,10],
 "class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#a7211247e6b3556120c3a230a49e47e6f":[7,0,0,30,139,5],
-"class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#a7211247e6b3556120c3a230a49e47e6f":[8,0,0,2,139,5],
-"class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#a79dc446e89bbbe3adfb07ef2b86b3b86":[7,0,0,30,139,4],
-"class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#a79dc446e89bbbe3adfb07ef2b86b3b86":[8,0,0,2,139,4],
-"class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#ab178b105b75fdd7b5367b7f2086887a7":[7,0,0,30,139,7],
-"class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#ab178b105b75fdd7b5367b7f2086887a7":[8,0,0,2,139,7],
-"class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#acdf7748c50177f3aff4e65a9ce31f171":[7,0,0,30,139,2],
-"class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#acdf7748c50177f3aff4e65a9ce31f171":[8,0,0,2,139,2],
-"class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#ae2ac72b315576aeca6411e918dffe8e7":[7,0,0,30,139,1],
-"class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#ae2ac72b315576aeca6411e918dffe8e7":[8,0,0,2,139,1],
-"class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#aedb2bab086706fd42ddb1dbbb2628244":[7,0,0,30,139,0],
-"class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#aedb2bab086706fd42ddb1dbbb2628244":[8,0,0,2,139,0]
+"class_ogre_1_1v1_1_1_vulkan_hardware_buffer_common.html#a7211247e6b3556120c3a230a49e47e6f":[8,0,0,2,139,5]
 };

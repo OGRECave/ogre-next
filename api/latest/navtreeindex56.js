@@ -1,5 +1,13 @@
 var NAVTREEINDEX56 =
 {
+"class_ogre_1_1_metal_staging_buffer.html":[8,0,0,642],
+"class_ogre_1_1_metal_staging_buffer.html#a0bc36598d53b7aca2178b7ea3c97e608":[7,0,0,672,2],
+"class_ogre_1_1_metal_staging_buffer.html#a0bc36598d53b7aca2178b7ea3c97e608":[8,0,0,642,2],
+"class_ogre_1_1_metal_staging_buffer.html#a1c30d062d8acf7485f7b5c273f839dc3":[7,0,0,672,6],
+"class_ogre_1_1_metal_staging_buffer.html#a1c30d062d8acf7485f7b5c273f839dc3":[8,0,0,642,6],
+"class_ogre_1_1_metal_staging_buffer.html#a1f2833c9c0043bafd9dcfdd05a7da69b":[7,0,0,672,3],
+"class_ogre_1_1_metal_staging_buffer.html#a1f2833c9c0043bafd9dcfdd05a7da69b":[8,0,0,642,3],
+"class_ogre_1_1_metal_staging_buffer.html#a2a5852c0c0255267898f48ace9c8b124":[7,0,0,672,9],
 "class_ogre_1_1_metal_staging_buffer.html#a2a5852c0c0255267898f48ace9c8b124":[8,0,0,642,9],
 "class_ogre_1_1_metal_staging_buffer.html#a5841760c78a96721dd5728e96de0b604":[7,0,0,672,0],
 "class_ogre_1_1_metal_staging_buffer.html#a5841760c78a96721dd5728e96de0b604":[8,0,0,642,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX56 =
 "class_ogre_1_1_metal_window.html#afed445ada9c6de871d2927fe863f73e4":[8,0,0,652,12],
 "class_ogre_1_1_movable_object.html":[6,0,1,31],
 "class_ogre_1_1_movable_object.html":[6,2,11,31],
-"class_ogre_1_1_movable_object.html#a01f48775e48b672d7796311f3ffe2930":[6,0,1,31,29],
-"class_ogre_1_1_movable_object.html#a01f48775e48b672d7796311f3ffe2930":[6,2,11,31,29],
-"class_ogre_1_1_movable_object.html#a0382f320c545056def9f71af0a3164ab":[6,0,1,31,20],
-"class_ogre_1_1_movable_object.html#a0382f320c545056def9f71af0a3164ab":[6,2,11,31,20],
-"class_ogre_1_1_movable_object.html#a1157924b0023b8d6e126723d27bd3774":[6,0,1,31,4],
-"class_ogre_1_1_movable_object.html#a1157924b0023b8d6e126723d27bd3774":[6,2,11,31,4],
-"class_ogre_1_1_movable_object.html#a13629b96b4a6b0b34f652234f037d8d9":[6,0,1,31,51],
-"class_ogre_1_1_movable_object.html#a13629b96b4a6b0b34f652234f037d8d9":[6,2,11,31,51],
-"class_ogre_1_1_movable_object.html#a158e972be87282325850f001cee635a8":[6,0,1,31,79]
+"class_ogre_1_1_movable_object.html#a01f48775e48b672d7796311f3ffe2930":[6,0,1,31,29]
 };

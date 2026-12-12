@@ -193,16 +193,21 @@ Compositor Script changes</h1>
 <div class="line">    out 0 rt_renderwindow</div>
 <div class="line">}</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md61"></a>
+Particle emitter colour range randomization</h1>
+<p>Particle emitters have a new <span class="tt">colour_range_randomization</span> script attribute that controls how colours are chosen between <span class="tt">colour_range_start</span> and <span class="tt">colour_range_end</span>:</p>
+<div class="fragment"><div class="line">colour_range_randomization box|linear</div>
+</div><!-- fragment --><p><span class="tt">box</span> randomizes each RGBA channel independently and is the default, preserving the previous behaviour. <span class="tt">linear</span> uses a single random value to interpolate all channels along the line between both stops, avoiding colours that lie outside that line (for example, pink appearing between white and orange). Use <span class="tt">linear</span> for effects such as sparks where the colour should stay between the two stops.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md62"></a>
 New initialization step</h1>
 <p>If you plan on using Alpha Hashing, we provide both blue and white noise.</p>
 <p>But blue noise requires you to call <span class="tt">mRoot-&gt;getHlmsManager()-&gt;loadBlueNoise()</span> during start up. <a class="el" href="_particle_system2.html#AlphaHashingBlueNoiseSetup">See its new section in the manual</a> for more information.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md62"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md63"></a>
 HlmsUnlit changes</h1>
 <p><a href="https://github.com/OGRECave/ogre-next/commit/9ee6dd793481b5378e9a68fd445a34435b802e1b">HlmsUnlit now behaves like HlmsPbs</a> when it comes to the use of mReservedTexBufferSlots &amp; mReservedTexSlots.</p>
 <p>The variable <span class="tt">HlmsUnlit::mSamplerUnitSlotStart</span> was removed and <span class="tt">HlmsUnlit::mTexUnitSlotStart</span> is now autocalculated every pass, which means users must not rely on overriding this value.</p>
 <p>Users deriving from HlmsUnlit must set mReservedTexBufferSlots &amp; mReservedTexSlots instead, like it is done for HlmsPbs.</p>
 <p>See <a href="https://github.com/darksylinc/colibrigui/commit/87e74824973007ee9f7f3f46719d2a6ba4948678">Colibri project's commit</a> for an example of how the change was ported.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md63"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md64"></a>
 HlmsPbsDatablock texture UV source fallback behavior</h1>
 <p>In <a class="el" href="namespace_ogre.html" title="bswapNN may be defined as macros in &lt;sys/endian.h&gt; or &lt;sys/bswap.h&gt;">Ogre</a> 4.0, <span class="tt">HlmsPbsDatablock::setTextureUvSource</span> is more forgiving: if you specify a UV set that doesn't exist on the mesh, it will silently use the highest available UV set instead of crashing.</p>
 <p>For example:</p>
@@ -211,7 +216,7 @@ HlmsPbsDatablock texture UV source fallback behavior</h1>
 <p>This change helps when sharing materials across meshes with different UV requirements.</p>
 <p>There are genuine cases where the user wants to use a dedicated UV set for lightmaps, but some meshes don't need it and therefore lack it to save memory. Thus this new fallabck behavior of using the highest UV set can handle this situation well.</p>
 <p><b>Note:</b> If your code calls <span class="tt">getTextureUvSource</span> to manually read the vertex buffer, make sure you handle it gracefully in your code by clamping the max UV set value.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md64"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md65"></a>
 Header renames</h1>
 <p>Due to issues with different IDEs and build systems, renamed several headers so that all header files have a unique name, even if they live in a different folder.</p>
 <p>For example <span class="tt">Animation/OgreTagPoint.h</span> is now <span class="tt"><a class="el" href="_ogre_tag_point2_8h.html">Animation/OgreTagPoint2.h</a></span> because <span class="tt"><a class="el" href="_ogre_tag_point_8h.html">OgreTagPoint.h</a></span> already existed. This can cause build errors when upgrading to 4.0 that are easily fix by switching to their new names.</p>
@@ -219,7 +224,7 @@ Header renames</h1>
 <blockquote class="doxtable">
 <p>Avoid identically named source files - some build systems have problems with it, even if CMake have none (headermaps in XCode, shared intermediate folder in <a class="el" href="class_visual.html">Visual</a> Studio) </p>
 </blockquote>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md65"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md66"></a>
 New AmbientLightMode values: AmbientHemisphereRim and AmbientHemisphereRimSquared</h1>
 <p>Two new ambient lighting modes have been added to <span class="tt"><a class="el" href="class_ogre_1_1_hlms_pbs.html#a5fed9e596a4ec91b729d9fdbfc054c67">Ogre::HlmsPbs::AmbientLightMode</a></span>:</p>
 <ul>
@@ -227,7 +232,7 @@ New AmbientLightMode values: AmbientHemisphereRim and AmbientHemisphereRimSquare
 <li><span class="tt">AmbientHemisphereRimSquared</span>: Same as <span class="tt">AmbientHemisphereRim</span>, but the rim/contrast effect is even stronger</li>
 </ul>
 <p>See the <a class="el" href="_gi_methods.html#GiAmbientLightingRim">Rim-Based Ambient Lighting</a> section in the Global Illumination documentation for more details.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md66"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md67"></a>
 New HlmsPbs::setEncodedLightmaps setting</h1>
 <p>A new pass-level setting has been added to <span class="tt"><a class="el" href="class_ogre_1_1_hlms_pbs.html" title="Physically based shading implementation specfically designed for OpenGL 3+, D3D11 and other RenderSys...">Ogre::HlmsPbs</a></span> to improve baked lighting workflows:</p>
 <div class="fragment"><div class="line"><span class="keywordtype">void</span> setEncodedLightmaps( <span class="keywordtype">bool</span> bEncodedLightmaps );</div>
@@ -243,17 +248,17 @@ New HlmsPbs::setEncodedLightmaps setting</h1>
 <p><b>When rendering:</b></p><ul>
 <li>The shader decodes the lightmap in the reverse way.</li>
 </ul>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md67"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md68"></a>
 Usage Example</h2>
 <div class="fragment"><div class="line"><span class="comment">// Enable encoded lightmaps for baked lighting</span></div>
 <div class="line">hlmsPbs-&gt;setEncodedLightmaps( <span class="keyword">true</span> );</div>
-</div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md68"></a>
+</div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md69"></a>
 Requirements</h2>
 <p>Either <span class="tt">CompositorPassSceneDef::mBakeLightingOnly</span> (see <a class="el" href="compositor.html#CompositorNodesPassesRenderScene_bake_lighting_only">bake_lighting_only</a>) or <span class="tt">HlmsPbsDatablock::setUseEmissiveAsLightmap</span> must be true for this setting to be relevant.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md69"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md70"></a>
 Note</h2>
 <p>If your lightmap texture is <span class="tt">RGBA16_FLOAT</span>, this setting is likely a waste of performance and should not be enabled.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md70"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md71"></a>
 Minimum Apple deployment targets</h1>
 <p>The minimum deployment targets were raised to versions still supported by current Xcode releases:</p>
 <ul>

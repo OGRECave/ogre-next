@@ -3,6 +3,7 @@ var _ogre_particle_emitter_commands_8h =
     [ "Ogre::EmitterCommands::CmdAngle", "class_ogre_1_1_emitter_commands_1_1_cmd_angle.html", "class_ogre_1_1_emitter_commands_1_1_cmd_angle" ],
     [ "Ogre::EmitterCommands::CmdColour", "class_ogre_1_1_emitter_commands_1_1_cmd_colour.html", "class_ogre_1_1_emitter_commands_1_1_cmd_colour" ],
     [ "Ogre::EmitterCommands::CmdColourRangeEnd", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_end.html", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_end" ],
+    [ "Ogre::EmitterCommands::CmdColourRangeRandomization", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_randomization.html", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_randomization" ],
     [ "Ogre::EmitterCommands::CmdColourRangeStart", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_start.html", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_start" ],
     [ "Ogre::EmitterCommands::CmdDirection", "class_ogre_1_1_emitter_commands_1_1_cmd_direction.html", "class_ogre_1_1_emitter_commands_1_1_cmd_direction" ],
     [ "Ogre::EmitterCommands::CmdDirPositionRef", "class_ogre_1_1_emitter_commands_1_1_cmd_dir_position_ref.html", "class_ogre_1_1_emitter_commands_1_1_cmd_dir_position_ref" ],

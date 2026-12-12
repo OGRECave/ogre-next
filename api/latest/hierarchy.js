@@ -1448,6 +1448,7 @@ var hierarchy =
       [ "Ogre::EmitterCommands::CmdAngle", "class_ogre_1_1_emitter_commands_1_1_cmd_angle.html", null ],
       [ "Ogre::EmitterCommands::CmdColour", "class_ogre_1_1_emitter_commands_1_1_cmd_colour.html", null ],
       [ "Ogre::EmitterCommands::CmdColourRangeEnd", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_end.html", null ],
+      [ "Ogre::EmitterCommands::CmdColourRangeRandomization", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_randomization.html", null ],
       [ "Ogre::EmitterCommands::CmdColourRangeStart", "class_ogre_1_1_emitter_commands_1_1_cmd_colour_range_start.html", null ],
       [ "Ogre::EmitterCommands::CmdDirPositionRef", "class_ogre_1_1_emitter_commands_1_1_cmd_dir_position_ref.html", null ],
       [ "Ogre::EmitterCommands::CmdDirection", "class_ogre_1_1_emitter_commands_1_1_cmd_direction.html", null ],

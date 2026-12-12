@@ -1,5 +1,7 @@
 var NAVTREEINDEX19 =
 {
+"class_ogre_1_1_compositor_node.html#aad4e112618b5ed2936391b2bfc45d224":[6,2,1,2,4],
+"class_ogre_1_1_compositor_node.html#ab5c743a62e8a202dc5816f0bd01fe8b9":[6,2,1,2,12],
 "class_ogre_1_1_compositor_node.html#ab77dd0b2b1cd5e8f3951a111596dbf14":[6,2,1,2,19],
 "class_ogre_1_1_compositor_node.html#abc5de14c9d267e93cd9c0adadba4052b":[6,2,1,2,2],
 "class_ogre_1_1_compositor_node.html#abf10368c90e6df3f77b60d8c14cd7310":[6,2,1,2,14],
@@ -247,7 +249,5 @@ var NAVTREEINDEX19 =
 "class_ogre_1_1_compositor_pass_scene.html#acdeb581366845fb7771ce51a52c50ebf":[6,2,1,18,1],
 "class_ogre_1_1_compositor_pass_scene_def.html":[6,2,1,19],
 "class_ogre_1_1_compositor_pass_scene_def.html#a02648d48cf90fe76925818c30741809a":[6,2,1,19,29],
-"class_ogre_1_1_compositor_pass_scene_def.html#a09593de13ef678c0f705ea6dabf41e86":[6,2,1,19,8],
-"class_ogre_1_1_compositor_pass_scene_def.html#a125a142085fcc39304d15944c24282bf":[6,2,1,19,12],
-"class_ogre_1_1_compositor_pass_scene_def.html#a16928cb44d3328e36bdff5f88f7d567e":[6,2,1,19,23]
+"class_ogre_1_1_compositor_pass_scene_def.html#a09593de13ef678c0f705ea6dabf41e86":[6,2,1,19,8]
 };

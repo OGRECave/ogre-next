@@ -1,5 +1,13 @@
 var NAVTREEINDEX46 =
 {
+"class_ogre_1_1_hollow_ellipsoid_emitter.html#a4bbd4a5d8fbd1eba9c15ffefaf480f0d":[8,0,0,492,6],
+"class_ogre_1_1_hollow_ellipsoid_emitter.html#a4ccd235ed9b9b77b70792a79fd02a00d":[7,0,0,522,7],
+"class_ogre_1_1_hollow_ellipsoid_emitter.html#a4ccd235ed9b9b77b70792a79fd02a00d":[8,0,0,492,7],
+"class_ogre_1_1_hollow_ellipsoid_emitter.html#a50872b5c1f21dbb89abb5ed9588bd503":[7,0,0,522,5],
+"class_ogre_1_1_hollow_ellipsoid_emitter.html#a50872b5c1f21dbb89abb5ed9588bd503":[8,0,0,492,5],
+"class_ogre_1_1_hollow_ellipsoid_emitter.html#a564431ca11aafbe0c83f5bb753fddd5c":[7,0,0,522,8],
+"class_ogre_1_1_hollow_ellipsoid_emitter.html#a564431ca11aafbe0c83f5bb753fddd5c":[8,0,0,492,8],
+"class_ogre_1_1_hollow_ellipsoid_emitter.html#a79332712d3aa045e1b459970c4236f34":[7,0,0,522,4],
 "class_ogre_1_1_hollow_ellipsoid_emitter.html#a79332712d3aa045e1b459970c4236f34":[8,0,0,492,4],
 "class_ogre_1_1_hollow_ellipsoid_emitter.html#ab8a04670adcf78d5341c1ad9029ee269":[7,0,0,522,3],
 "class_ogre_1_1_hollow_ellipsoid_emitter.html#ab8a04670adcf78d5341c1ad9029ee269":[8,0,0,492,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX46 =
 "class_ogre_1_1_instant_radiosity.html#a26d73b3fd22c61659761bd0318d35302":[6,0,0,13,28],
 "class_ogre_1_1_instant_radiosity.html#a2f2573f02b9b9912a319641be92a4544":[6,0,0,13,8],
 "class_ogre_1_1_instant_radiosity.html#a351b04bc4af6072825f1ec9f886e45a9":[6,0,0,13,33],
-"class_ogre_1_1_instant_radiosity.html#a40b866b4a11a82037eae7cda33103182":[6,0,0,13,13],
-"class_ogre_1_1_instant_radiosity.html#a4a1748f3ec8ac291c2abd7cde391e318":[6,0,0,13,5],
-"class_ogre_1_1_instant_radiosity.html#a4ec3032c8c0264c7cac483a4f42b7f34":[6,0,0,13,24],
-"class_ogre_1_1_instant_radiosity.html#a51a90fbcc85176eaf66fcf9d5a86fb7a":[6,0,0,13,19],
-"class_ogre_1_1_instant_radiosity.html#a70783e8eaa9fad01e272fda9d409874b":[6,0,0,13,36],
-"class_ogre_1_1_instant_radiosity.html#a70a7fb6af78d817d13731ff253fc8246":[6,0,0,13,29],
-"class_ogre_1_1_instant_radiosity.html#a7308e96db738ab67c83676c659876719":[6,0,0,13,9],
-"class_ogre_1_1_instant_radiosity.html#a773ca0e0c92cb9c090f1f1646ec72808":[6,0,0,13,27],
-"class_ogre_1_1_instant_radiosity.html#a87e6e427f7478e90122ffb4e837f5a56":[6,0,0,13,15]
+"class_ogre_1_1_instant_radiosity.html#a40b866b4a11a82037eae7cda33103182":[6,0,0,13,13]
 };
