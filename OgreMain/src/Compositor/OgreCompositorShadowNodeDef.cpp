@@ -42,11 +42,9 @@ namespace Ogre
     {
         if( textureSource == TEXTURE_INPUT )
         {
-            OGRE_EXCEPT( Exception::ERR_INVALIDPARAMS,
-                         "Shadow Nodes don't support input channels!"
-                         " Shadow Node: '" +
-                             mNameStr + "'",
-                         "OgreCompositorShadowNodeDef::addTextureSourceName" );
+            // Input channels are connected from the workspace
+            // (see CompositorWorkspaceDef::connectExternalToShadowNode).
+            return CompositorNodeDef::addTextureSourceName( name, index, textureSource );
         }
 
         return CompositorNodeDef::addTextureSourceName( name, mShadowMapTexDefinitions.size() + index,

@@ -172,6 +172,29 @@ namespace Ogre
         mExternalChannelRoutes.push_back( ChannelRoute( externalIdx, IdString(), inChannel, inNode ) );
     }
     //-----------------------------------------------------------------------------------
+    void CompositorWorkspaceDef::connectExternalToShadowNode( uint32 externalIdx,
+                                                              IdString shadowNodeName, uint32 inChannel )
+    {
+        ChannelRouteList::const_iterator itor = mExternalShadowNodeChannelRoutes.begin();
+        ChannelRouteList::const_iterator endt = mExternalShadowNodeChannelRoutes.end();
+
+        while( itor != endt )
+        {
+            if( itor->inNode == shadowNodeName && itor->inChannel == inChannel )
+            {
+                OGRE_EXCEPT( Exception::ERR_DUPLICATE_ITEM,
+                             "Input channel #" + StringConverter::toString( inChannel ) +
+                                 " of shadow node '" + shadowNodeName.getFriendlyText() +
+                                 "' is already connected in workspace '" + mNameStr + "'",
+                             "CompositorWorkspaceDef::connectExternalToShadowNode" );
+            }
+            ++itor;
+        }
+
+        mExternalShadowNodeChannelRoutes.push_back(
+            ChannelRoute( externalIdx, IdString(), inChannel, shadowNodeName ) );
+    }
+    //-----------------------------------------------------------------------------------
     void CompositorWorkspaceDef::connectBuffer( IdString outNode, uint32 outChannel, IdString inNode,
                                                 uint32 inChannel )
     {
@@ -215,6 +238,7 @@ namespace Ogre
     {
         mExternalChannelRoutes.clear();
         mExternalBufferChannelRoutes.clear();
+        mExternalShadowNodeChannelRoutes.clear();
     }
     //-----------------------------------------------------------------------------------
     void CompositorWorkspaceDef::clearAll()

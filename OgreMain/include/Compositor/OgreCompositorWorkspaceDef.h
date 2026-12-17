@@ -97,6 +97,12 @@ namespace Ogre
         /// inNode      => Which node to connect to.
         ChannelRouteList mExternalBufferChannelRoutes;
 
+        /// outChannel  => Index to CompositorWorkspace::mExternalRenderTargets.
+        /// outNode     => Not used.
+        /// inChannel   => Which channel to connect to.
+        /// inNode      => Name of the shadow node definition to connect to.
+        ChannelRouteList mExternalShadowNodeChannelRoutes;
+
         CompositorManager2 *mCompositorManager;
 
         /** Checks if nodeName is already aliased (whether explicitly or implicitly). If not,
@@ -156,6 +162,30 @@ namespace Ogre
             inNode is not yet aliased, an implicit alias will be created.
         */
         void connectExternal( uint32 externalIdx, IdString inNode, uint32 inChannel );
+
+        /** Connects an external texture to the input channel of a shadow node
+        @remarks
+            Shadow nodes aren't aliased in the workspace; they are created on demand
+            by the passes which reference them (@see CompositorWorkspace::findOrCreateShadowNode).
+            The connection is done when the shadow node is created, before its passes.
+            This allows e.g. several workspaces which are updated one after another to render
+            their shadow maps into the same texture(s) instead of each one owning its own.
+        @param externalIdx
+            Index to the external textures passed to CompositorManager2::addWorkspace.
+        @param shadowNodeName
+            Name of the shadow node definition. The texture must be declared there
+            as TEXTURE_INPUT (@see CompositorShadowNodeDef::addTextureSourceName).
+        @param inChannel
+            Input channel of the shadow node.
+        */
+        void connectExternalToShadowNode( uint32 externalIdx, IdString shadowNodeName,
+                                          uint32 inChannel );
+
+        /// @see connectExternalToShadowNode
+        const ChannelRouteList &getExternalShadowNodeChannelRoutes() const
+        {
+            return mExternalShadowNodeChannelRoutes;
+        }
 
         /** Connects outNode's output buffer channel to inNode's input buffer channel.
         @remarks

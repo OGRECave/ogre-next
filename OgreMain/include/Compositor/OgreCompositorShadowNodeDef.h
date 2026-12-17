@@ -177,7 +177,14 @@ namespace Ogre
         }
         ~CompositorShadowNodeDef() override {}
 
-        /// Overloaded to prevent creating input channels.
+        /** Overloaded to handle the input channels.
+        @remarks
+            Shadow nodes are not connected to other nodes. The input channels can be only
+            external textures connected through CompositorWorkspaceDef::connectExternalToShadowNode.
+            A shadow map (atlas) declared as input is used as is: the shadow node neither creates
+            nor destroys it. It must be a depth texture (when not using ESM) usable as a render
+            target and matching the uvOffset/uvLength of the shadow texture definitions.
+        */
         IdString addTextureSourceName( const String &name, size_t index,
                                        TextureSource textureSource ) override;
         void     addBufferInput( size_t inputChannel, IdString name ) override;

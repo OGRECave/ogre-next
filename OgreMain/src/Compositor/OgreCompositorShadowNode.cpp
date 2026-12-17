@@ -102,6 +102,9 @@ namespace Ogre
             }
         }
 
+        // The input textures must be known before the shadow maps and the passes are set up.
+        connectExternalInputs( workspace );
+
         SceneManager *sceneManager = workspace->getSceneManager();
         SceneNode *pseudoRootNode = 0;
 
@@ -140,17 +143,20 @@ namespace Ogre
                 shadowMapCamera.scenePassesViewportSize[i] = -Vector2::UNIT_SCALE;
 
             {
-                // Find out the index to our texture in both mLocalTextures & mContiguousShadowMapTex
+                // Find out the index to our texture in both mLocalTextures (or mInTextures)
+                // & mContiguousShadowMapTex
                 size_t index;
                 TextureDefinitionBase::TextureSource textureSource;
                 mDefinition->getTextureSource( itor->getTextureName(), index, textureSource );
 
                 // CompositorShadowNodeDef should've prevented this from not being true.
-                assert( textureSource == TextureDefinitionBase::TEXTURE_LOCAL );
+                assert( textureSource == TextureDefinitionBase::TEXTURE_LOCAL ||
+                        textureSource == TextureDefinitionBase::TEXTURE_INPUT );
 
-                shadowMapCamera.idxToLocalTextures = static_cast<uint32>( index );
+                shadowMapCamera.idxToTextures = static_cast<uint32>( index );
+                shadowMapCamera.isInputTexture = textureSource == TextureDefinitionBase::TEXTURE_INPUT;
 
-                TextureGpu *refTex = mLocalTextures[index];
+                TextureGpu *refTex = getShadowMapTexture( shadowMapCamera );
                 TextureGpuVec::const_iterator itContig =
                     std::find( mContiguousShadowMapTex.begin(), mContiguousShadowMapTex.end(), refTex );
                 if( itContig == mContiguousShadowMapTex.end() )
@@ -248,6 +254,54 @@ namespace Ogre
             if( pseudoRootNode )
                 sceneManager->destroySceneNode( pseudoRootNode );
         }
+    }
+    //-----------------------------------------------------------------------------------
+    void CompositorShadowNode::connectExternalInputs( CompositorWorkspace *workspace )
+    {
+        if( mInTextures.empty() )
+            return;
+
+        const CompositorWorkspaceDef::ChannelRouteList &routes =
+            workspace->getDefinition()->getExternalShadowNodeChannelRoutes();
+        const CompositorChannelVec &externalTextures = workspace->getExternalRenderTargets();
+
+        CompositorWorkspaceDef::ChannelRouteList::const_iterator itor = routes.begin();
+        CompositorWorkspaceDef::ChannelRouteList::const_iterator endt = routes.end();
+
+        while( itor != endt )
+        {
+            if( itor->inNode == mDefinition->getName() )
+            {
+                if( itor->outChannel >= externalTextures.size() )
+                {
+                    OGRE_EXCEPT( Exception::ERR_INVALIDPARAMS,
+                                 "Shadow node '" + mDefinition->getNameStr() +
+                                     "' expects external texture #" +
+                                     StringConverter::toString( itor->outChannel ) + " but only " +
+                                     StringConverter::toString( externalTextures.size() ) +
+                                     " were provided to addWorkspace.",
+                                 "CompositorShadowNode::connectExternalInputs" );
+                }
+
+                connectExternalRT( externalTextures[itor->outChannel], itor->inChannel );
+            }
+            ++itor;
+        }
+
+        if( !areAllInputsConnected() )
+        {
+            OGRE_EXCEPT( Exception::ERR_INVALIDPARAMS,
+                         "Shadow node '" + mDefinition->getNameStr() +
+                             "' has disconnected input channels. Connect them with "
+                             "CompositorWorkspaceDef::connectExternalToShadowNode.",
+                         "CompositorShadowNode::connectExternalInputs" );
+        }
+    }
+    //-----------------------------------------------------------------------------------
+    TextureGpu *CompositorShadowNode::getShadowMapTexture( const ShadowMapCamera &shadowMapCamera ) const
+    {
+        return shadowMapCamera.isInputTexture ? mInTextures[shadowMapCamera.idxToTextures]
+                                              : mLocalTextures[shadowMapCamera.idxToTextures];
     }
     //-----------------------------------------------------------------------------------
     // An Input Iterator that is the same as doing vector<int> val( N ); and goes in increasing
@@ -969,7 +1023,7 @@ namespace Ogre
         while( itor != endt )
         {
             if( itor->idxToContiguousTex >= mContiguousShadowMapTex.size() )
-                mContiguousShadowMapTex.push_back( mLocalTextures[itor->idxToLocalTextures] );
+                mContiguousShadowMapTex.push_back( getShadowMapTexture( *itor ) );
 
             ++itDef;
             ++itor;

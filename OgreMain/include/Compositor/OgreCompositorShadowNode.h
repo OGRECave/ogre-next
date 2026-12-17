@@ -99,8 +99,12 @@ namespace Ogre
         {
             ShadowCameraSetupPtr shadowCameraSetup;
             Camera              *camera;
-            /// TextureGpu is at mLocalTextures[idxToLocalTextures]
-            uint32 idxToLocalTextures;
+            /// TextureGpu is at mLocalTextures[idxToTextures]
+            /// or at mInTextures[idxToTextures] if isInputTexture is true.
+            uint32 idxToTextures;
+            /// True if the shadow map is an external texture connected to an input
+            /// channel (@see CompositorWorkspaceDef::connectExternalToShadowNode).
+            bool isInputTexture;
             /// Index to mContiguousShadowMapTex[idxToContiguousTex]
             /// mContiguousShadowMapTex keeps them together for binding quickly
             /// during render.
@@ -179,6 +183,16 @@ namespace Ogre
 
         void clearShadowCastingLights( const LightListInfo &globalLightList );
         void restoreStaticShadowCastingLights( const LightListInfo &globalLightList );
+
+        /** Connects the external textures to our input channels.
+            @see CompositorWorkspaceDef::connectExternalToShadowNode
+        @remarks
+            Throws if any input channel stays disconnected.
+        */
+        void connectExternalInputs( CompositorWorkspace *workspace );
+
+        /// Returns the texture the shadow map renders into (local or input texture).
+        TextureGpu *getShadowMapTexture( const ShadowMapCamera &shadowMapCamera ) const;
 
     public:
         CompositorShadowNode( IdType id, const CompositorShadowNodeDef *definition,
