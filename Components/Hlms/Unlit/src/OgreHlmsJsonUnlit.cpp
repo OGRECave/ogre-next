@@ -307,18 +307,21 @@ namespace Ogre
             if( texture )
             {
                 const bool bDefaultGenerateMipmaps = datablock->getDefaultGenerateMipmaps();
-                const bool bHasMipmaps = texture->getNumMipmaps() > 1u;
 
-                const String *texName = mTextureManager->findResourceNameStr( texture->getName() );
-                const String *aliasName = mTextureManager->findAliasNameStr( texture->getName() );
-                if( texName && aliasName )
+                const TextureGpuManager::ResourceEntry *entry =
+                    mTextureManager->findEntry( texture->getName() );
+                if( entry )
                 {
-                    if( *texName != *aliasName )
+                    // The texture may not have been loaded yet so we don't know if
+                    // texture->getNumMipmaps() is valid.
+                    const bool bHasMipmaps = entry->filters & TextureFilter::TypeGenerateDefaultMipmaps;
+
+                    if( entry->name != entry->alias )
                     {
                         outString += ",\n\t\t\t\t\"texture\" : [\"";
-                        outString += *texName;
+                        outString += entry->name;
                         outString += "\", \"";
-                        outString += *aliasName;
+                        outString += entry->alias;
                         outString += "\"";
                         if( bDefaultGenerateMipmaps != bHasMipmaps )
                         {
@@ -330,7 +333,7 @@ namespace Ogre
                     else if( bDefaultGenerateMipmaps != bHasMipmaps )
                     {
                         outString += ",\n\t\t\t\t\"texture\" : [\"";
-                        outString += *texName;
+                        outString += entry->name;
                         outString += "\", ";
                         outString += bHasMipmaps ? "true" : "false";
                         outString += "]";
@@ -338,7 +341,7 @@ namespace Ogre
                     else
                     {
                         outString += ",\n\t\t\t\t\"texture\" : \"";
-                        outString += *texName;
+                        outString += entry->name;
                         outString += '"';
                     }
                 }

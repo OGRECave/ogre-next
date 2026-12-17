@@ -1313,6 +1313,8 @@ namespace Ogre
         const String *findResourceNameStr( IdString idName ) const;
         /// This function CAN be called from any thread
         const String *findResourceGroupStr( IdString idName ) const;
+        /// This function CAN be called from any thread
+        const ResourceEntry *findEntry( IdString idName ) const;
 
     protected:
         /// Implements TaskTypeResidencyTransition when doing any of the following transitions:

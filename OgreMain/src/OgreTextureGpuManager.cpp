@@ -1499,6 +1499,20 @@ namespace Ogre
         return retVal;
     }
     //-----------------------------------------------------------------------------------
+    const TextureGpuManager::ResourceEntry *TextureGpuManager::findEntry( IdString idName ) const
+    {
+        const ResourceEntry *retVal = 0;
+
+        mEntriesMutex.lock();
+        ResourceEntryMap::const_iterator itor = mEntries.find( idName );
+
+        if( itor != mEntries.end() )
+            retVal = &itor->second;
+        mEntriesMutex.unlock();
+
+        return retVal;
+    }
+    //-----------------------------------------------------------------------------------
     void TextureGpuManager::taskLoadToSysRamOrResident( TextureGpu *texture, const ScheduledTasks &task )
     {
         OGRE_ASSERT_MEDIUM( task.tasksType == TaskTypeResidencyTransition );
