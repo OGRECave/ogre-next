@@ -116,7 +116,7 @@ $(function(){initNavTree('_tuning_memory_resources.html','',''); });
 </ol>
 <h1 class="doxsection"><a class="anchor" id="GroupingTexturesByType"></a>
 Grouping textures by type</h1>
-<p>You can iterate through all textures (<span class="tt">TextureGpuManager::getEntries</span>) and call:</p>
+<p>You can iterate through all textures (<span class="tt">TextureGpuManager::getEntries</span>) while holding the returned <span class="tt">ScopedTextureGpuManagerEntries</span> object alive (its <span class="tt">mEntries</span> member provides access), and call:</p>
 <ol type="1">
 <li><span class="tt">TextureGpu::getSettingsDesc</span> to get a string describing the texture</li>
 <li><span class="tt">TextureGpu::getSizeBytes</span></li>

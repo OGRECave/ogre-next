@@ -3,6 +3,8 @@ var _ogre_texture_gpu_manager_8h =
     [ "Ogre::TextureGpuManager::BudgetEntry", "struct_ogre_1_1_texture_gpu_manager_1_1_budget_entry.html", "struct_ogre_1_1_texture_gpu_manager_1_1_budget_entry" ],
     [ "Ogre::TextureGpuManager::MetadataCacheEntry", "struct_ogre_1_1_texture_gpu_manager_1_1_metadata_cache_entry.html", "struct_ogre_1_1_texture_gpu_manager_1_1_metadata_cache_entry" ],
     [ "Ogre::TextureGpuManager::ResourceEntry", "struct_ogre_1_1_texture_gpu_manager_1_1_resource_entry.html", "struct_ogre_1_1_texture_gpu_manager_1_1_resource_entry" ],
+    [ "Ogre::TextureGpuManager::ScopedTextureGpuManagerEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_texture_gpu_manager_entries.html", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_texture_gpu_manager_entries" ],
+    [ "Ogre::TextureGpuManager::ScopedTryTextureGpuManagerEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_try_texture_gpu_manager_entries.html", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_try_texture_gpu_manager_entries" ],
     [ "Ogre::StagingTextureVec", "group___resources.html#gaf90aa3d6df3a1804b40198ca22360ac0", null ],
     [ "Ogre::TexturePoolList", "group___resources.html#ga9ee475f7c3b717768fa083b62409f63f", null ],
     [ "Ogre::CommonTextureTypes::CommonTextureTypes", "namespace_ogre_1_1_common_texture_types.html#a3a978c834ce00930123468c9a64047b4", [

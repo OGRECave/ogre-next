@@ -1931,6 +1931,8 @@ var hierarchy =
     [ "Ogre::TextureGpuManager::BudgetEntry", "struct_ogre_1_1_texture_gpu_manager_1_1_budget_entry.html", null ],
     [ "Ogre::TextureGpuManager::MetadataCacheEntry", "struct_ogre_1_1_texture_gpu_manager_1_1_metadata_cache_entry.html", null ],
     [ "Ogre::TextureGpuManager::ResourceEntry", "struct_ogre_1_1_texture_gpu_manager_1_1_resource_entry.html", null ],
+    [ "Ogre::TextureGpuManager::ScopedTextureGpuManagerEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_texture_gpu_manager_entries.html", null ],
+    [ "Ogre::TextureGpuManager::ScopedTryTextureGpuManagerEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_try_texture_gpu_manager_entries.html", null ],
     [ "Ogre::TexturePool", "struct_ogre_1_1_texture_pool.html", null ],
     [ "Ogre::TextureUnitState::TextureEffect", "struct_ogre_1_1_texture_unit_state_1_1_texture_effect.html", null ],
     [ "Ogre::ThreadHandle", "class_ogre_1_1_thread_handle.html", null ],

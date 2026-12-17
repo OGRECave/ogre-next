@@ -2469,6 +2469,22 @@ var group___resources =
         [ "resourceGroup", "struct_ogre_1_1_texture_gpu_manager_1_1_resource_entry.html#ae6479fe6bf6fcaaec2eabbcb166baab9", null ],
         [ "texture", "struct_ogre_1_1_texture_gpu_manager_1_1_resource_entry.html#aa1b41c6e4b90d1428bdef5a7afc4cafb", null ]
       ] ],
+      [ "ScopedTextureGpuManagerEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_texture_gpu_manager_entries.html", [
+        [ "ScopedTextureGpuManagerEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_texture_gpu_manager_entries.html#ae83d2c2782e77ee2d5ebc002f95094f7", null ],
+        [ "ScopedTextureGpuManagerEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_texture_gpu_manager_entries.html#a39cbfeb22c8d62cb805874ea1e31b291", null ],
+        [ "ScopedTextureGpuManagerEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_texture_gpu_manager_entries.html#a1372f585b3f00afcca8d04cf83d9fcb5", null ],
+        [ "~ScopedTextureGpuManagerEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_texture_gpu_manager_entries.html#a584ffe7ca1ee8fb37f1324e541b33eac", null ],
+        [ "operator=", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_texture_gpu_manager_entries.html#a1b3147a035cf5c9ed54fad0f40127361", null ],
+        [ "mEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_texture_gpu_manager_entries.html#a93801442173a8c598ae4d3dc5e7a7320", null ]
+      ] ],
+      [ "ScopedTryTextureGpuManagerEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_try_texture_gpu_manager_entries.html", [
+        [ "ScopedTryTextureGpuManagerEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_try_texture_gpu_manager_entries.html#a4b04759b6ae3659b0c64e47984ca3392", null ],
+        [ "ScopedTryTextureGpuManagerEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_try_texture_gpu_manager_entries.html#acea93e4da93148275122fd0415808620", null ],
+        [ "ScopedTryTextureGpuManagerEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_try_texture_gpu_manager_entries.html#ae4e38cd9850ed672c6af06b1a18ff61c", null ],
+        [ "~ScopedTryTextureGpuManagerEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_try_texture_gpu_manager_entries.html#acb126035734369c888c3ed5b8067d282", null ],
+        [ "operator=", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_try_texture_gpu_manager_entries.html#aa7aba6ac4de801c5a8c5b7f00a905437", null ],
+        [ "mEntries", "class_ogre_1_1_texture_gpu_manager_1_1_scoped_try_texture_gpu_manager_entries.html#a91e8ebe6f57804fe35e396a9ff77d997", null ]
+      ] ],
       [ "BudgetEntryVec", "class_ogre_1_1_texture_gpu_manager.html#a243112239378b673ba9f1df5e7abdbf3", null ],
       [ "MetadataCacheMap", "class_ogre_1_1_texture_gpu_manager.html#a75e42d75a1eae1a28e52e4613832edb3", null ],
       [ "ResourceEntryMap", "class_ogre_1_1_texture_gpu_manager.html#ad657330e7020f561860d24366460271c", null ],
@@ -2511,12 +2527,13 @@ var group___resources =
       [ "getBudget", "class_ogre_1_1_texture_gpu_manager.html#a7d68c04c2f29c8abc579dd3cb1788f0a", null ],
       [ "getDefaultMipmapGeneration", "class_ogre_1_1_texture_gpu_manager.html#a254afe8b84c3aceb91286e03f3d15bd6", null ],
       [ "getDefaultMipmapGenerationCubemaps", "class_ogre_1_1_texture_gpu_manager.html#a8fc903cc9c56854c0d0586dca2546cff", null ],
-      [ "getEntries", "class_ogre_1_1_texture_gpu_manager.html#a0249d493bc5e78dc91e57a44a93c290e", null ],
+      [ "getEntries", "class_ogre_1_1_texture_gpu_manager.html#aec95f93a44f3db0b50613a3efacebc34", null ],
       [ "getLoadRequestsCounter", "class_ogre_1_1_texture_gpu_manager.html#a0e9374e0a6a80f16ef5b3e95f38c2e44", null ],
       [ "getMemoryStats", "class_ogre_1_1_texture_gpu_manager.html#a3886c70b1674b192547c407edeb4c67e", null ],
       [ "getProfileLoadingTime", "class_ogre_1_1_texture_gpu_manager.html#a52d792552906d877cc26b4f0b725a126", null ],
       [ "getRenderSystem", "class_ogre_1_1_texture_gpu_manager.html#aba6d3b3e837106749a77009cc204a63c", null ],
       [ "getStagingTexture", "class_ogre_1_1_texture_gpu_manager.html#a18f2ab9f38f0dbf29a75a82030231a9f", null ],
+      [ "getTryEntries", "class_ogre_1_1_texture_gpu_manager.html#aed7b0d5e51aa8f60c04dd9b873227dbf", null ],
       [ "getVaoManager", "class_ogre_1_1_texture_gpu_manager.html#ad520c068fa3e00e87b0267336ec749b9", null ],
       [ "hasPoolId", "class_ogre_1_1_texture_gpu_manager.html#a064b32e7db16917d223a729f3ce03a96", null ],
       [ "hasTextureResource", "class_ogre_1_1_texture_gpu_manager.html#ae7152f97e84cd44d73afc86d77951120", null ],

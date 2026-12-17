@@ -113,6 +113,10 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Specifies the minimum squared resolution &amp; number of slices to keep around all the for time StagingTextures.  <a href="struct_ogre_1_1_texture_gpu_manager_1_1_budget_entry.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MetadataCacheEntry" id="r_MetadataCacheEntry"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_ogre_1_1_texture_gpu_manager_1_1_metadata_cache_entry.html">MetadataCacheEntry</a></td></tr>
 <tr class="memitem:ResourceEntry" id="r_ResourceEntry"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_ogre_1_1_texture_gpu_manager_1_1_resource_entry.html">ResourceEntry</a></td></tr>
+<tr class="memitem:ScopedTextureGpuManagerEntries" id="r_ScopedTextureGpuManagerEntries"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_ogre_1_1_texture_gpu_manager_1_1_scoped_texture_gpu_manager_entries.html">ScopedTextureGpuManagerEntries</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acquires mEntriesMutex for as long as this object is alive.  <a href="class_ogre_1_1_texture_gpu_manager_1_1_scoped_texture_gpu_manager_entries.html#details">More...</a><br /></td></tr>
+<tr class="memitem:ScopedTryTextureGpuManagerEntries" id="r_ScopedTryTextureGpuManagerEntries"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_ogre_1_1_texture_gpu_manager_1_1_scoped_try_texture_gpu_manager_entries.html">ScopedTryTextureGpuManagerEntries</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attempts to acquire mEntriesMutex without blocking for as long as this object is alive.  <a href="class_ogre_1_1_texture_gpu_manager_1_1_scoped_try_texture_gpu_manager_entries.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
@@ -194,7 +198,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a7d68c04c2f29c8abc579dd3cb1788f0a" id="r_a7d68c04c2f29c8abc579dd3cb1788f0a"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="#a243112239378b673ba9f1df5e7abdbf3">BudgetEntryVec</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d68c04c2f29c8abc579dd3cb1788f0a">getBudget</a> () const</td></tr>
 <tr class="memitem:a254afe8b84c3aceb91286e03f3d15bd6" id="r_a254afe8b84c3aceb91286e03f3d15bd6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespace_ogre_1_1_default_mipmap_gen.html#a3eb99f91a07b98f3713bf8c23069e9fb">DefaultMipmapGen::DefaultMipmapGen</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a254afe8b84c3aceb91286e03f3d15bd6">getDefaultMipmapGeneration</a> () const</td></tr>
 <tr class="memitem:a8fc903cc9c56854c0d0586dca2546cff" id="r_a8fc903cc9c56854c0d0586dca2546cff"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespace_ogre_1_1_default_mipmap_gen.html#a3eb99f91a07b98f3713bf8c23069e9fb">DefaultMipmapGen::DefaultMipmapGen</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8fc903cc9c56854c0d0586dca2546cff">getDefaultMipmapGenerationCubemaps</a> () const</td></tr>
-<tr class="memitem:a0249d493bc5e78dc91e57a44a93c290e" id="r_a0249d493bc5e78dc91e57a44a93c290e"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="#ad657330e7020f561860d24366460271c">ResourceEntryMap</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0249d493bc5e78dc91e57a44a93c290e">getEntries</a> () const</td></tr>
+<tr class="memitem:aec95f93a44f3db0b50613a3efacebc34" id="r_aec95f93a44f3db0b50613a3efacebc34"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_ogre_1_1_texture_gpu_manager_1_1_scoped_texture_gpu_manager_entries.html">ScopedTextureGpuManagerEntries</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec95f93a44f3db0b50613a3efacebc34">getEntries</a> () const</td></tr>
+<tr class="memdesc:aec95f93a44f3db0b50613a3efacebc34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Locks mEntriesMutex until the returned object goes out of scope.  <br /></td></tr>
 <tr class="memitem:a0e9374e0a6a80f16ef5b3e95f38c2e44" id="r_a0e9374e0a6a80f16ef5b3e95f38c2e44"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespace_ogre.html#af7c8391e4119084465186113a849f065">uint64</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e9374e0a6a80f16ef5b3e95f38c2e44">getLoadRequestsCounter</a> () const</td></tr>
 <tr class="memdesc:a0e9374e0a6a80f16ef5b3e95f38c2e44"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calling waitForStreamingCompletion before <a class="el" href="class_ogre_1_1_root.html#ae3836b7e78a71d20713e07f748c4d760" title="Render one frame.">Root::renderOneFrame</a> should guarantee the render is perfect.  <br /></td></tr>
 <tr class="memitem:a3886c70b1674b192547c407edeb4c67e" id="r_a3886c70b1674b192547c407edeb4c67e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3886c70b1674b192547c407edeb4c67e">getMemoryStats</a> (size_t &amp;outTextureBytesCpu, size_t &amp;outTextureBytesGpu, size_t &amp;outUsedStagingTextureBytes, size_t &amp;outAvailableStagingTextureBytes)</td></tr>
@@ -202,6 +207,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aba6d3b3e837106749a77009cc204a63c" id="r_aba6d3b3e837106749a77009cc204a63c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_ogre_1_1_render_system.html">RenderSystem</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba6d3b3e837106749a77009cc204a63c">getRenderSystem</a> () const</td></tr>
 <tr class="memitem:a18f2ab9f38f0dbf29a75a82030231a9f" id="r_a18f2ab9f38f0dbf29a75a82030231a9f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_ogre_1_1_staging_texture.html">StagingTexture</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a18f2ab9f38f0dbf29a75a82030231a9f">getStagingTexture</a> (<a class="el" href="namespace_ogre.html#adf2a0cf2e77143b5ee1d38a75e289545">uint32</a> width, <a class="el" href="namespace_ogre.html#adf2a0cf2e77143b5ee1d38a75e289545">uint32</a> height, <a class="el" href="namespace_ogre.html#adf2a0cf2e77143b5ee1d38a75e289545">uint32</a> depth, <a class="el" href="namespace_ogre.html#adf2a0cf2e77143b5ee1d38a75e289545">uint32</a> slices, <a class="el" href="group___image.html#ga71f09fe41a1db41186262f1aa5814a18">PixelFormatGpu</a> pixelFormat, size_t minConsumptionRatioThreshold=25u)</td></tr>
 <tr class="memdesc:a18f2ab9f38f0dbf29a75a82030231a9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a <a class="el" href="class_ogre_1_1_staging_texture.html" title="A StagingTexture is an intermediate texture that can be read and be written from both CPU &amp; GPU.">StagingTexture</a> which is required to upload data CPU -&gt; GPU into a <a class="el" href="class_ogre_1_1_texture_gpu.html">TextureGpu</a>.  <br /></td></tr>
+<tr class="memitem:aed7b0d5e51aa8f60c04dd9b873227dbf" id="r_aed7b0d5e51aa8f60c04dd9b873227dbf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_ogre_1_1_texture_gpu_manager_1_1_scoped_try_texture_gpu_manager_entries.html">ScopedTryTextureGpuManagerEntries</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed7b0d5e51aa8f60c04dd9b873227dbf">getTryEntries</a> () const</td></tr>
+<tr class="memdesc:aed7b0d5e51aa8f60c04dd9b873227dbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tries to lock mEntriesMutex and returns immediately.  <br /></td></tr>
 <tr class="memitem:ad520c068fa3e00e87b0267336ec749b9" id="r_ad520c068fa3e00e87b0267336ec749b9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_ogre_1_1_vao_manager.html">VaoManager</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad520c068fa3e00e87b0267336ec749b9">getVaoManager</a> () const</td></tr>
 <tr class="memitem:a064b32e7db16917d223a729f3ce03a96" id="r_a064b32e7db16917d223a729f3ce03a96"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a064b32e7db16917d223a729f3ce03a96">hasPoolId</a> (<a class="el" href="namespace_ogre.html#adf2a0cf2e77143b5ee1d38a75e289545">uint32</a> poolId, <a class="el" href="namespace_ogre.html#adf2a0cf2e77143b5ee1d38a75e289545">uint32</a> width, <a class="el" href="namespace_ogre.html#adf2a0cf2e77143b5ee1d38a75e289545">uint32</a> height, <a class="el" href="namespace_ogre.html#a119732ea9d1e88bbddc47b4ac0fa21cb">uint8</a> numMipmaps, <a class="el" href="group___image.html#ga71f09fe41a1db41186262f1aa5814a18">PixelFormatGpu</a> pixelFormat) const</td></tr>
 <tr class="memitem:ae7152f97e84cd44d73afc86d77951120" id="r_ae7152f97e84cd44d73afc86d77951120"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7152f97e84cd44d73afc86d77951120">hasTextureResource</a> (const <a class="el" href="namespace_ogre.html#af73bbdc8bed8a3e6fcd56bb8fa188c45">String</a> &amp;aliasName, const <a class="el" href="namespace_ogre.html#af73bbdc8bed8a3e6fcd56bb8fa188c45">String</a> &amp;resourceGroup) const</td></tr>
@@ -1378,8 +1385,8 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a0249d493bc5e78dc91e57a44a93c290e" name="a0249d493bc5e78dc91e57a44a93c290e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0249d493bc5e78dc91e57a44a93c290e">&#9670;&#160;</a></span>getEntries()</h2>
+<a id="aec95f93a44f3db0b50613a3efacebc34" name="aec95f93a44f3db0b50613a3efacebc34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec95f93a44f3db0b50613a3efacebc34">&#9670;&#160;</a></span>getEntries()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1388,7 +1395,7 @@ Public Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="#ad657330e7020f561860d24366460271c">ResourceEntryMap</a> &amp; Ogre::TextureGpuManager::getEntries </td>
+          <td class="memname"><a class="el" href="class_ogre_1_1_texture_gpu_manager_1_1_scoped_texture_gpu_manager_entries.html">ScopedTextureGpuManagerEntries</a> Ogre::TextureGpuManager::getEntries </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -1400,6 +1407,9 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Locks mEntriesMutex until the returned object goes out of scope. </p>
+<p>Access the entry map through the returned object's mEntries member. </p>
 
 </div>
 </div>
@@ -1563,6 +1573,34 @@ Public Attributes</h2></td></tr>
 </dl>
 <p>A value of 100 means the <a class="el" href="class_ogre_1_1_staging_texture.html" title="A StagingTexture is an intermediate texture that can be read and be written from both CPU &amp; GPU.">StagingTexture</a> must fit exactly (fully used). A value of 0 means any <a class="el" href="class_ogre_1_1_staging_texture.html" title="A StagingTexture is an intermediate texture that can be read and be written from both CPU &amp; GPU.">StagingTexture</a> will do, no matter how large.</p>
 <p>StagingTextures that haven't been using in a while will be destroyed. However if for some reason we end up returning a huge texture every frame for small workloads, we'll be keeping that waste potentially forever. </p><dl class="section return"><dt>Returns</dt><dd><a class="el" href="class_ogre_1_1_staging_texture.html" title="A StagingTexture is an intermediate texture that can be read and be written from both CPU &amp; GPU.">StagingTexture</a> that meets the criteria. When you're done, remove it by calling removeStagingTexture. </dd></dl>
+
+</div>
+</div>
+<a id="aed7b0d5e51aa8f60c04dd9b873227dbf" name="aed7b0d5e51aa8f60c04dd9b873227dbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed7b0d5e51aa8f60c04dd9b873227dbf">&#9670;&#160;</a></span>getTryEntries()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_ogre_1_1_texture_gpu_manager_1_1_scoped_try_texture_gpu_manager_entries.html">ScopedTryTextureGpuManagerEntries</a> Ogre::TextureGpuManager::getTryEntries </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tries to lock mEntriesMutex and returns immediately. </p>
+<p>The lock is held until the returned object goes out of scope. Access the entry map through the returned object's mEntries member. If mEntries is nullptr, then we failed to acquire the lock. </p>
 
 </div>
 </div>
