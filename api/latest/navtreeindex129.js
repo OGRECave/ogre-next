@@ -1,5 +1,6 @@
 var NAVTREEINDEX129 =
 {
+"struct_ogre_1_1_render_window_description.html#a0dfc7a4ce6e13696ce64de821cd551b4":[6,2,9,12,4],
 "struct_ogre_1_1_render_window_description.html#a3608fbf0281bd14dd5ddb0a2d5753e7b":[6,2,9,12,2],
 "struct_ogre_1_1_render_window_description.html#a5809e1727a29bbc2737e090ab338c6a7":[6,2,9,12,3],
 "struct_ogre_1_1_render_window_description.html#a9d041f83279956a42785c6894bea178a":[6,2,9,12,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX129 =
 "struct_ogre_1_1_stream_serialiser_1_1_chunk.html#aee59026e7658bc15408b2f92ee1140cb":[6,2,10,124,0,2],
 "struct_ogre_1_1_sub_mesh_1_1_source_data.html":[6,2,10,125,0],
 "struct_ogre_1_1_sub_mesh_1_1_source_data.html#a03706c5e0e5d1565314cbc7061eae31f":[6,2,10,125,0,0],
-"struct_ogre_1_1_sub_mesh_1_1_source_data.html#aad58ff5a10de64d9102c01124f5897ab":[6,2,10,125,0,2],
-"struct_ogre_1_1_sub_mesh_1_1_source_data.html#acb9dbb2a395f381d56120b91bf6f4fcd":[6,2,10,125,0,1]
+"struct_ogre_1_1_sub_mesh_1_1_source_data.html#aad58ff5a10de64d9102c01124f5897ab":[6,2,10,125,0,2]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX127 =
 {
+"struct_ogre_1_1_lw_string_1_1_double.html":[7,0,0,625,0],
 "struct_ogre_1_1_lw_string_1_1_double.html":[8,0,0,595,0],
 "struct_ogre_1_1_lw_string_1_1_double.html#a1af60e7a79387e4173cfdc8e5d623c02":[7,0,0,625,0,2],
 "struct_ogre_1_1_lw_string_1_1_double.html#a1af60e7a79387e4173cfdc8e5d623c02":[8,0,0,595,0,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX127 =
 "struct_ogre_1_1_particle_gpu_data.html#a60a5b62a2fda3393477941ebfc0deb6e":[8,0,0,727,0],
 "struct_ogre_1_1_particle_gpu_data.html#ac00f640fbb8e0a2e14e5bd9d911140c4":[7,0,0,757,6],
 "struct_ogre_1_1_particle_gpu_data.html#ac00f640fbb8e0a2e14e5bd9d911140c4":[8,0,0,727,6],
-"struct_ogre_1_1_particle_gpu_data.html#ace1481cc057c743af95b46b36552ece4":[7,0,0,757,2],
-"struct_ogre_1_1_particle_gpu_data.html#ace1481cc057c743af95b46b36552ece4":[8,0,0,727,2]
+"struct_ogre_1_1_particle_gpu_data.html#ace1481cc057c743af95b46b36552ece4":[7,0,0,757,2]
 };

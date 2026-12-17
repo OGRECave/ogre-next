@@ -1,5 +1,6 @@
 var NAVTREEINDEX132 =
 {
+"struct_ogre_1_1_vertex_array_object.html#ada84283b26973af06e94f9407855f24a":[7,0,0,1006,17],
 "struct_ogre_1_1_vertex_array_object.html#ada84283b26973af06e94f9407855f24a":[8,0,0,976,17],
 "struct_ogre_1_1_vertex_array_object.html#ae0aaa30a5a63b3ba9e2b3cd0797fdf60":[7,0,0,1006,22],
 "struct_ogre_1_1_vertex_array_object.html#ae0aaa30a5a63b3ba9e2b3cd0797fdf60":[8,0,0,976,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX132 =
 "struct_ogre_1_1_vr_data.html#a36bc3390e5f1e33d07cf195cf417f452":[7,0,0,1020,1],
 "struct_ogre_1_1_vr_data.html#a36bc3390e5f1e33d07cf195cf417f452":[8,0,0,990,1],
 "struct_ogre_1_1_vr_data.html#a50794c1228cb48ef47f77c392b76fdcc":[7,0,0,1020,3],
-"struct_ogre_1_1_vr_data.html#a50794c1228cb48ef47f77c392b76fdcc":[8,0,0,990,3],
-"struct_ogre_1_1_vr_data.html#a58001cf62fed4b43e1914f33fd420923":[7,0,0,1020,0]
+"struct_ogre_1_1_vr_data.html#a50794c1228cb48ef47f77c392b76fdcc":[8,0,0,990,3]
 };

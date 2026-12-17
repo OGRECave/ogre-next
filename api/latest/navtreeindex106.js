@@ -1,5 +1,6 @@
 var NAVTREEINDEX106 =
 {
+"class_ogre_1_1v1_1_1_tangent_space_calc.html#a0829c8d8ad15159daaa9c243e1403da8":[6,2,6,34,15],
 "class_ogre_1_1v1_1_1_tangent_space_calc.html#a1633191746fc69e794c5991aa08f1616":[6,2,6,34,9],
 "class_ogre_1_1v1_1_1_tangent_space_calc.html#a27509b25be312161ab4ac2201388dc7b":[6,2,6,34,2],
 "class_ogre_1_1v1_1_1_tangent_space_calc.html#a34816007e032ef7aac8de5a7b5b110bc":[6,2,6,34,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX106 =
 "class_ogre_1_1v1_1_1_vertex_shadow_map_helper.html":[8,0,0,2,138],
 "class_ogre_1_1v1_1_1_vertex_shadow_map_helper.html#a386dcc720ffb1acae21b39f17225f54b":[7,0,0,30,138,4],
 "class_ogre_1_1v1_1_1_vertex_shadow_map_helper.html#a386dcc720ffb1acae21b39f17225f54b":[8,0,0,2,138,4],
-"class_ogre_1_1v1_1_1_vertex_shadow_map_helper.html#a5a4593b1da1c13c61a815781cbea997a":[7,0,0,30,138,3],
-"class_ogre_1_1v1_1_1_vertex_shadow_map_helper.html#a5a4593b1da1c13c61a815781cbea997a":[8,0,0,2,138,3]
+"class_ogre_1_1v1_1_1_vertex_shadow_map_helper.html#a5a4593b1da1c13c61a815781cbea997a":[7,0,0,30,138,3]
 };

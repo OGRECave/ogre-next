@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"class_ogre_1_1_pixel_count_lod_strategy_base.html":[6,2,4,9],
 "class_ogre_1_1_pixel_count_lod_strategy_base.html#a4492769c54a586cb910fc586575f6011":[6,2,4,9,0],
 "class_ogre_1_1_pixel_count_lod_strategy_base.html#ae7b143d13aae0c28062ff2a0fe45d2d2":[6,2,4,9,3],
 "class_ogre_1_1_pixel_count_lod_strategy_base.html#af0c990d58542bc3e55f2d102c351fc9f":[6,2,4,9,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "class_ogre_1_1_polygon.html#a642f59093f01be26321a884468a29e54":[6,2,6,23,19],
 "class_ogre_1_1_polygon.html#a6c6bde3911911e1bdf7ff2ed93209eda":[6,2,6,23,18],
 "class_ogre_1_1_polygon.html#a7ce008c85c18f7c28776a7e6b5fb60f3":[6,2,6,23,4],
-"class_ogre_1_1_polygon.html#a820a2030d0864cace5d649e1dc607838":[6,2,6,23,16],
-"class_ogre_1_1_polygon.html#a86fb38e409c2792034bb6754ff373dc0":[6,2,6,23,5]
+"class_ogre_1_1_polygon.html#a820a2030d0864cace5d649e1dc607838":[6,2,6,23,16]
 };

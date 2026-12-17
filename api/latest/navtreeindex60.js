@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"class_ogre_1_1_node.html#add630c76ba07eb3435947b4545276534":[6,2,11,34,46],
 "class_ogre_1_1_node.html#ade4a8283f41882f4b6c70acbe9f27c61":[6,0,1,34,62],
 "class_ogre_1_1_node.html#ade4a8283f41882f4b6c70acbe9f27c61":[6,2,11,34,62],
 "class_ogre_1_1_node.html#ae17b2a4b91e5213ca68c106a3b6f79a4":[6,0,1,34,66],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "class_ogre_1_1_optimised_util.html#ae435a48bb7426983038509612bba952c":[6,2,6,20,6],
 "class_ogre_1_1_p_s_s_m_shadow_camera_setup.html":[6,0,1,38],
 "class_ogre_1_1_p_s_s_m_shadow_camera_setup.html":[6,2,11,38],
-"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a250c5d3f160670c9631a765c4b149dd8":[6,0,1,38,3],
-"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a250c5d3f160670c9631a765c4b149dd8":[6,2,11,38,3]
+"class_ogre_1_1_p_s_s_m_shadow_camera_setup.html#a250c5d3f160670c9631a765c4b149dd8":[6,0,1,38,3]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"class_ogre_1_1_polygon.html#a86fb38e409c2792034bb6754ff373dc0":[6,2,6,23,5],
 "class_ogre_1_1_polygon.html#a8853087632d98ac16fa4e1c04e537353":[6,2,6,23,11],
 "class_ogre_1_1_polygon.html#a88ae238bdf4e4074d76bffa45b587e37":[6,2,6,23,13],
 "class_ogre_1_1_polygon.html#a9405d8c298356e329363ed663d2fbd20":[6,2,6,23,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "class_ogre_1_1_radial_density_mask.html":[6,2,10,108],
 "class_ogre_1_1_radial_density_mask.html#a2fb81e428dc82c0ec6f989aa3987d008":[6,2,10,108,0],
 "class_ogre_1_1_radial_density_mask.html#a2fb81e428dc82c0ec6f989aa3987d008a06f91d83ae58863c75fe329ed494a60c":[6,2,10,108,0,1],
-"class_ogre_1_1_radial_density_mask.html#a2fb81e428dc82c0ec6f989aa3987d008a76e83a37eed491f98709308902a42f63":[6,2,10,108,0,0],
-"class_ogre_1_1_radial_density_mask.html#a2fb81e428dc82c0ec6f989aa3987d008aa48ecd698c3b41bb26542690b3e33359":[6,2,10,108,0,2]
+"class_ogre_1_1_radial_density_mask.html#a2fb81e428dc82c0ec6f989aa3987d008a76e83a37eed491f98709308902a42f63":[6,2,10,108,0,0]
 };

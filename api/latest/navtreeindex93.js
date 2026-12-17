@@ -1,5 +1,6 @@
 var NAVTREEINDEX93 =
 {
+"class_ogre_1_1_vulkan_uav_buffer_packed.html#a8f11dc664667302241edc498f647893d":[7,0,0,1079,1],
 "class_ogre_1_1_vulkan_uav_buffer_packed.html#a8f11dc664667302241edc498f647893d":[8,0,0,1049,1],
 "class_ogre_1_1_vulkan_vao_manager.html":[7,0,0,1080],
 "class_ogre_1_1_vulkan_vao_manager.html":[8,0,0,1050],
@@ -248,6 +249,5 @@ var NAVTREEINDEX93 =
 "class_ogre_1_1_vulkan_window_swap_chain_based.html#ad2fb682ca82f8ea974a64cfef5c622b4":[7,0,0,1085,2],
 "class_ogre_1_1_vulkan_window_swap_chain_based.html#ad2fb682ca82f8ea974a64cfef5c622b4":[8,0,0,1055,2],
 "class_ogre_1_1_vulkan_window_swap_chain_based.html#ad337e8d5f7a28e608259a18269694bf6":[7,0,0,1085,6],
-"class_ogre_1_1_vulkan_window_swap_chain_based.html#ad337e8d5f7a28e608259a18269694bf6":[8,0,0,1055,6],
-"class_ogre_1_1_vulkan_window_swap_chain_based.html#adfbd4f24b29343958aba5af0708a0683":[7,0,0,1085,20]
+"class_ogre_1_1_vulkan_window_swap_chain_based.html#ad337e8d5f7a28e608259a18269694bf6":[8,0,0,1055,6]
 };

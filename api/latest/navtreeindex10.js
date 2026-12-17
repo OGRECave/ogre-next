@@ -1,5 +1,6 @@
 var NAVTREEINDEX10 =
 {
+"class_ogre_1_1_array_quaternion.html#aeded466c835c4cbdd843bbc255cd5835":[6,2,6,5,66],
 "class_ogre_1_1_array_quaternion.html#aeded466c835c4cbdd843bbc255cd5835":[6,2,6,5,67],
 "class_ogre_1_1_array_quaternion.html#aeded466c835c4cbdd843bbc255cd5835":[6,2,6,5,68],
 "class_ogre_1_1_array_quaternion.html#af351f7a0080aed25e11cd73228a68e4e":[6,2,6,5,18],
@@ -248,6 +249,5 @@ var NAVTREEINDEX10 =
 "class_ogre_1_1_array_vector2.html#afcfd05586441f26a1f642591d2d8e3f3":[6,2,6,7,59],
 "class_ogre_1_1_array_vector2.html#afcfd05586441f26a1f642591d2d8e3f3":[6,2,6,7,60],
 "class_ogre_1_1_array_vector3.html":[6,2,6,8],
-"class_ogre_1_1_array_vector3.html#a003f296f292d0bea684a41a38fdbfdd3":[6,2,6,8,72],
-"class_ogre_1_1_array_vector3.html#a003f296f292d0bea684a41a38fdbfdd3":[6,2,6,8,73]
+"class_ogre_1_1_array_vector3.html#a003f296f292d0bea684a41a38fdbfdd3":[6,2,6,8,72]
 };

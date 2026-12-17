@@ -1,5 +1,6 @@
 var NAVTREEINDEX108 =
 {
+"compositor.html#CompositorWorkspacesStereoViewportMask":[4,2,4,4,1],
 "compositor.html#MSAAExplicitResolves":[4,2,4,5,2],
 "compositor.html#StereoAndSplitScreenRendering":[4,2,4,4],
 "compositor.html#autotoc_md123":[4,2,4,0,0,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX108 =
 "functions_type_r.html":[8,3,3,15],
 "functions_type_s.html":[8,3,3,16],
 "functions_type_t.html":[8,3,3,17],
-"functions_type_u.html":[8,3,3,18],
-"functions_type_v.html":[8,3,3,19]
+"functions_type_u.html":[8,3,3,18]
 };

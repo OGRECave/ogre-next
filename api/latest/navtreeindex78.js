@@ -1,5 +1,6 @@
 var NAVTREEINDEX78 =
 {
+"class_ogre_1_1_skeleton_animation.html#a14844408c339d1e6ecf26e8a2175cdbf":[6,2,0,5,15],
 "class_ogre_1_1_skeleton_animation.html#a22f4357c2dc67b74cececf3cc3c73c6d":[6,2,0,5,25],
 "class_ogre_1_1_skeleton_animation.html#a279ac3b9d8aa48d130485d1f105939cf":[6,2,0,5,20],
 "class_ogre_1_1_skeleton_animation.html#a2addc08b33add771f20a88970264ea07":[6,2,0,5,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX78 =
 "class_ogre_1_1_small_vector_template_base.html#a4e98041c1a76abf808becf450f43e5c7":[7,0,0,927,2],
 "class_ogre_1_1_small_vector_template_base.html#a4e98041c1a76abf808becf450f43e5c7":[8,0,0,897,2],
 "class_ogre_1_1_small_vector_template_base_3_01_t_00_01true_01_4.html":[7,0,0,928],
-"class_ogre_1_1_small_vector_template_base_3_01_t_00_01true_01_4.html":[8,0,0,898],
-"class_ogre_1_1_small_vector_template_base_3_01_t_00_01true_01_4.html#a15dd2d9102920d0bcb714d3afd6b463e":[7,0,0,928,3]
+"class_ogre_1_1_small_vector_template_base_3_01_t_00_01true_01_4.html":[8,0,0,898]
 };

@@ -143,7 +143,7 @@ Speeding things up</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">CMake  </td><td class="markdownTableBodyNone">Files used by the CMake script we're talking about.  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">CMake/Templates/Plugins.cfg.in  </td><td class="markdownTableBodyNone">Will be used to generate the real Plugins.cfg to know which plugins to load. The script will automatically generate the correct suffixes for the Debug builds, and skip RenderSystems that weren't built (e.g. D3D11 can never be used as a plugin in Linux). <b>You can edit it to add more plugins here</b>.  </td></tr>
+<td class="markdownTableBodyNone">CMake/Templates/Plugins.cfg.in  </td><td class="markdownTableBodyNone">Will be used to generate the real Plugins.cfg to know which plugins to load. The script will automatically generate the correct suffixes for the Debug builds, skip RenderSystems that weren't built (e.g. D3D11 can never be used as a plugin in Linux), and add plugins enabled with <span class="tt">ogre_enable_plugin()</span>. <b>You can edit it to add more plugins here</b>.  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">CMake/Templates/Resources.cfg.in  </td><td class="markdownTableBodyNone">Will be used to generate the real Resource.cfg tells your app what locations to load for the assets. It needs to be automatically generated to correctly deal with iOS. <b>You can edit it to add your own folders here</b>.  </td></tr>
 <tr class="markdownTableRowOdd">
@@ -166,6 +166,25 @@ Speeding things up</h1>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">OGRE_DEPENDENCIES  </td><td class="markdownTableBodyNone">Path to <a class="el" href="namespace_ogre.html" title="bswapNN may be defined as macros in &lt;sys/endian.h&gt; or &lt;sys/bswap.h&gt;">Ogre</a>'s dependencies. By default it assumes it's Dependencies/Ogre/Dependencies or Dependencies/Ogre/iOSDependencies. Only used when <a class="el" href="namespace_ogre.html" title="bswapNN may be defined as macros in &lt;sys/endian.h&gt; or &lt;sys/bswap.h&gt;">Ogre</a> was configured as static build.  </td></tr>
 </table>
+<h2 class="doxsection"><a class="anchor" id="EnablingOptionalPlugins"></a>
+Enabling optional plugins</h2>
+<p>The script can add support for the ParticleFX (<span class="tt">PFX</span>) and ParticleFX2 (<span class="tt">PFX2</span>) plugins. The consuming project decides which plugins to enable by calling <span class="tt">ogre_enable_plugin()</span> before <span class="tt">setupOgre()</span>:</p>
+<div class="fragment"><div class="line"># Call these unconditionally, or guard them with your own project options.</div>
+<div class="line">ogre_enable_plugin( PFX )</div>
+<div class="line">ogre_enable_plugin( PFX2 )</div>
+<div class="line"> </div>
+<div class="line">setupOgre( OGRE_SOURCE, OGRE_BINARIES, OGRE_LIBRARIES, FALSE, FALSE, FALSE )</div>
+</div><!-- fragment --><p>The behavior depends on how <a class="el" href="namespace_ogre.html" title="bswapNN may be defined as macros in &lt;sys/endian.h&gt; or &lt;sys/bswap.h&gt;">Ogre</a> was built:</p>
+<ul>
+<li><b>Shared <a class="el" href="namespace_ogre.html" title="bswapNN may be defined as macros in &lt;sys/endian.h&gt; or &lt;sys/bswap.h&gt;">Ogre</a> build (i.e.DLL on Windows):</b> the selected plugin libraries are copied to <span class="tt">bin/&lt;configuration&gt;/Plugins</span> and added to the generated <span class="tt">plugins.cfg</span> as <span class="tt">Plugin=</span> entries. No link library is required.</li>
+<li><b>Static <a class="el" href="namespace_ogre.html" title="bswapNN may be defined as macros in &lt;sys/endian.h&gt; or &lt;sys/bswap.h&gt;">Ogre</a> build:</b> the selected plugin archives are appended to <span class="tt">OGRE_LIBRARIES</span>. The script also outputs <span class="tt">OGRE_COMPILE_DEFINITIONS</span>, which selects the corresponding plugins in OgreCommon's <span class="tt">StaticPluginLoader</span>.</li>
+</ul>
+<p>The compile definitions must be passed to the application target after <span class="tt">add_executable()</span>:</p>
+<div class="fragment"><div class="line">target_link_libraries( ${PROJECT_NAME} ${OGRE_LIBRARIES} )</div>
+<div class="line">if( OGRE_COMPILE_DEFINITIONS )</div>
+<div class="line">    target_compile_definitions( ${PROJECT_NAME} PRIVATE ${OGRE_COMPILE_DEFINITIONS} )</div>
+<div class="line">endif()</div>
+</div><!-- fragment --><p><span class="tt">OGRE_COMPILE_DEFINITIONS</span> is empty for shared builds. If a selected plugin was not built by <a class="el" href="namespace_ogre.html" title="bswapNN may be defined as macros in &lt;sys/endian.h&gt; or &lt;sys/bswap.h&gt;">Ogre</a>, CMake configuration fails with an error instead of silently generating an incomplete project.</p>
 <h2 class="doxsection"><a class="anchor" id="SmallNoteAbout_iOS"></a>
 Small note about iOS</h2>
 <p>You will find the first line of CMakeLists.txt to be commented: </p><div class="fragment"><div class="line">#set( CMAKE_TOOLCHAIN_FILE CMake/iOS.cmake )</div>

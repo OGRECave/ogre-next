@@ -1,5 +1,6 @@
 var NAVTREEINDEX131 =
 {
+"struct_ogre_1_1_unlit_property.html#a6729120f02da69965d3dac23237f2f6c":[7,0,0,987,3],
 "struct_ogre_1_1_unlit_property.html#a6729120f02da69965d3dac23237f2f6c":[8,0,0,957,3],
 "struct_ogre_1_1_unlit_property.html#a713a15990898e2dbc565aa9ae29f01f6":[7,0,0,987,64],
 "struct_ogre_1_1_unlit_property.html#a713a15990898e2dbc565aa9ae29f01f6":[8,0,0,957,64],
@@ -248,6 +249,5 @@ var NAVTREEINDEX131 =
 "struct_ogre_1_1_vertex_array_object.html#a9f2065bd198fb37576ae64c292d1bd74":[7,0,0,1006,5],
 "struct_ogre_1_1_vertex_array_object.html#a9f2065bd198fb37576ae64c292d1bd74":[8,0,0,976,5],
 "struct_ogre_1_1_vertex_array_object.html#ab2e55b3e6489e69013a01a550151915e":[7,0,0,1006,14],
-"struct_ogre_1_1_vertex_array_object.html#ab2e55b3e6489e69013a01a550151915e":[8,0,0,976,14],
-"struct_ogre_1_1_vertex_array_object.html#ada84283b26973af06e94f9407855f24a":[7,0,0,1006,17]
+"struct_ogre_1_1_vertex_array_object.html#ab2e55b3e6489e69013a01a550151915e":[8,0,0,976,14]
 };

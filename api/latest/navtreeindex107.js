@@ -1,5 +1,6 @@
 var NAVTREEINDEX107 =
 {
+"class_ogre_1_1v1_1_1_vertex_shadow_map_helper.html#a5a4593b1da1c13c61a815781cbea997a":[8,0,0,2,138,3],
 "class_ogre_1_1v1_1_1_vertex_shadow_map_helper.html#a685c5fae706958fb8f7c9f0420421678":[7,0,0,30,138,1],
 "class_ogre_1_1v1_1_1_vertex_shadow_map_helper.html#a685c5fae706958fb8f7c9f0420421678":[8,0,0,2,138,1],
 "class_ogre_1_1v1_1_1_vertex_shadow_map_helper.html#a8f7a675274bd61f4292d944924c13d7f":[7,0,0,30,138,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX107 =
 "compositor.html#CompositorWorkspacesSetupSimple":[4,2,4,3,1],
 "compositor.html#CompositorWorkspacesStereoDefaultValues":[4,2,4,4,3],
 "compositor.html#CompositorWorkspacesStereoExecutionMask":[4,2,4,4,2],
-"compositor.html#CompositorWorkspacesStereoPerWorkspace":[4,2,4,4,0],
-"compositor.html#CompositorWorkspacesStereoViewportMask":[4,2,4,4,1]
+"compositor.html#CompositorWorkspacesStereoPerWorkspace":[4,2,4,4,0]
 };

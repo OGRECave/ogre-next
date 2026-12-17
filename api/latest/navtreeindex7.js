@@ -111,13 +111,14 @@ var NAVTREEINDEX7 =
 "_tuning_memory_resources.html#TweakingVaoManager":[4,3,2,2],
 "_tuning_memory_resources.html#autotoc_md87":[4,3,2,2,0],
 "_using_ogre_in_your_app.html":[2],
-"_using_ogre_in_your_app.html#AnoteaboutcopiedfilesfromSamples_20_Common":[2,1,2,0],
-"_using_ogre_in_your_app.html#CreatingYourApplication":[2,1,2],
-"_using_ogre_in_your_app.html#SmallNoteAbout_iOS":[2,1,0],
+"_using_ogre_in_your_app.html#AnoteaboutcopiedfilesfromSamples_20_Common":[2,1,3,0],
+"_using_ogre_in_your_app.html#CreatingYourApplication":[2,1,3],
+"_using_ogre_in_your_app.html#EnablingOptionalPlugins":[2,1,0],
+"_using_ogre_in_your_app.html#SmallNoteAbout_iOS":[2,1,1],
 "_using_ogre_in_your_app.html#SpeedingThingsUp":[2,1],
-"_using_ogre_in_your_app.html#SupportingMultithreadingLoopsFromTheGetGo":[2,1,3],
+"_using_ogre_in_your_app.html#SupportingMultithreadingLoopsFromTheGetGo":[2,1,4],
 "_using_ogre_in_your_app.html#UsingOgreInYourAppOverview":[2,0],
-"_using_ogre_in_your_app.html#autotoc_md17":[2,1,1],
+"_using_ogre_in_your_app.html#autotoc_md17":[2,1,2],
 "_vao_2_ogre_g_l3_plus_vertex_array_object_8h.html":[9,0,4,1,0,1,11],
 "_vao_2_ogre_g_l_e_s2_vertex_array_object_8h.html":[9,0,4,2,0,1,8],
 "_w_i_n32_2_ogre_config_dialog_imp_8h.html":[9,0,2,0,14,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX7 =
 "class_ogre_1_1_android_e_g_l_support.html#ad12641ba43f0854420d9fa09fa63b7a3":[7,0,0,42,1],
 "class_ogre_1_1_android_e_g_l_support.html#ad12641ba43f0854420d9fa09fa63b7a3":[8,0,0,12,1],
 "class_ogre_1_1_android_e_g_l_window.html":[7,0,0,43],
-"class_ogre_1_1_android_e_g_l_window.html":[8,0,0,13],
-"class_ogre_1_1_android_e_g_l_window.html#a206f786f94627bd90664c801acced5be":[7,0,0,43,4]
+"class_ogre_1_1_android_e_g_l_window.html":[8,0,0,13]
 };

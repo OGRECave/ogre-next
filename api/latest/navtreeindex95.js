@@ -1,5 +1,6 @@
 var NAVTREEINDEX95 =
 {
+"class_ogre_1_1_window_event_utilities.html#a998c8e960c745e417e2f1d5b58747f48":[6,2,9,37,0],
 "class_ogre_1_1_window_event_utilities.html#aaa83248bfccec817b80ee8988dbeed86":[6,2,9,37,1],
 "class_ogre_1_1_wire_aabb.html":[7,0,0,1100],
 "class_ogre_1_1_wire_aabb.html":[8,0,0,1070],
@@ -248,6 +249,5 @@ var NAVTREEINDEX95 =
 "class_ogre_1_1v1_1_1_animation.html#a85d98b1053228c0460ded9f8d0bb81da":[6,2,0,10,21],
 "class_ogre_1_1v1_1_1_animation.html#a88105c50f93507d2c0a3d38b562aa8f1":[6,2,0,10,75],
 "class_ogre_1_1v1_1_1_animation.html#a8e69cd5b5874f6db1c0d3d89891d83c5":[6,2,0,10,40],
-"class_ogre_1_1v1_1_1_animation.html#a8f118f59b2904d914e2d0994cfdd547c":[6,2,0,10,72],
-"class_ogre_1_1v1_1_1_animation.html#a90d399dc5cdcef6bd10abd65ec5f950c":[6,2,0,10,53]
+"class_ogre_1_1v1_1_1_animation.html#a8f118f59b2904d914e2d0994cfdd547c":[6,2,0,10,72]
 };

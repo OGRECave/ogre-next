@@ -1,5 +1,6 @@
 var NAVTREEINDEX133 =
 {
+"struct_ogre_1_1_vr_data.html#a58001cf62fed4b43e1914f33fd420923":[7,0,0,1020,0],
 "struct_ogre_1_1_vr_data.html#a58001cf62fed4b43e1914f33fd420923":[8,0,0,990,0],
 "struct_ogre_1_1_vulkan_constant_definition_binding_param.html":[7,0,0,1027],
 "struct_ogre_1_1_vulkan_constant_definition_binding_param.html":[8,0,0,997],
@@ -248,6 +249,5 @@ var NAVTREEINDEX133 =
 "struct_ogre_1_1_vulkan_physical_device.html#a96dc259e80dfcf2713d36b5e8047b2d1":[8,0,0,1029,2],
 "struct_ogre_1_1_vulkan_physical_device.html#a9f5a76f131bfae4dedeeeb6946a1089a":[7,0,0,1059,0],
 "struct_ogre_1_1_vulkan_physical_device.html#a9f5a76f131bfae4dedeeeb6946a1089a":[8,0,0,1029,0],
-"struct_ogre_1_1_vulkan_queue_1_1_per_frame_data.html":[7,0,0,1064,0],
-"struct_ogre_1_1_vulkan_queue_1_1_per_frame_data.html":[8,0,0,1034,0]
+"struct_ogre_1_1_vulkan_queue_1_1_per_frame_data.html":[7,0,0,1064,0]
 };

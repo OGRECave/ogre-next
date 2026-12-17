@@ -1,5 +1,6 @@
 var NAVTREEINDEX105 =
 {
+"class_ogre_1_1v1_1_1_render_operation.html#addcefa7b146fc277683d9802186854d3":[6,2,9,28,6],
 "class_ogre_1_1v1_1_1_render_operation.html#ae0388dc9cba45cc2dd7287e95291239f":[6,2,9,28,8],
 "class_ogre_1_1v1_1_1_ribbon_trail.html":[6,2,1,62],
 "class_ogre_1_1v1_1_1_ribbon_trail.html#a0c3f32ec43272625ebcc0abf8a5f79be":[6,2,1,62,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX105 =
 "class_ogre_1_1v1_1_1_tag_point.html#ae6c75957fdbc81eb2b7d0f3c9264a0ef":[6,2,0,27,3],
 "class_ogre_1_1v1_1_1_tag_point.html#af71d812c83331e6898f8b58178b6fc16":[6,2,0,27,11],
 "class_ogre_1_1v1_1_1_tangent_space_calc.html":[6,2,6,34],
-"class_ogre_1_1v1_1_1_tangent_space_calc.html#a035f06e5bc59d48fa1eb373438097878":[6,2,6,34,10],
-"class_ogre_1_1v1_1_1_tangent_space_calc.html#a0829c8d8ad15159daaa9c243e1403da8":[6,2,6,34,15]
+"class_ogre_1_1v1_1_1_tangent_space_calc.html#a035f06e5bc59d48fa1eb373438097878":[6,2,6,34,10]
 };

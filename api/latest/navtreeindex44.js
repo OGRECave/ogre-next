@@ -1,5 +1,6 @@
 var NAVTREEINDEX44 =
 {
+"class_ogre_1_1_hlms_buffer_manager.html#aff688ea7bf2aaf95981b9cacc2ded2a9":[6,0,0,4,1],
 "class_ogre_1_1_hlms_compute.html":[6,0,0,5],
 "class_ogre_1_1_hlms_compute.html#a058423db107aba685c917623d5bb3f19":[6,0,0,5,13],
 "class_ogre_1_1_hlms_compute.html#a128775f130a0541cde12245710aeec97":[6,0,0,5,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX44 =
 "class_ogre_1_1_hlms_manager.html#a59aa232cefc50b7d4209f4d4b185e66a":[6,2,10,75,18],
 "class_ogre_1_1_hlms_manager.html#a5a83f7df92b5b08d7540b43314579d69":[6,2,10,75,7],
 "class_ogre_1_1_hlms_manager.html#a5ec0425181dc58be1782439e3b66da4a":[6,2,10,75,37],
-"class_ogre_1_1_hlms_manager.html#a627a340f018c7ffa28a2bbeb2ba8e058":[6,2,10,75,12],
-"class_ogre_1_1_hlms_manager.html#a70024cb492f6df78f9d8254e1b5a7043":[6,2,10,75,11]
+"class_ogre_1_1_hlms_manager.html#a627a340f018c7ffa28a2bbeb2ba8e058":[6,2,10,75,12]
 };

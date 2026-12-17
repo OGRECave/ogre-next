@@ -1,5 +1,6 @@
 var NAVTREEINDEX122 =
 {
+"struct_ogre_1_1_d3_d11_vao_manager_1_1_stride_changer.html#a47277d52d15f6794b94ffc44381a1628":[8,0,0,241,1,0],
 "struct_ogre_1_1_d3_d11_vao_manager_1_1_stride_changer.html#a6f426808db0864f73857b6e377823815":[7,0,0,271,1,6],
 "struct_ogre_1_1_d3_d11_vao_manager_1_1_stride_changer.html#a6f426808db0864f73857b6e377823815":[8,0,0,241,1,6],
 "struct_ogre_1_1_d3_d11_vao_manager_1_1_stride_changer.html#aa2ab357cb1e3c32732a9feb82cebb812":[7,0,0,271,1,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX122 =
 "struct_ogre_1_1_entity_mesh_lod_changed_event.html#aee9b9e65d091afd53df6a5b79e52c7dc":[6,2,4,4,1],
 "struct_ogre_1_1_file_info.html":[6,2,10,36],
 "struct_ogre_1_1_file_info.html#a66c7bf4f59feb619016a5c70e4ded4ee":[6,2,10,36,5],
-"struct_ogre_1_1_file_info.html#a841227629a26a422c3ba6c4bd1877d62":[6,2,10,36,3],
-"struct_ogre_1_1_file_info.html#abfa635472f6acfaca380a4a6be39f853":[6,2,10,36,0]
+"struct_ogre_1_1_file_info.html#a841227629a26a422c3ba6c4bd1877d62":[6,2,10,36,3]
 };

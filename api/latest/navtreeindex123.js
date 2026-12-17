@@ -1,5 +1,6 @@
 var NAVTREEINDEX123 =
 {
+"struct_ogre_1_1_file_info.html#abfa635472f6acfaca380a4a6be39f853":[6,2,10,36,0],
 "struct_ogre_1_1_file_info.html#ac48eca5413e87a3efd1f3355b994f5fd":[6,2,10,36,1],
 "struct_ogre_1_1_file_info.html#ac9634cdb326f2b11575a8cc7fc509b96":[6,2,10,36,2],
 "struct_ogre_1_1_file_info.html#ad2e54ca7979d9c87a255e6eb532a33f2":[6,2,10,36,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX123 =
 "struct_ogre_1_1_hlms_1_1_datablock_entry.html#a11f41b74f63b61c81a1e3c36e57c4aaf":[6,2,10,61,1,2],
 "struct_ogre_1_1_hlms_1_1_datablock_entry.html#a1e51eda8b8ef972f565cf79b03a937cf":[6,2,10,61,1,4],
 "struct_ogre_1_1_hlms_1_1_datablock_entry.html#a3e399be6cd4c7fde52af4e3aa78dd35a":[6,2,10,61,1,6],
-"struct_ogre_1_1_hlms_1_1_datablock_entry.html#a5c98c3b4cf39ad0b8794103b30a37043":[6,2,10,61,1,3],
-"struct_ogre_1_1_hlms_1_1_datablock_entry.html#abb02492b0853eb14c1380e51fcc6b167":[6,2,10,61,1,0]
+"struct_ogre_1_1_hlms_1_1_datablock_entry.html#a5c98c3b4cf39ad0b8794103b30a37043":[6,2,10,61,1,3]
 };

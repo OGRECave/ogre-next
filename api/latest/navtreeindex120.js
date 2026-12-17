@@ -1,5 +1,6 @@
 var NAVTREEINDEX120 =
 {
+"struct_ogre_1_1___config_option.html#ab1567214c3e3fd1ae9b41ce6bf7f7fde":[6,2,2,1,3],
 "struct_ogre_1_1_aabb.html":[6,2,6,0],
 "struct_ogre_1_1_aabb.html#a195df66c08eb1df0be15de5d181211be":[6,2,6,0,7],
 "struct_ogre_1_1_aabb.html#a1f1a0b4daca27076580c7e8bd343e4d8":[6,2,6,0,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX120 =
 "struct_ogre_1_1_cb_indirect_buffer.html#a7e570e11a5d40f53f13873da13e6111a":[7,0,0,115,1],
 "struct_ogre_1_1_cb_indirect_buffer.html#a7e570e11a5d40f53f13873da13e6111a":[8,0,0,85,1],
 "struct_ogre_1_1_cb_low_level_material.html":[7,0,0,119],
-"struct_ogre_1_1_cb_low_level_material.html":[8,0,0,89],
-"struct_ogre_1_1_cb_low_level_material.html#a5fb9f1aeaebe991a69de6c8595ba23fc":[7,0,0,119,3]
+"struct_ogre_1_1_cb_low_level_material.html":[8,0,0,89]
 };

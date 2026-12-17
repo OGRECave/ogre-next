@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"class_ogre_1_1_ring_emitter_1_1_cmd_inner_x.html#af116870994510f32c27988a4509d948b":[8,0,0,824,0,0],
 "class_ogre_1_1_ring_emitter_1_1_cmd_inner_y.html":[7,0,0,854,1],
 "class_ogre_1_1_ring_emitter_1_1_cmd_inner_y.html":[8,0,0,824,1],
 "class_ogre_1_1_ring_emitter_1_1_cmd_inner_y.html#ab7b8ca734ea152e8a7e83665a4fe7e79":[7,0,0,854,1,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "class_ogre_1_1_rq_bits.html":[6,2,9,13],
 "class_ogre_1_1_rq_bits.html#a0b1b9cb575563d48f7b8b3afa79cdb71":[6,2,9,13,3],
 "class_ogre_1_1_rq_bits.html#a2a3cd4531243136474c5b6365fa907f6":[6,2,9,13,14],
-"class_ogre_1_1_rq_bits.html#a42fe347234f535bbad71e9c07fc1ddc7":[6,2,9,13,18],
-"class_ogre_1_1_rq_bits.html#a4a8d96af52eddd833c8c7cdc636ab5a9":[6,2,9,13,6]
+"class_ogre_1_1_rq_bits.html#a42fe347234f535bbad71e9c07fc1ddc7":[6,2,9,13,18]
 };

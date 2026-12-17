@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"class_ogre_1_1_particle_system.html#acd841865bf9b98e06c8520990115e6ec":[6,2,1,44,58],
 "class_ogre_1_1_particle_system.html#acf264915a826cb9a9ad5c6ce14918ea9":[6,2,1,44,64],
 "class_ogre_1_1_particle_system.html#ad2ac90b715d853440ae5b2a2aae58d40":[6,2,1,44,48],
 "class_ogre_1_1_particle_system.html#ada8ee7ffd336cb26d5405a15d781fc36":[6,2,1,44,68],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "class_ogre_1_1_particle_system_manager2.html#ab60ba875a353e740e8b492806d9b7770":[8,0,0,735,8],
 "class_ogre_1_1_particle_system_manager2.html#ac550bb246291f4f77d2f81c1a5b4fa35":[7,0,0,765,22],
 "class_ogre_1_1_particle_system_manager2.html#ac550bb246291f4f77d2f81c1a5b4fa35":[8,0,0,735,22],
-"class_ogre_1_1_particle_system_manager2.html#acf4c31df6949d27e2d0160de40385ea3":[7,0,0,765,5],
-"class_ogre_1_1_particle_system_manager2.html#acf4c31df6949d27e2d0160de40385ea3":[8,0,0,735,5]
+"class_ogre_1_1_particle_system_manager2.html#acf4c31df6949d27e2d0160de40385ea3":[7,0,0,765,5]
 };
