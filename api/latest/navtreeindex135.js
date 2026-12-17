@@ -1,5 +1,6 @@
 var NAVTREEINDEX135 =
 {
+"struct_ogre_1_1v1_1_1_edge_data_1_1_triangle.html#acdccfbf4ce948ebd6262d98584c15d0c":[6,2,6,32,2,1],
 "struct_ogre_1_1v1_1_1_edge_data_1_1_triangle.html#ae8cc6b69dc29714d6baebb5419ef39cf":[6,2,6,32,2,4],
 "struct_ogre_1_1v1_1_1_hardware_buffer_lock_guard.html":[6,2,9,20],
 "struct_ogre_1_1v1_1_1_hardware_buffer_lock_guard.html#a00823bfb4c23cdd19b630748d4a3cccb":[6,2,9,20,9],

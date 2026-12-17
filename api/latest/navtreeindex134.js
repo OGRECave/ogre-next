@@ -1,5 +1,6 @@
 var NAVTREEINDEX134 =
 {
+"struct_ogre_1_1_vulkan_raw_buffer.html#a21282008adc518eea714639fa8ca4617":[8,0,0,1035,4],
 "struct_ogre_1_1_vulkan_raw_buffer.html#a27e3d1f67e91640f3c60d50e2d4c7c7a":[7,0,0,1065,5],
 "struct_ogre_1_1_vulkan_raw_buffer.html#a27e3d1f67e91640f3c60d50e2d4c7c7a":[8,0,0,1035,5],
 "struct_ogre_1_1_vulkan_raw_buffer.html#aaaccf48dda64df2af4886b480607f8f8":[7,0,0,1065,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX134 =
 "struct_ogre_1_1v1_1_1_edge_data_1_1_triangle.html":[6,2,6,32,2],
 "struct_ogre_1_1v1_1_1_edge_data_1_1_triangle.html#a533f55fe4445c5ecbcbdaa9123a15fb8":[6,2,6,32,2,2],
 "struct_ogre_1_1v1_1_1_edge_data_1_1_triangle.html#a812213195721b354ab85221e7f4bb5bb":[6,2,6,32,2,0],
-"struct_ogre_1_1v1_1_1_edge_data_1_1_triangle.html#aa462ca2d29cb55f385548bcdab445959":[6,2,6,32,2,3],
-"struct_ogre_1_1v1_1_1_edge_data_1_1_triangle.html#acdccfbf4ce948ebd6262d98584c15d0c":[6,2,6,32,2,1]
+"struct_ogre_1_1v1_1_1_edge_data_1_1_triangle.html#aa462ca2d29cb55f385548bcdab445959":[6,2,6,32,2,3]
 };

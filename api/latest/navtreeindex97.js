@@ -1,5 +1,6 @@
 var NAVTREEINDEX97 =
 {
+"class_ogre_1_1v1_1_1_billboard_set.html#a1120034635ce92cc8d79da6d8da16175":[6,2,1,60,1],
 "class_ogre_1_1v1_1_1_billboard_set.html#a1a30fbd6a01705777e14e62e00ddfb27":[6,2,1,60,5],
 "class_ogre_1_1v1_1_1_billboard_set.html#a1d1bba8ccfb7eb95da67e18991b55542":[6,2,1,60,50],
 "class_ogre_1_1v1_1_1_billboard_set.html#a1e2277f01d57f2ad70cf0260ff875c61":[6,2,1,60,49],
@@ -248,6 +249,5 @@ var NAVTREEINDEX97 =
 "class_ogre_1_1v1_1_1_default_hardware_vertex_buffer.html#a5ffca30bef46160766ea3ec0a56c76a2":[6,2,9,17,2],
 "class_ogre_1_1v1_1_1_default_hardware_vertex_buffer.html#a90a6a4b62f81d65b9d7515753c2cc609":[6,2,9,17,6],
 "class_ogre_1_1v1_1_1_default_hardware_vertex_buffer.html#aaed1f7e658979bafd5cc15b8eb58ea3a":[6,2,9,17,5],
-"class_ogre_1_1v1_1_1_default_hardware_vertex_buffer.html#abaf945e50c9fdd24c9390a1a49762b2c":[6,2,9,17,4],
-"class_ogre_1_1v1_1_1_edge_data.html":[6,2,6,32]
+"class_ogre_1_1v1_1_1_default_hardware_vertex_buffer.html#abaf945e50c9fdd24c9390a1a49762b2c":[6,2,9,17,4]
 };

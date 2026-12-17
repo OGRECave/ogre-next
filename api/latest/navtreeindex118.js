@@ -1,5 +1,6 @@
 var NAVTREEINDEX118 =
 {
+"namespace_ogre.html#af7c8391e4119084465186113a849f065":[7,0,0,1287],
 "namespace_ogre.html#af7e92c9a326b9cb618defcbc96e2feac":[7,0,0,1310],
 "namespace_ogre.html#af7e92c9a326b9cb618defcbc96e2feaca08733849ff75f43f45fde0ac32f35c83":[7,0,0,1310,0],
 "namespace_ogre.html#af7e92c9a326b9cb618defcbc96e2feaca1b10675ddac28e5fc4a65e078976f772":[7,0,0,1310,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX118 =
 "namespace_ogre_1_1_scene_flags.html#af3190017d83d94455e645c506aa1681ba3260209266a27726a5f8285133cf3480":[7,0,0,23,0,6],
 "namespace_ogre_1_1_scene_flags.html#af3190017d83d94455e645c506aa1681ba3958187af9e739e607108fa5a85aaf29":[7,0,0,23,0,0],
 "namespace_ogre_1_1_scene_flags.html#af3190017d83d94455e645c506aa1681ba42b9430582f9591a92ed0d9c852f86ea":[7,0,0,23,0,9],
-"namespace_ogre_1_1_scene_flags.html#af3190017d83d94455e645c506aa1681ba4c9ac52c8b2f9be69cf70d5d8ed8d9dc":[7,0,0,23,0,16],
-"namespace_ogre_1_1_scene_flags.html#af3190017d83d94455e645c506aa1681ba4cd22db20c201c57c4f2390e0c7575a2":[7,0,0,23,0,14]
+"namespace_ogre_1_1_scene_flags.html#af3190017d83d94455e645c506aa1681ba4c9ac52c8b2f9be69cf70d5d8ed8d9dc":[7,0,0,23,0,16]
 };

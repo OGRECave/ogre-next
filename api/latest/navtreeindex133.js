@@ -1,5 +1,6 @@
 var NAVTREEINDEX133 =
 {
+"struct_ogre_1_1_vulkan_descriptor_set_texture.html":[7,0,0,1040],
 "struct_ogre_1_1_vulkan_descriptor_set_texture.html":[8,0,0,1010],
 "struct_ogre_1_1_vulkan_descriptor_set_texture.html#a1e626e3082211694c3af12c29b502a48":[7,0,0,1040,0],
 "struct_ogre_1_1_vulkan_descriptor_set_texture.html#a1e626e3082211694c3af12c29b502a48":[8,0,0,1010,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX133 =
 "struct_ogre_1_1_vulkan_raw_buffer.html#a062fb507f7bb239eaa8ff90e84d956d3":[8,0,0,1035,6],
 "struct_ogre_1_1_vulkan_raw_buffer.html#a105fc067a0f620d6248d5dd8ddd7c32a":[7,0,0,1065,0],
 "struct_ogre_1_1_vulkan_raw_buffer.html#a105fc067a0f620d6248d5dd8ddd7c32a":[8,0,0,1035,0],
-"struct_ogre_1_1_vulkan_raw_buffer.html#a21282008adc518eea714639fa8ca4617":[7,0,0,1065,4],
-"struct_ogre_1_1_vulkan_raw_buffer.html#a21282008adc518eea714639fa8ca4617":[8,0,0,1035,4]
+"struct_ogre_1_1_vulkan_raw_buffer.html#a21282008adc518eea714639fa8ca4617":[7,0,0,1065,4]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX83 =
 {
+"class_ogre_1_1_texture_unit_state.html#a717b14961a636b3a18b8ab3dcef61626":[6,2,5,20,6],
 "class_ogre_1_1_texture_unit_state.html#a717b14961a636b3a18b8ab3dcef61626a2f0676d96ba378e32c3087fff9b7e73e":[6,2,5,20,6,0],
 "class_ogre_1_1_texture_unit_state.html#a717b14961a636b3a18b8ab3dcef61626a97cd551c90f9f6000fe231f542815852":[6,2,5,20,6,6],
 "class_ogre_1_1_texture_unit_state.html#a717b14961a636b3a18b8ab3dcef61626a97f8687c21d13e08b89d22902919acaa":[6,2,5,20,6,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX83 =
 "class_ogre_1_1_unimplemented_exception.html":[6,2,2,128],
 "class_ogre_1_1_unimplemented_exception.html#a454b97468f2b1f1d935442971bf082ec":[6,2,2,128,0],
 "class_ogre_1_1_unimplemented_exception.html#a950768cae7176bb76b17e2d3ebbfde21":[6,2,2,128,1],
-"class_ogre_1_1_user_object_bindings.html":[6,0,1,62],
-"class_ogre_1_1_user_object_bindings.html":[6,2,11,62]
+"class_ogre_1_1_user_object_bindings.html":[6,0,1,62]
 };

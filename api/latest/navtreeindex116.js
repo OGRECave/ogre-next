@@ -1,5 +1,6 @@
 var NAVTREEINDEX116 =
 {
+"group___scene.html#gga7383602bd480d43b80c626969b9af914ae83ae1c9a6e4816184441db4a140e70a":[6,0,1,86,1],
 "group___scene.html#gga7383602bd480d43b80c626969b9af914ae83ae1c9a6e4816184441db4a140e70a":[6,2,11,86,1],
 "gtk_2_ogre_config_dialog_imp_8h.html":[9,0,2,0,7,0],
 "gtk_2_ogre_error_dialog_imp_8h.html":[9,0,2,0,7,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX116 =
 "namespace_ogre.html#a118de288d2577e6d95183777f40e57c7a90da4f4a421faca3c661eefa7c174283":[7,0,0,1382,1],
 "namespace_ogre.html#a119732ea9d1e88bbddc47b4ac0fa21cb":[7,0,0,1288],
 "namespace_ogre.html#a139829f6abc3581ec63563543ebfff15":[7,0,0,1260],
-"namespace_ogre.html#a1930e01c82d79435264363ad4711ec34":[7,0,0,1178],
-"namespace_ogre.html#a1c37a43c04753c9ae0c17108c9e6c9d2":[7,0,0,1201]
+"namespace_ogre.html#a1930e01c82d79435264363ad4711ec34":[7,0,0,1178]
 };

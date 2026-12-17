@@ -1,5 +1,6 @@
 var NAVTREEINDEX84 =
 {
+"class_ogre_1_1_user_object_bindings.html":[6,2,11,62],
 "class_ogre_1_1_user_object_bindings.html#a0c457a6127a7db1e332655858a530f91":[6,0,1,62,1],
 "class_ogre_1_1_user_object_bindings.html#a0c457a6127a7db1e332655858a530f91":[6,2,11,62,1],
 "class_ogre_1_1_user_object_bindings.html#a1554d1b7631d415fa13e07d20243f42a":[6,0,1,62,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX84 =
 "class_ogre_1_1_vct_lighting.html#a9b10546edc1b4f0c0ab833bdf7b3413e":[7,0,0,996,2],
 "class_ogre_1_1_vct_lighting.html#a9b10546edc1b4f0c0ab833bdf7b3413e":[8,0,0,966,2],
 "class_ogre_1_1_vct_lighting.html#aa370c6c3f45f178325d49eacd059a456":[7,0,0,996,4],
-"class_ogre_1_1_vct_lighting.html#aa370c6c3f45f178325d49eacd059a456":[8,0,0,966,4],
-"class_ogre_1_1_vct_lighting.html#ab3ab15dcfc71d891888452b6e5e34ef2":[7,0,0,996,5]
+"class_ogre_1_1_vct_lighting.html#aa370c6c3f45f178325d49eacd059a456":[8,0,0,966,4]
 };

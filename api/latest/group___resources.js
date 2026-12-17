@@ -2504,6 +2504,7 @@ var group___resources =
       [ "dumpStats", "class_ogre_1_1_texture_gpu_manager.html#ab9f7904a44ab902755cd06ab73fe4c77", null ],
       [ "exportTextureMetadataCache", "class_ogre_1_1_texture_gpu_manager.html#a25ea160f5cd58eb1569743dee3bff9cc", null ],
       [ "findAliasNameStr", "class_ogre_1_1_texture_gpu_manager.html#abf7dedc19c2251a15643a3e240225abd", null ],
+      [ "findEntry", "class_ogre_1_1_texture_gpu_manager.html#afac2da169224368f57aaff979af007d1", null ],
       [ "findResourceGroupStr", "class_ogre_1_1_texture_gpu_manager.html#abf7a7a36c00587fb8298f4100606c627", null ],
       [ "findResourceNameStr", "class_ogre_1_1_texture_gpu_manager.html#a45819a2f57371a1d5ae1d026a21510ab", null ],
       [ "findTextureNoThrow", "class_ogre_1_1_texture_gpu_manager.html#ad7aa5c6af459eb788ed985104c21f5f7", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX130 =
 {
+"struct_ogre_1_1_t_rect.html#aee06d09a12b3a5acba200976aa6386ea":[6,2,2,127,5],
 "struct_ogre_1_1_technique_1_1_g_p_u_device_name_rule.html":[6,2,5,19,0],
 "struct_ogre_1_1_technique_1_1_g_p_u_device_name_rule.html#a3425c07d9ce84c5a7fa0c765b7dde8db":[6,2,5,19,0,3],
 "struct_ogre_1_1_technique_1_1_g_p_u_device_name_rule.html#a36e883f304b07d95ca55fea67f416d05":[6,2,5,19,0,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX130 =
 "struct_ogre_1_1_unlit_property.html#a800bfa2fbc4a65b033e046a1de017e9d":[7,0,0,987,27],
 "struct_ogre_1_1_unlit_property.html#a800bfa2fbc4a65b033e046a1de017e9d":[8,0,0,957,27],
 "struct_ogre_1_1_unlit_property.html#a87407211e73b38a79bffe4c05e6c1ee6":[7,0,0,987,30],
-"struct_ogre_1_1_unlit_property.html#a87407211e73b38a79bffe4c05e6c1ee6":[8,0,0,957,30],
-"struct_ogre_1_1_unlit_property.html#a882387fb8d986a4d683b86214bfce118":[7,0,0,987,41]
+"struct_ogre_1_1_unlit_property.html#a87407211e73b38a79bffe4c05e6c1ee6":[8,0,0,957,30]
 };

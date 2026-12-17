@@ -1,5 +1,6 @@
 var NAVTREEINDEX104 =
 {
+"class_ogre_1_1v1_1_1_overlay_element.html#afc5511f9053a0351cd34645bcef6cbc5":[6,2,8,6,31],
 "class_ogre_1_1v1_1_1_overlay_element_commands_1_1_cmd_caption.html":[7,0,0,30,0,0],
 "class_ogre_1_1v1_1_1_overlay_element_commands_1_1_cmd_caption.html":[8,0,0,2,0,0],
 "class_ogre_1_1v1_1_1_overlay_element_commands_1_1_cmd_caption.html#ac0ebb5096c6653ee32a2d30fcf369bb0":[7,0,0,30,0,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX104 =
 "class_ogre_1_1v1_1_1_ribbon_trail.html#a954288c2c88f4bc6162e1364c3eb04d4":[6,2,1,62,7],
 "class_ogre_1_1v1_1_1_ribbon_trail.html#a975d7a9cfb58529ebda98d24672187b7":[6,2,1,62,11],
 "class_ogre_1_1v1_1_1_ribbon_trail.html#a985450dd79daa8223506ba6dd1e46399":[6,2,1,62,1],
-"class_ogre_1_1v1_1_1_ribbon_trail.html#a9884c7c074b180ba061cc2198b090655":[6,2,1,62,14],
-"class_ogre_1_1v1_1_1_ribbon_trail.html#a9e0dcefbfd776cc2b04a792250134e5c":[6,2,1,62,5]
+"class_ogre_1_1v1_1_1_ribbon_trail.html#a9884c7c074b180ba061cc2198b090655":[6,2,1,62,14]
 };

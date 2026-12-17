@@ -1,5 +1,6 @@
 var NAVTREEINDEX94 =
 {
+"class_ogre_1_1_vulkan_xcb_support.html#a488561e6c79c056622a193fddf65a15c":[7,0,0,1086,1],
 "class_ogre_1_1_vulkan_xcb_support.html#a488561e6c79c056622a193fddf65a15c":[8,0,0,1056,1],
 "class_ogre_1_1_vulkan_xcb_support.html#a5aef6c73d98fafbe7949672eb7b66be2":[7,0,0,1086,3],
 "class_ogre_1_1_vulkan_xcb_support.html#a5aef6c73d98fafbe7949672eb7b66be2":[8,0,0,1056,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX94 =
 "class_ogre_1_1_wire_aabb.html#a84abd7d739c4a3132b5664d2038c468e":[7,0,0,1100,0],
 "class_ogre_1_1_wire_aabb.html#a84abd7d739c4a3132b5664d2038c468e":[8,0,0,1070,0],
 "class_ogre_1_1_wire_aabb.html#a9e6e323d9df201adaf89ef06e5efafc7":[7,0,0,1100,2],
-"class_ogre_1_1_wire_aabb.html#a9e6e323d9df201adaf89ef06e5efafc7":[8,0,0,1070,2],
-"class_ogre_1_1_wire_aabb.html#ab2d3e951474b839cea5d4d315882666b":[7,0,0,1100,1]
+"class_ogre_1_1_wire_aabb.html#a9e6e323d9df201adaf89ef06e5efafc7":[8,0,0,1070,2]
 };

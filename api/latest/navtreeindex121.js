@@ -1,5 +1,6 @@
 var NAVTREEINDEX121 =
 {
+"struct_ogre_1_1_cb_samplers.html":[7,0,0,121],
 "struct_ogre_1_1_cb_samplers.html":[8,0,0,91],
 "struct_ogre_1_1_cb_samplers.html#a7824a4a8b00e1eedfe203be325b5a0d6":[7,0,0,121,2],
 "struct_ogre_1_1_cb_samplers.html#a7824a4a8b00e1eedfe203be325b5a0d6":[8,0,0,91,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX121 =
 "struct_ogre_1_1_d3_d11_vertex_array_object.html#a23f28bc689512c1c8599cdc4f70ba016":[8,0,0,243,1],
 "struct_ogre_1_1_d3_d11_vertex_array_object.html#ab3e57224f21d76e658b5adefc57307f7":[7,0,0,273,2],
 "struct_ogre_1_1_d3_d11_vertex_array_object.html#ab3e57224f21d76e658b5adefc57307f7":[8,0,0,243,2],
-"struct_ogre_1_1_d3_d11_vertex_array_object.html#adb4133433f419e4c54325f660bd1b8ba":[7,0,0,273,0],
-"struct_ogre_1_1_d3_d11_vertex_array_object.html#adb4133433f419e4c54325f660bd1b8ba":[8,0,0,243,0]
+"struct_ogre_1_1_d3_d11_vertex_array_object.html#adb4133433f419e4c54325f660bd1b8ba":[7,0,0,273,0]
 };

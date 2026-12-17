@@ -1,5 +1,6 @@
 var NAVTREEINDEX125 =
 {
+"struct_ogre_1_1_hlms_macroblock.html#a61a8ec44b075bce29ad2b0d65edd14fd":[6,2,10,74,8],
 "struct_ogre_1_1_hlms_macroblock.html#a6992c372553d3cf1045f403bdd1a488c":[6,2,10,74,13],
 "struct_ogre_1_1_hlms_macroblock.html#a84c2808fce656f84311edfba9c5192ae":[6,2,10,74,6],
 "struct_ogre_1_1_hlms_macroblock.html#abe268acf5606ed35b7af995a2b031843":[6,2,10,74,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX125 =
 "struct_ogre_1_1_lod_config_1_1_advanced.html#aa510662a645fab3ef85ef4b1cde1a7a2":[7,0,0,594,0,6],
 "struct_ogre_1_1_lod_config_1_1_advanced.html#aa510662a645fab3ef85ef4b1cde1a7a2":[8,0,0,564,0,6],
 "struct_ogre_1_1_lod_config_1_1_advanced.html#ac81a8e65cff66d461b2c884d35662f85":[7,0,0,594,0,2],
-"struct_ogre_1_1_lod_config_1_1_advanced.html#ac81a8e65cff66d461b2c884d35662f85":[8,0,0,564,0,2],
-"struct_ogre_1_1_lod_config_1_1_advanced.html#af0b0ebeed034ed3d63ea1bfc3c36fab0":[7,0,0,594,0,4]
+"struct_ogre_1_1_lod_config_1_1_advanced.html#ac81a8e65cff66d461b2c884d35662f85":[8,0,0,564,0,2]
 };
