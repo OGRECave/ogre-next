@@ -31,6 +31,17 @@ THE SOFTWARE.
 
 #include "OgreBuildSettings.h"
 
+#ifdef OGRE_STATIC_LIB
+#    if defined( OGRE_BUILD_PLUGIN_PFX ) && \
+        ( !defined( OGRE_STATIC_PLUGIN_SELECTION ) || defined( OGRE_STATIC_USE_PFX ) )
+#        define OGRE_DEMO_STATIC_PLUGIN_PFX
+#    endif
+#    if defined( OGRE_BUILD_PLUGIN_PFX2 ) && \
+        ( !defined( OGRE_STATIC_PLUGIN_SELECTION ) || defined( OGRE_STATIC_USE_PFX2 ) )
+#        define OGRE_DEMO_STATIC_PLUGIN_PFX2
+#    endif
+#endif
+
 namespace Ogre
 {
 #ifdef OGRE_STATIC_LIB
@@ -49,10 +60,10 @@ namespace Ogre
 #    ifdef OGRE_BUILD_RENDERSYSTEM_VULKAN
     class VulkanPlugin;
 #    endif
-#    ifdef OGRE_BUILD_PLUGIN_PFX
+#    ifdef OGRE_DEMO_STATIC_PLUGIN_PFX
     class ParticleFXPlugin;
 #    endif
-#    ifdef OGRE_BUILD_PLUGIN_PFX2
+#    ifdef OGRE_DEMO_STATIC_PLUGIN_PFX2
     class ParticleFX2Plugin;
 #    endif
 #endif
@@ -81,10 +92,10 @@ namespace Demo
 #    ifdef OGRE_BUILD_RENDERSYSTEM_VULKAN
         Ogre::VulkanPlugin *mVulkanPlugin;
 #    endif
-#    ifdef OGRE_BUILD_PLUGIN_PFX
+#    ifdef OGRE_DEMO_STATIC_PLUGIN_PFX
         Ogre::ParticleFXPlugin *mPFXPlugin;
 #    endif
-#    ifdef OGRE_BUILD_PLUGIN_PFX2
+#    ifdef OGRE_DEMO_STATIC_PLUGIN_PFX2
         Ogre::ParticleFX2Plugin *mPFX2Plugin;
 #    endif
 #endif

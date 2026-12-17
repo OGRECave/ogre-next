@@ -31,32 +31,78 @@ endfunction()
 
 #----------------------------------------------------------------------------------------
 
-# Finds if Ogre has been built a library with LIBRARY_NAME.dll,
-# and if so sets the string for Plugins.cfg in CFG_VARIABLE.
-macro( findPluginAndSetPath BUILD_TYPE CFG_VARIABLE LIBRARY_NAME )
-	set( REAL_LIB_PATH ${LIBRARY_NAME} )
-	if( ${BUILD_TYPE} STREQUAL "Debug" )
-		set( REAL_LIB_PATH ${REAL_LIB_PATH}_d )
+# Finds if Ogre has been built a shared plugin library with LIBRARY_NAME,
+# copies it for Plugins.cfg and returns the corresponding cfg line in OUT_VAR.
+function( ogre_findSharedPlugin BUILD_TYPE LIBRARY_NAME CFG_KEYWORD OUT_VAR )
+	set( PLUGIN_NAME ${LIBRARY_NAME} )
+	if( BUILD_TYPE STREQUAL "Debug" )
+		set( PLUGIN_NAME ${PLUGIN_NAME}_d )
 	endif()
 
 	if( WIN32 )
-		set( REAL_LIB_PATH "${OGRE_BINARIES}/bin/${BUILD_TYPE}/${REAL_LIB_PATH}.dll" )
+		set( REAL_LIB_PATH "${OGRE_BINARIES}/bin/${BUILD_TYPE}/${PLUGIN_NAME}.dll" )
 	else()
-		set( REAL_LIB_PATH "${OGRE_BINARIES}/lib/${REAL_LIB_PATH}.so" )
+		set( REAL_LIB_PATH "${OGRE_BINARIES}/lib/${PLUGIN_NAME}.so" )
 	endif()
 
-	if( EXISTS ${REAL_LIB_PATH} )
-		# DLL Exists, set the variable for Plugins.cfg
-		if( ${BUILD_TYPE} STREQUAL "Debug" )
-			set( ${CFG_VARIABLE} "PluginOptional=${LIBRARY_NAME}_d" )
-		else()
-			set( ${CFG_VARIABLE} "PluginOptional=${LIBRARY_NAME}" )
-		endif()
+	set( PLUGIN_LINE "" )
+	if( EXISTS "${REAL_LIB_PATH}" )
+		set( PLUGIN_LINE "${CFG_KEYWORD}=${PLUGIN_NAME}" )
 
 		# Copy the DLLs to the folders.
 		copyWithSymLink( ${REAL_LIB_PATH} "${CMAKE_SOURCE_DIR}/bin/${BUILD_TYPE}/Plugins" )
 	endif()
+
+	set( ${OUT_VAR} "${PLUGIN_LINE}" PARENT_SCOPE )
+endfunction()
+
+#----------------------------------------------------------------------------------------
+
+# Finds if Ogre has been built a library with LIBRARY_NAME.dll,
+# and if so sets the string for Plugins.cfg in CFG_VARIABLE.
+macro( findPluginAndSetPath BUILD_TYPE CFG_VARIABLE LIBRARY_NAME )
+	ogre_findSharedPlugin( ${BUILD_TYPE} ${LIBRARY_NAME} "PluginOptional" OGRE_FOUND_PLUGIN_LINE )
+	if( OGRE_FOUND_PLUGIN_LINE )
+		set( ${CFG_VARIABLE} "${OGRE_FOUND_PLUGIN_LINE}" )
+	endif()
+	unset( OGRE_FOUND_PLUGIN_LINE )
 endmacro()
+
+#----------------------------------------------------------------------------------------
+
+# Optional plugins are not owned by this module: the consuming project decides
+# which ones to enable and whether that choice is unconditional or an option.
+function( ogre_enable_plugin PLUGIN_KEY )
+	if( NOT PLUGIN_KEY STREQUAL "PFX" AND NOT PLUGIN_KEY STREQUAL "PFX2" )
+		message( FATAL_ERROR "Unknown Ogre plugin '${PLUGIN_KEY}'. Valid plugins are: PFX, PFX2" )
+	endif()
+
+	get_property( ALREADY_ENABLED GLOBAL PROPERTY OGRE_ENABLED_PLUGINS )
+	if( NOT ALREADY_ENABLED )
+		set( ALREADY_ENABLED "" )
+	endif()
+	list( APPEND ALREADY_ENABLED ${PLUGIN_KEY} )
+	list( REMOVE_DUPLICATES ALREADY_ENABLED )
+	set_property( GLOBAL PROPERTY OGRE_ENABLED_PLUGINS "${ALREADY_ENABLED}" )
+endfunction()
+
+#----------------------------------------------------------------------------------------
+
+# Describes the shared and static library names of a known plugin.
+function( ogre_getPluginInfo PLUGIN_KEY OUT_SHARED_LIB OUT_STATIC_LIB )
+	if( PLUGIN_KEY STREQUAL "PFX" )
+		set( SHARED_LIB "Plugin_ParticleFX" )
+		set( STATIC_LIB "Plugin_ParticleFXStatic" )
+	elseif( PLUGIN_KEY STREQUAL "PFX2" )
+		set( SHARED_LIB "Plugin_ParticleFX2" )
+		set( STATIC_LIB "Plugin_ParticleFX2Static" )
+	else()
+		message( FATAL_ERROR "Unknown Ogre plugin '${PLUGIN_KEY}'" )
+	endif()
+
+	set( ${OUT_SHARED_LIB} "${SHARED_LIB}" PARENT_SCOPE )
+	set( ${OUT_STATIC_LIB} "${STATIC_LIB}" PARENT_SCOPE )
+endfunction()
 
 #----------------------------------------------------------------------------------------
 
@@ -131,6 +177,26 @@ macro( setupPluginFileFromTemplate BUILD_TYPE
 		findPluginAndSetPath( ${BUILD_TYPE} OGRE_PLUGIN_RS_D3D11	RenderSystem_Direct3D11 )
 		findPluginAndSetPath( ${BUILD_TYPE} OGRE_PLUGIN_RS_GL3PLUS	RenderSystem_GL3Plus )
 		findPluginAndSetPath( ${BUILD_TYPE} OGRE_PLUGIN_RS_VULKAN	RenderSystem_Vulkan )
+
+		set( OGRE_PLUGIN_LINES "" )
+		if( NOT OGRE_STATIC )
+			get_property( SELECTED_PLUGINS GLOBAL PROPERTY OGRE_ENABLED_PLUGINS )
+			if( SELECTED_PLUGINS )
+				foreach( PLUGIN_KEY ${SELECTED_PLUGINS} )
+					ogre_getPluginInfo( ${PLUGIN_KEY} PLUGIN_SHARED_LIB PLUGIN_STATIC_LIB )
+					ogre_findSharedPlugin( ${BUILD_TYPE} ${PLUGIN_SHARED_LIB} "Plugin" PLUGIN_LINE )
+					if( PLUGIN_LINE )
+						list( APPEND OGRE_PLUGIN_LINES "${PLUGIN_LINE}" )
+						set( OGRE_SELECTED_PLUGIN_FOUND TRUE )
+					elseif( OGRE_BUILD_TYPE_MATCHES )
+						message( FATAL_ERROR
+							"Plugin '${PLUGIN_KEY}' was enabled, but '${PLUGIN_SHARED_LIB}' was not found "
+							"for ${BUILD_TYPE} in '${OGRE_BINARIES}'. Build it in Ogre or stop enabling it." )
+					endif()
+				endforeach()
+			endif()
+		endif()
+		string( REPLACE ";" "\n" OGRE_PLUGIN_LINES "${OGRE_PLUGIN_LINES}" )
 
 		if( ${BUILD_TYPE} STREQUAL "Debug" )
 			configure_file( ${CMAKE_SOURCE_DIR}/CMake/Templates/Plugins.cfg.in
@@ -354,7 +420,30 @@ if( NOT OGRE_BUILD_COMPONENT_ATMOSPHERE EQUAL -1 )
 	include_directories( "${OGRE_SOURCE}/Components/Atmosphere/include" )
 endif()
 
+get_property( OGRE_SELECTED_PLUGINS GLOBAL PROPERTY OGRE_ENABLED_PLUGINS )
+set( OGRE_COMPILE_DEFINITIONS "" )
+
 if( OGRE_STATIC )
+	if( OGRE_SELECTED_PLUGINS )
+		set( OGRE_COMPILE_DEFINITIONS OGRE_STATIC_PLUGIN_SELECTION )
+		foreach( PLUGIN_KEY ${OGRE_SELECTED_PLUGINS} )
+			ogre_getPluginInfo( ${PLUGIN_KEY} PLUGIN_SHARED_LIB PLUGIN_STATIC_LIB )
+			ogre_staticPluginExists( ${PLUGIN_STATIC_LIB} PLUGIN_FOUND )
+			if( NOT PLUGIN_FOUND )
+				message( FATAL_ERROR
+					"Plugin '${PLUGIN_KEY}' was enabled, but static library '${PLUGIN_STATIC_LIB}' "
+					"was not found in '${OGRE_BINARIES}'. Build it in Ogre or stop enabling it." )
+			endif()
+
+			message( STATUS "Detected ${PLUGIN_KEY} plugin. Linking against it." )
+			set( OGRE_LIBRARIES
+				${OGRE_LIBRARIES}
+				debug ${PLUGIN_STATIC_LIB}_d
+				optimized ${PLUGIN_STATIC_LIB} )
+			list( APPEND OGRE_COMPILE_DEFINITIONS OGRE_STATIC_USE_${PLUGIN_KEY} )
+		endforeach()
+	endif()
+
 	if( OGRE_BUILD_RENDERSYSTEM_D3D11 )
 		message( STATUS "Detected D3D11 RenderSystem. Linking against it." )
 		set( OGRE_LIBRARIES
@@ -419,6 +508,13 @@ if( NOT APPLE )
 	set( OGRE_PLUGIN_DIR "Plugins" )
 endif()
 
+if( OGRE_SELECTED_PLUGINS AND NOT OGRE_STATIC AND APPLE )
+	message( FATAL_ERROR
+		"Dynamic plugin packaging is not available on Apple platforms in this template. "
+		"Disable the selected plugins or use a static Ogre build." )
+endif()
+set( OGRE_SELECTED_PLUGIN_FOUND FALSE )
+
 message( STATUS "Copying Hlms data files from Ogre repository" )
 file( COPY "${OGRE_SOURCE}/Samples/Media/Hlms/Common"	DESTINATION "${CMAKE_SOURCE_DIR}/bin/Data/Hlms" )
 file( COPY "${OGRE_SOURCE}/Samples/Media/Hlms/Pbs"		DESTINATION "${CMAKE_SOURCE_DIR}/bin/Data/Hlms" )
@@ -437,10 +533,36 @@ setupPluginFileFromTemplate( "RelWithDebInfo" ${OGRE_USE_SCENE_FORMAT} ${OGRE_US
 message( STATUS "Copying DLLs and generating Plugins.cfg for MinSizeRel" )
 setupPluginFileFromTemplate( "MinSizeRel" ${OGRE_USE_SCENE_FORMAT} ${OGRE_USE_PLANAR_REFLECTIONS} ${OGRE_USE_IMGUI} )
 
+if( OGRE_SELECTED_PLUGINS AND NOT OGRE_STATIC AND NOT OGRE_SELECTED_PLUGIN_FOUND )
+	message( FATAL_ERROR
+		"None of the enabled plugins (${OGRE_SELECTED_PLUGINS}) were found in '${OGRE_BINARIES}'. "
+		"Build them in Ogre or stop enabling them." )
+endif()
+
 setupResourceFileFromTemplate()
 setupOgreSamplesCommon()
 
 endmacro()
+
+#----------------------------------------------------------------------------------------
+
+function( ogre_staticPluginExists LIBRARY_NAME OUT_VAR )
+	set( PREFIX "${CMAKE_STATIC_LIBRARY_PREFIX}" )
+	set( SUFFIX "${CMAKE_STATIC_LIBRARY_SUFFIX}" )
+	set( NAMES "${PREFIX}${LIBRARY_NAME}${SUFFIX}" "${PREFIX}${LIBRARY_NAME}_d${SUFFIX}" )
+	set( FOUND FALSE )
+	foreach( CONFIG Debug Release RelWithDebInfo MinSizeRel )
+		foreach( DIR "${OGRE_BINARIES}/lib" "${OGRE_BINARIES}/lib/${CONFIG}"
+					"${OGRE_BINARIES}/bin/${CONFIG}" )
+			foreach( NAME ${NAMES} )
+				if( EXISTS "${DIR}/${NAME}" )
+					set( FOUND TRUE )
+				endif()
+			endforeach()
+		endforeach()
+	endforeach()
+	set( ${OUT_VAR} ${FOUND} PARENT_SCOPE )
+endfunction()
 
 #----------------------------------------------------------------------------------------
 

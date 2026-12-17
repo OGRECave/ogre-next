@@ -22,6 +22,10 @@ if( APPLE )
 	set( CMAKE_CXX_STANDARD 11 )
 endif()
 
+# Uncomment if needed:
+# ogre_enable_plugin( PFX )
+# ogre_enable_plugin( PFX2 )
+
 setupOgre( OGRE_SOURCE, OGRE_BINARIES, OGRE_LIBRARIES, FALSE, FALSE, FALSE )
 
 # Setup our application
@@ -83,6 +87,9 @@ endif()
 
 add_executable( ${PROJECT_NAME} WIN32 MACOSX_BUNDLE ${SOURCES} ${HEADERS} ${RESOURCES} )
 target_link_libraries( ${PROJECT_NAME} ${OGRE_LIBRARIES} )
+if( OGRE_COMPILE_DEFINITIONS )
+	target_compile_definitions( ${PROJECT_NAME} PRIVATE ${OGRE_COMPILE_DEFINITIONS} )
+endif()
 
 if( APPLE )
 	set_target_properties( ${PROJECT_NAME} PROPERTIES XCODE_ATTRIBUTE_ENABLE_BITCODE "NO" )
