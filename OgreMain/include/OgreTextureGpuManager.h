@@ -310,9 +310,9 @@ namespace Ogre
 
         public:
             // PUBLIC VARIABLE: Direct access.
-            ResourceEntryMap &mEntries;
+            const ResourceEntryMap &mEntries;
 
-            ScopedTextureGpuManagerEntries( LightweightMutex &mutex, ResourceEntryMap &entries ) :
+            ScopedTextureGpuManagerEntries( LightweightMutex &mutex, const ResourceEntryMap &entries ) :
                 mMutex( &mutex ),
                 mEntries( entries )
             {
@@ -342,9 +342,10 @@ namespace Ogre
 
         public:
             // PUBLIC VARIABLE: Direct access. If this is nullptr, then we failed to acquire the lock.
-            ResourceEntryMap *mEntries;
+            const ResourceEntryMap *mEntries;
 
-            ScopedTryTextureGpuManagerEntries( LightweightMutex *mutex, ResourceEntryMap *entries ) :
+            ScopedTryTextureGpuManagerEntries( LightweightMutex       *mutex,
+                                               const ResourceEntryMap *entries ) :
                 mMutex( 0 ),
                 mEntries( 0 )
             {
@@ -835,7 +836,7 @@ namespace Ogre
 
         /// Locks mEntriesMutex until the returned object goes out of scope.
         /// Access the entry map through the returned object's mEntries member.
-        ScopedTextureGpuManagerEntries getEntries()
+        ScopedTextureGpuManagerEntries getEntries() const
         {
             return ScopedTextureGpuManagerEntries( mEntriesMutex, mEntries );
         }
@@ -844,7 +845,7 @@ namespace Ogre
         /// returned object goes out of scope.
         /// Access the entry map through the returned object's mEntries member.
         /// If mEntries is nullptr, then we failed to acquire the lock.
-        ScopedTryTextureGpuManagerEntries getTryEntries()
+        ScopedTryTextureGpuManagerEntries getTryEntries() const
         {
             return ScopedTryTextureGpuManagerEntries( &mEntriesMutex, &mEntries );
         }
