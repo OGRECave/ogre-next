@@ -302,6 +302,75 @@ namespace Ogre
         };
         typedef map<IdString, ResourceEntry>::type ResourceEntryMap;
 
+        /// Acquires mEntriesMutex for as long as this object is alive.
+        /// Access the entry map through mEntries.
+        class _OgreExport ScopedTextureGpuManagerEntries
+        {
+            LightweightMutex *mMutex;
+
+        public:
+            // PUBLIC VARIABLE: Direct access.
+            ResourceEntryMap &mEntries;
+
+            ScopedTextureGpuManagerEntries( LightweightMutex &mutex, ResourceEntryMap &entries ) :
+                mMutex( &mutex ),
+                mEntries( entries )
+            {
+                mMutex->lock();
+            }
+            ScopedTextureGpuManagerEntries( const ScopedTextureGpuManagerEntries & ) = delete;
+            ScopedTextureGpuManagerEntries &operator=( const ScopedTextureGpuManagerEntries & ) = delete;
+            ScopedTextureGpuManagerEntries( ScopedTextureGpuManagerEntries &&other ) :
+                mMutex( other.mMutex ),
+                mEntries( other.mEntries )
+            {
+                other.mMutex = 0;
+            }
+            ~ScopedTextureGpuManagerEntries()
+            {
+                if( mMutex )
+                    mMutex->unlock();
+            }
+        };
+
+        /// Attempts to acquire mEntriesMutex without blocking for as long as this object is alive.
+        /// Access the entry map through mEntries.
+        /// If mEntries is nullptr, then we failed to acquire the lock.
+        class _OgreExport ScopedTryTextureGpuManagerEntries
+        {
+            LightweightMutex *mMutex;
+
+        public:
+            // PUBLIC VARIABLE: Direct access. If this is nullptr, then we failed to acquire the lock.
+            ResourceEntryMap *mEntries;
+
+            ScopedTryTextureGpuManagerEntries( LightweightMutex *mutex, ResourceEntryMap *entries ) :
+                mMutex( 0 ),
+                mEntries( 0 )
+            {
+                if( mutex && mutex->tryLock() )
+                {
+                    mMutex = mutex;
+                    mEntries = entries;
+                }
+            }
+            ScopedTryTextureGpuManagerEntries( const ScopedTryTextureGpuManagerEntries & ) = delete;
+            ScopedTryTextureGpuManagerEntries &operator=( const ScopedTryTextureGpuManagerEntries & ) =
+                delete;
+            ScopedTryTextureGpuManagerEntries( ScopedTryTextureGpuManagerEntries &&other ) :
+                mMutex( other.mMutex ),
+                mEntries( other.mEntries )
+            {
+                other.mMutex = 0;
+                other.mEntries = 0;
+            }
+            ~ScopedTryTextureGpuManagerEntries()
+            {
+                if( mMutex )
+                    mMutex->unlock();
+            }
+        };
+
     protected:
         struct LoadRequest
         {
@@ -764,7 +833,21 @@ namespace Ogre
         void setAllowMemoryless( const bool bAllowMemoryLess );
         bool allowMemoryless() const { return mAllowMemoryLess; }
 
-        const ResourceEntryMap &getEntries() const { return mEntries; }
+        /// Locks mEntriesMutex until the returned object goes out of scope.
+        /// Access the entry map through the returned object's mEntries member.
+        ScopedTextureGpuManagerEntries getEntries()
+        {
+            return ScopedTextureGpuManagerEntries( mEntriesMutex, mEntries );
+        }
+
+        /// Tries to lock mEntriesMutex and returns immediately. The lock is held until the
+        /// returned object goes out of scope.
+        /// Access the entry map through the returned object's mEntries member.
+        /// If mEntries is nullptr, then we failed to acquire the lock.
+        ScopedTryTextureGpuManagerEntries getTryEntries()
+        {
+            return ScopedTryTextureGpuManagerEntries( &mEntriesMutex, &mEntries );
+        }
 
         /// Must be called from main thread.
         void _reserveSlotForTexture( TextureGpu *texture );

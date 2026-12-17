@@ -153,7 +153,9 @@ namespace Demo
 
         Ogre::TextureGpuManager *textureGpuManager = renderSystem->getTextureGpuManager();
 
-        const Ogre::TextureGpuManager::ResourceEntryMap &entries = textureGpuManager->getEntries();
+        Ogre::TextureGpuManager::ScopedTextureGpuManagerEntries scopedEntries =
+            textureGpuManager->getEntries();
+        const Ogre::TextureGpuManager::ResourceEntryMap &entries = scopedEntries.mEntries;
 
         Ogre::TextureGpuManager::ResourceEntryMap::const_iterator itor = entries.begin();
         Ogre::TextureGpuManager::ResourceEntryMap::const_iterator end = entries.end();

@@ -26,7 +26,9 @@ For **tracking** resource consumption there is:
 
 ## Grouping textures by type {#GroupingTexturesByType}
 
-You can iterate through all textures (`TextureGpuManager::getEntries`) and call:
+You can iterate through all textures (`TextureGpuManager::getEntries`) while holding the
+returned `ScopedTextureGpuManagerEntries` object alive (its `mEntries` member provides access),
+and call:
 
  1. `TextureGpu::getSettingsDesc` to get a string describing the texture
  2. `TextureGpu::getSizeBytes`
