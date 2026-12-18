@@ -1,5 +1,7 @@
 var NAVTREEINDEX123 =
 {
+"struct_ogre_1_1_emitter_instance_data.html#af541b8bb8e75cdb320182614931cad57":[7,0,0,333,2],
+"struct_ogre_1_1_emitter_instance_data.html#af541b8bb8e75cdb320182614931cad57":[8,0,0,303,2],
 "struct_ogre_1_1_entity_material_lod_changed_event.html":[6,2,4,3],
 "struct_ogre_1_1_entity_material_lod_changed_event.html#a3cf406b5a0364410f0090013e41ed924":[6,2,4,3,2],
 "struct_ogre_1_1_entity_material_lod_changed_event.html#a4bfd20cbada596bc5f5df22d27a9003a":[6,2,4,3,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX123 =
 "struct_ogre_1_1_hidden_area_vr_settings.html":[6,2,10,57],
 "struct_ogre_1_1_hidden_area_vr_settings.html#a1b5d29787fec37261fc1ad1a98b49324":[6,2,10,57,4],
 "struct_ogre_1_1_hidden_area_vr_settings.html#a61eb37968fd8752cef5be018173a7ab6":[6,2,10,57,0],
-"struct_ogre_1_1_hidden_area_vr_settings.html#a804e9f115a1c7d5be10fc8e0dfca8226":[6,2,10,57,8],
-"struct_ogre_1_1_hidden_area_vr_settings.html#a80aa7c9981f0fb82d2516ed2a1e1ef24":[6,2,10,57,3],
-"struct_ogre_1_1_hidden_area_vr_settings.html#a8729ee2ece54466fc992a6185c27b4f1":[6,2,10,57,6]
+"struct_ogre_1_1_hidden_area_vr_settings.html#a804e9f115a1c7d5be10fc8e0dfca8226":[6,2,10,57,8]
 };

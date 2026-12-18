@@ -1,5 +1,7 @@
 var NAVTREEINDEX108 =
 {
+"compositor.html#CompositorShadowNodesTypes":[4,2,4,1,4],
+"compositor.html#CompositorShadowNodesTypesFocused":[4,2,4,1,4,1],
 "compositor.html#CompositorShadowNodesTypesPlaneOptimal":[4,2,4,1,4,3],
 "compositor.html#CompositorShadowNodesTypesPssm":[4,2,4,1,4,2],
 "compositor.html#CompositorShadowNodesTypesUniform":[4,2,4,1,4,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX108 =
 "functions_type.html":[8,3,3,0],
 "functions_type_b.html":[8,3,3,1],
 "functions_type_c.html":[8,3,3,2],
-"functions_type_d.html":[8,3,3,3],
-"functions_type_e.html":[8,3,3,4],
-"functions_type_f.html":[8,3,3,5]
+"functions_type_d.html":[8,3,3,3]
 };

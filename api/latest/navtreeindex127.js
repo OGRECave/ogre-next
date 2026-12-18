@@ -1,5 +1,7 @@
 var NAVTREEINDEX127 =
 {
+"struct_ogre_1_1_lod_vertex_buffer.html#a65b447865940664a91f87609c881bd7b":[8,0,0,585,2],
+"struct_ogre_1_1_lod_work_queue_request.html":[7,0,0,618],
 "struct_ogre_1_1_lod_work_queue_request.html":[8,0,0,588],
 "struct_ogre_1_1_lod_work_queue_request.html#a1dd4c036f38b55a48ad5178e892d164d":[7,0,0,618,0],
 "struct_ogre_1_1_lod_work_queue_request.html#a1dd4c036f38b55a48ad5178e892d164d":[8,0,0,588,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX127 =
 "struct_ogre_1_1_particle_cpu_data.html#aa219d926db748ec2531aad88e9832f2a":[7,0,0,749,3],
 "struct_ogre_1_1_particle_cpu_data.html#aa219d926db748ec2531aad88e9832f2a":[8,0,0,719,3],
 "struct_ogre_1_1_particle_cpu_data.html#aae35d67d1c4ddb979c312e0533e68bab":[7,0,0,749,0],
-"struct_ogre_1_1_particle_cpu_data.html#aae35d67d1c4ddb979c312e0533e68bab":[8,0,0,719,0],
-"struct_ogre_1_1_particle_cpu_data.html#adb2e16342a6eb5d36522d8ab9392a823":[7,0,0,749,7],
-"struct_ogre_1_1_particle_cpu_data.html#adb2e16342a6eb5d36522d8ab9392a823":[8,0,0,719,7]
+"struct_ogre_1_1_particle_cpu_data.html#aae35d67d1c4ddb979c312e0533e68bab":[8,0,0,719,0]
 };

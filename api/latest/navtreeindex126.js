@@ -1,5 +1,7 @@
 var NAVTREEINDEX126 =
 {
+"struct_ogre_1_1_lod_config.html#a197e4bbdc17c5645e9775d0ea1863c4d":[8,0,0,564,5],
+"struct_ogre_1_1_lod_config.html#a24732e54ddaf29b01ee6fbc017d07060":[7,0,0,594,11],
 "struct_ogre_1_1_lod_config.html#a24732e54ddaf29b01ee6fbc017d07060":[8,0,0,564,11],
 "struct_ogre_1_1_lod_config.html#a57f8dbcdf687850f01f904973cab37a9":[7,0,0,594,8],
 "struct_ogre_1_1_lod_config.html#a57f8dbcdf687850f01f904973cab37a9":[8,0,0,564,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX126 =
 "struct_ogre_1_1_lod_vertex_buffer.html#a26ef0460f2b0ac0ec0c6994bce586f37":[8,0,0,585,3],
 "struct_ogre_1_1_lod_vertex_buffer.html#a2ece4a3fd9118aa7e15124f3e1203643":[7,0,0,615,1],
 "struct_ogre_1_1_lod_vertex_buffer.html#a2ece4a3fd9118aa7e15124f3e1203643":[8,0,0,585,1],
-"struct_ogre_1_1_lod_vertex_buffer.html#a65b447865940664a91f87609c881bd7b":[7,0,0,615,2],
-"struct_ogre_1_1_lod_vertex_buffer.html#a65b447865940664a91f87609c881bd7b":[8,0,0,585,2],
-"struct_ogre_1_1_lod_work_queue_request.html":[7,0,0,618]
+"struct_ogre_1_1_lod_vertex_buffer.html#a65b447865940664a91f87609c881bd7b":[7,0,0,615,2]
 };

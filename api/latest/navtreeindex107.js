@@ -1,5 +1,7 @@
 var NAVTREEINDEX107 =
 {
+"class_ogre_1_1v1_1_1_vertex_pose_key_frame.html#a88d31d6bb2bd3d08cd4d6b7c8f91fda4":[6,2,0,32,12],
+"class_ogre_1_1v1_1_1_vertex_pose_key_frame.html#a975bb742939d64cebe5e9059f7086b34":[6,2,0,32,5],
 "class_ogre_1_1v1_1_1_vertex_pose_key_frame.html#a9db75a67a9f9745a437a85ea3c55cac0":[6,2,0,32,3],
 "class_ogre_1_1v1_1_1_vertex_pose_key_frame.html#aa1bb0f02db97e9ccdf4aa328b6100a3e":[6,2,0,32,7],
 "class_ogre_1_1v1_1_1_vertex_pose_key_frame.html#aa8270fe2053e11bd87fff97184e680b7":[6,2,0,32,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX107 =
 "compositor.html#CompositorShadowNodesAtlasAndPointLights":[4,2,4,1,2],
 "compositor.html#CompositorShadowNodesExample":[4,2,4,1,1],
 "compositor.html#CompositorShadowNodesReuseEtc":[4,2,4,1,3],
-"compositor.html#CompositorShadowNodesSetup":[4,2,4,1,0],
-"compositor.html#CompositorShadowNodesTypes":[4,2,4,1,4],
-"compositor.html#CompositorShadowNodesTypesFocused":[4,2,4,1,4,1]
+"compositor.html#CompositorShadowNodesSetup":[4,2,4,1,0]
 };

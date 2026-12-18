@@ -1,5 +1,7 @@
 var NAVTREEINDEX132 =
 {
+"struct_ogre_1_1_vertex_array_object.html#a6bbce24d445ec0d0b5d13cffd827bb59":[8,0,0,976,1],
+"struct_ogre_1_1_vertex_array_object.html#a6f4485dc112bddf56cbca90d10120ae0":[7,0,0,1006,3],
 "struct_ogre_1_1_vertex_array_object.html#a6f4485dc112bddf56cbca90d10120ae0":[8,0,0,976,3],
 "struct_ogre_1_1_vertex_array_object.html#a78b3f477efc20306edc5c2c1112df5bc":[7,0,0,1006,15],
 "struct_ogre_1_1_vertex_array_object.html#a78b3f477efc20306edc5c2c1112df5bc":[8,0,0,976,15],
@@ -247,7 +249,5 @@ var NAVTREEINDEX132 =
 "struct_ogre_1_1_voxelizer_bucket.html":[8,0,0,988],
 "struct_ogre_1_1_voxelizer_bucket.html#a23c380ca1220b203228d7ceeb63c93ff":[7,0,0,1018,4],
 "struct_ogre_1_1_voxelizer_bucket.html#a23c380ca1220b203228d7ceeb63c93ff":[8,0,0,988,4],
-"struct_ogre_1_1_voxelizer_bucket.html#a3c1cad6128a10f78309502c1cc610790":[7,0,0,1018,0],
-"struct_ogre_1_1_voxelizer_bucket.html#a3c1cad6128a10f78309502c1cc610790":[8,0,0,988,0],
-"struct_ogre_1_1_voxelizer_bucket.html#a8210ea049ee9f654d40f8080d64d8142":[7,0,0,1018,3]
+"struct_ogre_1_1_voxelizer_bucket.html#a3c1cad6128a10f78309502c1cc610790":[7,0,0,1018,0]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX93 =
 {
+"class_ogre_1_1_vulkan_texture_gpu_window.html#aa1f5bcfaeb746fe9400a1cd9202b56dd":[8,0,0,1048,1],
+"class_ogre_1_1_vulkan_texture_gpu_window.html#aa4232a1a5c2e7bb4755f15f284d14801":[7,0,0,1078,6],
 "class_ogre_1_1_vulkan_texture_gpu_window.html#aa4232a1a5c2e7bb4755f15f284d14801":[8,0,0,1048,6],
 "class_ogre_1_1_vulkan_texture_gpu_window.html#aa8b5ce9a05703064ac2707e15722fb97":[7,0,0,1078,0],
 "class_ogre_1_1_vulkan_texture_gpu_window.html#aa8b5ce9a05703064ac2707e15722fb97":[8,0,0,1048,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX93 =
 "class_ogre_1_1_vulkan_window_swap_chain_based.html#aadf0d4f9a81f5217c467f3306941d973a171bcac955fb078e482c0b88805000e7":[8,0,0,1055,1,2],
 "class_ogre_1_1_vulkan_window_swap_chain_based.html#aadf0d4f9a81f5217c467f3306941d973a4ff72b5bd88dbf089a83d957e47aab24":[7,0,0,1085,1,1],
 "class_ogre_1_1_vulkan_window_swap_chain_based.html#aadf0d4f9a81f5217c467f3306941d973a4ff72b5bd88dbf089a83d957e47aab24":[8,0,0,1055,1,1],
-"class_ogre_1_1_vulkan_window_swap_chain_based.html#aadf0d4f9a81f5217c467f3306941d973a7a984b0fc998101009bed7b9e5692ada":[7,0,0,1085,1,0],
-"class_ogre_1_1_vulkan_window_swap_chain_based.html#aadf0d4f9a81f5217c467f3306941d973a7a984b0fc998101009bed7b9e5692ada":[8,0,0,1055,1,0],
-"class_ogre_1_1_vulkan_window_swap_chain_based.html#aadf0d4f9a81f5217c467f3306941d973ae6e7b9212a61d76de37b5ea4a733a17d":[7,0,0,1085,1,3]
+"class_ogre_1_1_vulkan_window_swap_chain_based.html#aadf0d4f9a81f5217c467f3306941d973a7a984b0fc998101009bed7b9e5692ada":[7,0,0,1085,1,0]
 };

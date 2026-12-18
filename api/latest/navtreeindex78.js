@@ -1,5 +1,7 @@
 var NAVTREEINDEX78 =
 {
+"class_ogre_1_1_simple_spline.html#a647c5b1ef7ab486fc8646fa6a151bab6":[6,2,6,30,0],
+"class_ogre_1_1_simple_spline.html#a67bbbf5b5ace5fd3f1c3fea9766ab91a":[6,2,6,30,4],
 "class_ogre_1_1_simple_spline.html#abb942e88e6e7ef6466688d1fafc1f746":[6,2,6,30,7],
 "class_ogre_1_1_simple_spline.html#ac8a0d23480006745e3a58ecec33f6bc2":[6,2,6,30,9],
 "class_ogre_1_1_simple_spline.html#ad780d8de922a74fea9c6002a35f97eb2":[6,2,6,30,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX78 =
 "class_ogre_1_1_small_vector_impl.html#aec7c47e9584fc20f2769766c04d8bfdf":[8,0,0,896,5],
 "class_ogre_1_1_small_vector_impl.html#aeced538bf10b8a80e7a6ee17c63286a4":[7,0,0,926,7],
 "class_ogre_1_1_small_vector_impl.html#aeced538bf10b8a80e7a6ee17c63286a4":[8,0,0,896,7],
-"class_ogre_1_1_small_vector_impl.html#af1a27d7b06c0ff4671a6f4617fbaa7ba":[7,0,0,926,17],
-"class_ogre_1_1_small_vector_impl.html#af1a27d7b06c0ff4671a6f4617fbaa7ba":[8,0,0,896,17],
-"class_ogre_1_1_small_vector_impl.html#af8af78d33f9c946183a925698f36c6ad":[7,0,0,926,2]
+"class_ogre_1_1_small_vector_impl.html#af1a27d7b06c0ff4671a6f4617fbaa7ba":[7,0,0,926,17]
 };
