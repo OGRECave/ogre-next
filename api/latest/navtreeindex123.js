@@ -1,5 +1,9 @@
 var NAVTREEINDEX123 =
 {
+"struct_ogre_1_1_emitter_instance_data.html#a921e356f78e25b19cdff64640099a61b":[7,0,0,333,1],
+"struct_ogre_1_1_emitter_instance_data.html#a921e356f78e25b19cdff64640099a61b":[8,0,0,303,1],
+"struct_ogre_1_1_emitter_instance_data.html#aee23268b34d7805ed2e8b88d4bddf922":[7,0,0,333,4],
+"struct_ogre_1_1_emitter_instance_data.html#aee23268b34d7805ed2e8b88d4bddf922":[8,0,0,303,4],
 "struct_ogre_1_1_emitter_instance_data.html#af40050f972dbbf78c86b19984689efd5":[7,0,0,333,6],
 "struct_ogre_1_1_emitter_instance_data.html#af40050f972dbbf78c86b19984689efd5":[8,0,0,303,6],
 "struct_ogre_1_1_emitter_instance_data.html#af541b8bb8e75cdb320182614931cad57":[7,0,0,333,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX123 =
 "struct_ogre_1_1_gpu_program_parameters_1_1_auto_constant_definition.html#abe44294de0ca95bbea253b60aec0c351":[6,2,5,8,0,2],
 "struct_ogre_1_1_gpu_program_parameters_1_1_auto_constant_definition.html#ae5ad78cdb1c72d317aaf994fdc801b6b":[6,2,5,8,0,5],
 "struct_ogre_1_1_gpu_program_parameters_1_1_auto_constant_definition.html#afd666b79a5ca388640daf451d7da8c07":[6,2,5,8,0,4],
-"struct_ogre_1_1_gpu_tracked_resource.html":[6,2,10,55],
-"struct_ogre_1_1_gpu_tracked_resource.html#a69277d380374e3036b00e8c051c09689":[6,2,10,55,0],
-"struct_ogre_1_1_gpu_tracked_resource.html#ab24625894d83ec3f90972a350f27e60a":[6,2,10,55,1],
-"struct_ogre_1_1_hidden_area_vr_settings.html":[6,2,10,57],
-"struct_ogre_1_1_hidden_area_vr_settings.html#a1b5d29787fec37261fc1ad1a98b49324":[6,2,10,57,4]
+"struct_ogre_1_1_gpu_tracked_resource.html":[6,2,10,55]
 };

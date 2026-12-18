@@ -104,7 +104,7 @@ var searchData=
   ['irradiancevolume_101',['IrradianceVolume',['../class_ogre_1_1_irradiance_volume.html#adf403ef637fbcca96b6862ff35229c8e',1,'Ogre::IrradianceVolume']]],
   ['is3d_102',['is3D',['../class_ogre_1_1_texture_unit_state.html#a0b63451ccc8e27f3b84adffc8a723996',1,'Ogre::TextureUnitState']]],
   ['isaccessible_103',['isAccessible',['../class_ogre_1_1_pixel_format_gpu_utils.html#a5767ad52ab3b360b15844942a4c8d1c1',1,'Ogre::PixelFormatGpuUtils']]],
-  ['isactive_104',['isActive',['../class_ogre_1_1_cocoa_window.html#ad03ab73a42ea17f16b745c58e30c3fba',1,'Ogre::CocoaWindow']]],
+  ['isactive_104',['isActive',['../class_ogre_1_1_particle_system_def.html#acc42a1614704b2b3767802b0f2fc3d64',1,'Ogre::ParticleSystemDef::isActive()'],['../class_ogre_1_1_cocoa_window.html#ad03ab73a42ea17f16b745c58e30c3fba',1,'Ogre::CocoaWindow::isActive()']]],
   ['isaffine_105',['isAffine',['../class_ogre_1_1_array_matrix4.html#ab3c8379a7764651cfc24e40c0c518d02',1,'Ogre::ArrayMatrix4::isAffine() const'],['../class_ogre_1_1_array_matrix4.html#ab3c8379a7764651cfc24e40c0c518d02',1,'Ogre::ArrayMatrix4::isAffine() const'],['../class_ogre_1_1_array_matrix4.html#ab3c8379a7764651cfc24e40c0c518d02',1,'Ogre::ArrayMatrix4::isAffine() const'],['../class_ogre_1_1_matrix4.html#a6a8d44a7baeb3af2f47c97b62ea4f4fd',1,'Ogre::Matrix4::isAffine()']]],
   ['isalphatocoverage_106',['isAlphaToCoverage',['../struct_ogre_1_1_hlms_blendblock.html#a60707e7fdeec21944b9b951481554613',1,'Ogre::HlmsBlendblock']]],
   ['isambientonly_107',['isAmbientOnly',['../class_ogre_1_1_pass.html#a9317259eb8d50c48f599f96db9662a41',1,'Ogre::Pass']]],

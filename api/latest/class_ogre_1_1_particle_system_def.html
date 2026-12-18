@@ -152,7 +152,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a6777c18c38b999e13ddc2fc160d93a84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether the world matrix is an identity matrix.  <br /></td></tr>
 <tr class="memitem:a26965502923d720c28c5f9fc9c13c56f" id="r_a26965502923d720c28c5f9fc9c13c56f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a26965502923d720c28c5f9fc9c13c56f">getWorldTransforms</a> (<a class="el" href="class_ogre_1_1_matrix4.html">Matrix4</a> *xform) const override</td></tr>
 <tr class="memdesc:a26965502923d720c28c5f9fc9c13c56f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the world transform matrix / matrices for this renderable object.  <br /></td></tr>
+<tr class="memitem:a83b60d8005af0f191bd77557f4cc85b3" id="r_a83b60d8005af0f191bd77557f4cc85b3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83b60d8005af0f191bd77557f4cc85b3">hasActiveParticles</a> () const</td></tr>
+<tr class="memdesc:a83b60d8005af0f191bd77557f4cc85b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the shared pool has at least one live particle.  <br /></td></tr>
 <tr class="memitem:adf09554ee678bfb19592f924c58f42b6" id="r_adf09554ee678bfb19592f924c58f42b6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf09554ee678bfb19592f924c58f42b6">init</a> (<a class="el" href="class_ogre_1_1_vao_manager.html">VaoManager</a> *vaoManager)</td></tr>
+<tr class="memitem:acc42a1614704b2b3767802b0f2fc3d64" id="r_acc42a1614704b2b3767802b0f2fc3d64"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc42a1614704b2b3767802b0f2fc3d64">isActive</a> () const</td></tr>
+<tr class="memdesc:acc42a1614704b2b3767802b0f2fc3d64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this definition is in ParticleSystemManager2::mActiveParticleSystemDefs.  <br /></td></tr>
 <tr class="memitem:a8e8dcd8ccdc21ac69d366b0e18c19307" id="r_a8e8dcd8ccdc21ac69d366b0e18c19307"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e8dcd8ccdc21ac69d366b0e18c19307">isDonePlaying</a> () const =delete</td></tr>
 <tr class="memdesc:a8e8dcd8ccdc21ac69d366b0e18c19307"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_ogre_1_1_particle_system_def.html" title="A ParticleSystemDef does not form part of the scene.">ParticleSystemDef</a> is a template and not playing.  <br /></td></tr>
 <tr class="memitem:a6b09db2c4feb775be2ec9e9b69ce9a43" id="r_a6b09db2c4feb775be2ec9e9b69ce9a43"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b09db2c4feb775be2ec9e9b69ce9a43">isInitialized</a> () const</td></tr>
@@ -1087,12 +1091,12 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="keywordflow">for</span>( i = 0; i &lt; <a class="code hl_function" href="#a92e3ff634ddd9fd9ba0f63ddcb576d9d">getNumSimdActiveParticles</a>(); i += <a class="code hl_define" href="_ogre_array_config_8h.html#aae6e6e54870826a15444682ed7bae799">ARRAY_PACKED_REALS</a> )</div>
 <div class="line">    mParticleCpuData.advancePack();</div>
 <div class="ttc" id="a_ogre_array_config_8h_html_aae6e6e54870826a15444682ed7bae799"><div class="ttname"><a href="_ogre_array_config_8h.html#aae6e6e54870826a15444682ed7bae799">ARRAY_PACKED_REALS</a></div><div class="ttdeci">#define ARRAY_PACKED_REALS</div><div class="ttdef"><b>Definition</b> OgreArrayConfig.h:227</div></div>
-<div class="ttc" id="aclass_ogre_1_1_particle_system_def_html_a92e3ff634ddd9fd9ba0f63ddcb576d9d"><div class="ttname"><a href="#a92e3ff634ddd9fd9ba0f63ddcb576d9d">Ogre::ParticleSystemDef::getNumSimdActiveParticles</a></div><div class="ttdeci">size_t getNumSimdActiveParticles() const</div><div class="ttdoc">Returns the number of active particles rounded up to match up SIMD processing.</div><div class="ttdef"><b>Definition</b> OgreParticleSystem2.h:408</div></div>
+<div class="ttc" id="aclass_ogre_1_1_particle_system_def_html_a92e3ff634ddd9fd9ba0f63ddcb576d9d"><div class="ttname"><a href="#a92e3ff634ddd9fd9ba0f63ddcb576d9d">Ogre::ParticleSystemDef::getNumSimdActiveParticles</a></div><div class="ttdeci">size_t getNumSimdActiveParticles() const</div><div class="ttdoc">Returns the number of active particles rounded up to match up SIMD processing.</div><div class="ttdef"><b>Definition</b> OgreParticleSystem2.h:418</div></div>
 </div><!-- fragment --><p>Must iterate 2 times. However if <a class="el" href="#a92e3ff634ddd9fd9ba0f63ddcb576d9d" title="Returns the number of active particles rounded up to match up SIMD processing.">getNumSimdActiveParticles()</a> returns 3 (3 = 5 - 3 + 1), it will only iterate once. Rounding 3 up to ARRAY_PACKED_REALS is also no good, because if it returns 4, it still iterates once.</p>
 <p>It must return 8 (ARRAY_PACKED_REALS * 2).</p>
 <p>Note that there can be a lot of inactive particles between mFirstParticleIdx &amp; mLastParticleIdx. However this should be rare since particle FXs tend to follow FIFO. </p>
 
-<p class="reference">References <a class="el" href="_ogre_array_config_8h.html#aae6e6e54870826a15444682ed7bae799">ARRAY_PACKED_REALS</a>, and <a class="el" href="#ac951694646110130aafaa064397eaecf">getQuota()</a>.</p>
+<p class="reference">References <a class="el" href="_ogre_array_config_8h.html#aae6e6e54870826a15444682ed7bae799">ARRAY_PACKED_REALS</a>, <a class="el" href="#ac951694646110130aafaa064397eaecf">getQuota()</a>, and <a class="el" href="#a83b60d8005af0f191bd77557f4cc85b3">hasActiveParticles()</a>.</p>
 
 </div>
 </div>
@@ -1314,6 +1318,36 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a83b60d8005af0f191bd77557f4cc85b3" name="a83b60d8005af0f191bd77557f4cc85b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83b60d8005af0f191bd77557f4cc85b3">&#9670;&#160;</a></span>hasActiveParticles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Ogre::ParticleSystemDef::hasActiveParticles </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns true if the shared pool has at least one live particle. </p>
+<p>O(1), unlike mActiveParticles.empty() whose cost depends on quota. </p>
+
+<p class="reference">Referenced by <a class="el" href="#a92e3ff634ddd9fd9ba0f63ddcb576d9d">getNumSimdActiveParticles()</a>.</p>
+
+</div>
+</div>
 <a id="adf09554ee678bfb19592f924c58f42b6" name="adf09554ee678bfb19592f924c58f42b6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adf09554ee678bfb19592f924c58f42b6">&#9670;&#160;</a></span>init()</h2>
 
@@ -1328,6 +1362,35 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="acc42a1614704b2b3767802b0f2fc3d64" name="acc42a1614704b2b3767802b0f2fc3d64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc42a1614704b2b3767802b0f2fc3d64">&#9670;&#160;</a></span>isActive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Ogre::ParticleSystemDef::isActive </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns true if this definition is in ParticleSystemManager2::mActiveParticleSystemDefs. </p>
+
+<p class="reference">References <a class="el" href="class_ogre_1_1_movable_object.html#aee4828c2dee7731058f0b9cd047cf78d">Ogre::MovableObject::mGlobalIndex</a>.</p>
 
 </div>
 </div>
@@ -1645,7 +1708,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Immediately kills all particles owned by this definition, as if they had all just expired. </p>
-<dl class="section remark"><dt>Remarks</dt><dd>In ParticleFX2, particles are owned by the shared <a class="el" href="class_ogre_1_1_particle_system_def.html" title="A ParticleSystemDef does not form part of the scene.">ParticleSystemDef</a> pool and are not tied to the <a class="el" href="class_ogre_1_1_particle_system2.html">ParticleSystem2</a> instance that emitted them. Destroying or stopping an instance only stops emission; already-emitted particles remain alive until their time-to-live expires.</dd></dl>
+<dl class="section remark"><dt>Remarks</dt><dd>In ParticleFX2, particles are owned by the shared <a class="el" href="class_ogre_1_1_particle_system_def.html" title="A ParticleSystemDef does not form part of the scene.">ParticleSystemDef</a> pool and are not tied to the <a class="el" href="class_ogre_1_1_particle_system2.html">ParticleSystem2</a> instance that emitted them. Destroying or stopping an instance only stops emission; already-emitted particles remain alive and continue to be simulated until their time-to-live expires. The definition stays active until both all its instances and all its live particles are gone.</dd></dl>
 <p>This function clears the shared pool immediately, removing all particles from every instance of this definition. The <a class="el" href="class_ogre_1_1_particle_system2.html">ParticleSystem2</a> instances themselves are left alive and their emitter state is not modified: it is up to the caller to stop, destroy or reset them as appropriate. This is useful for level resets or whenever particles must disappear immediately.</p>
 <p>Must be called from the main thread, and not while the particle simulation is in progress (i.e. not between <a class="el" href="class_ogre_1_1_particle_system_manager2.html#ae2f274d472ad9d7a108c14ef9c3b14e3" title="The order of function calls is:">ParticleSystemManager2::prepareForUpdate()</a> and <a class="el" href="class_ogre_1_1_particle_system_manager2.html#a6ed6d0fcd3209b4d72cd10b6de2f0c93" title="See prepareForUpdate().">ParticleSystemManager2::update()</a>). </p>
 

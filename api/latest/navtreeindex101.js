@@ -1,5 +1,9 @@
 var NAVTREEINDEX101 =
 {
+"class_ogre_1_1v1_1_1_manual_object.html#a7504c6d8b4482cf21d146e8312a1c7c4":[6,0,1,65,4],
+"class_ogre_1_1v1_1_1_manual_object.html#a7504c6d8b4482cf21d146e8312a1c7c4":[6,2,11,65,4],
+"class_ogre_1_1v1_1_1_manual_object.html#a7a96ee875e1eb31c443a4c3be89a83cf":[6,0,1,65,8],
+"class_ogre_1_1v1_1_1_manual_object.html#a7a96ee875e1eb31c443a4c3be89a83cf":[6,2,11,65,8],
 "class_ogre_1_1v1_1_1_manual_object.html#a7e76e84ff5a471eb3d827716090c6724":[6,0,1,65,17],
 "class_ogre_1_1v1_1_1_manual_object.html#a7e76e84ff5a471eb3d827716090c6724":[6,2,11,65,17],
 "class_ogre_1_1v1_1_1_manual_object.html#a818b606ae7a47284e4437e4ecd8483d8":[6,0,1,65,46],
@@ -245,9 +249,5 @@ var NAVTREEINDEX101 =
 "class_ogre_1_1v1_1_1_mesh_serializer.html#a97e2d1657984b220b2dec2baf0b5546a":[6,2,10,137,0],
 "class_ogre_1_1v1_1_1_mesh_serializer.html#acd36bd5b05e9096e387d78d9977f9415":[6,2,10,137,7],
 "class_ogre_1_1v1_1_1_mesh_serializer.html#ae3d4864b5c269a08a4553b7eadcb7c11":[6,2,10,137,2],
-"class_ogre_1_1v1_1_1_mesh_serializer_impl.html":[6,2,10,138],
-"class_ogre_1_1v1_1_1_mesh_serializer_impl.html#a5ef6e1a9f80bd8b9c51eb5e7dcf54128":[6,2,10,138,1],
-"class_ogre_1_1v1_1_1_mesh_serializer_impl.html#a797e99a03b1c928e44409b115c7d4d80":[6,2,10,138,2],
-"class_ogre_1_1v1_1_1_mesh_serializer_impl.html#aea6ea6e2afa3985a9c9c30a860c3f777":[6,2,10,138,3],
-"class_ogre_1_1v1_1_1_mesh_serializer_impl.html#afe28627c34b8cb67317103c4c7e581f7":[6,2,10,138,0]
+"class_ogre_1_1v1_1_1_mesh_serializer_impl.html":[6,2,10,138]
 };

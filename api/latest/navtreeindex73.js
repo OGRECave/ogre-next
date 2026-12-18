@@ -1,5 +1,9 @@
 var NAVTREEINDEX73 =
 {
+"class_ogre_1_1_rotation_affector_factory.html":[8,0,0,832],
+"class_ogre_1_1_rotation_affector_factory2.html":[7,0,0,863],
+"class_ogre_1_1_rotation_affector_factory2.html":[8,0,0,833],
+"class_ogre_1_1_rotational_spline.html":[6,2,6,27],
 "class_ogre_1_1_rotational_spline.html#a0215c292c321c0d9db739d86bd793bd6":[6,2,6,27,8],
 "class_ogre_1_1_rotational_spline.html#a03c02db56a492ce3ea1e225fa4c2cb81":[6,2,6,27,4],
 "class_ogre_1_1_rotational_spline.html#a178dfbe40aaddf826130ab19f5d778a1":[6,2,6,27,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX73 =
 "class_ogre_1_1_scene_format_listener.html#a41c9cc88fa90d3073646c2814a45d07e":[6,2,11,48,1],
 "class_ogre_1_1_scene_format_listener.html#a62be3f81777fd5ad03b58c25184d8f1c":[6,0,1,48,2],
 "class_ogre_1_1_scene_format_listener.html#a62be3f81777fd5ad03b58c25184d8f1c":[6,2,11,48,2],
-"class_ogre_1_1_scene_format_listener.html#ae6db42ab9429dfe14beb1f5b83b4c85c":[6,0,1,48,0],
-"class_ogre_1_1_scene_format_listener.html#ae6db42ab9429dfe14beb1f5b83b4c85c":[6,2,11,48,0],
-"class_ogre_1_1_scene_format_listener.html#af44a8e42054c4ff5174ee07bdf75c115":[6,0,1,48,5],
-"class_ogre_1_1_scene_format_listener.html#af44a8e42054c4ff5174ee07bdf75c115":[6,2,11,48,5],
-"class_ogre_1_1_scene_manager.html":[6,0,1,49]
+"class_ogre_1_1_scene_format_listener.html#ae6db42ab9429dfe14beb1f5b83b4c85c":[6,0,1,48,0]
 };

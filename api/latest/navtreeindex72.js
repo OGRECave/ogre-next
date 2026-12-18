@@ -1,5 +1,9 @@
 var NAVTREEINDEX72 =
 {
+"class_ogre_1_1_ring_emitter2.html#a53feb248f11bb463deb762cfe0c5ac05":[7,0,0,855,2],
+"class_ogre_1_1_ring_emitter2.html#a53feb248f11bb463deb762cfe0c5ac05":[8,0,0,825,2],
+"class_ogre_1_1_ring_emitter2.html#a55c8cdb3fa7649475593118dc578cdac":[7,0,0,855,1],
+"class_ogre_1_1_ring_emitter2.html#a55c8cdb3fa7649475593118dc578cdac":[8,0,0,825,1],
 "class_ogre_1_1_ring_emitter2.html#a71d82d9cacb34fb5f48539bbd6334120":[7,0,0,855,0],
 "class_ogre_1_1_ring_emitter2.html#a71d82d9cacb34fb5f48539bbd6334120":[8,0,0,825,0],
 "class_ogre_1_1_ring_emitter2.html#a8776cc48673b7423e7725d5f007543f7":[7,0,0,855,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX72 =
 "class_ogre_1_1_rotation_affector_1_1_cmd_rotation_speed_range_start.html#a6b9805fdcbfa00ee3dbd570163128f0a":[8,0,0,830,3,0],
 "class_ogre_1_1_rotation_affector_1_1_cmd_rotation_speed_range_start.html#aeea4abda4fc309b990286d45b9f87756":[7,0,0,860,3,1],
 "class_ogre_1_1_rotation_affector_1_1_cmd_rotation_speed_range_start.html#aeea4abda4fc309b990286d45b9f87756":[8,0,0,830,3,1],
-"class_ogre_1_1_rotation_affector_factory.html":[7,0,0,862],
-"class_ogre_1_1_rotation_affector_factory.html":[8,0,0,832],
-"class_ogre_1_1_rotation_affector_factory2.html":[7,0,0,863],
-"class_ogre_1_1_rotation_affector_factory2.html":[8,0,0,833],
-"class_ogre_1_1_rotational_spline.html":[6,2,6,27]
+"class_ogre_1_1_rotation_affector_factory.html":[7,0,0,862]
 };

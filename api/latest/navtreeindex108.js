@@ -1,5 +1,9 @@
 var NAVTREEINDEX108 =
 {
+"compositor.html#CompositorSetupCode":[4,2,4,3],
+"compositor.html#CompositorShadowNodes":[4,2,4,1],
+"compositor.html#CompositorShadowNodesAtlasAndPointLights":[4,2,4,1,2],
+"compositor.html#CompositorShadowNodesExample":[4,2,4,1,1],
 "compositor.html#CompositorShadowNodesReuseEtc":[4,2,4,1,3],
 "compositor.html#CompositorShadowNodesSetup":[4,2,4,1,0],
 "compositor.html#CompositorShadowNodesTypes":[4,2,4,1,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX108 =
 "functions_rela.html":[8,3,7,0],
 "functions_rela_l.html":[8,3,7,1],
 "functions_rela_o.html":[8,3,7,2],
-"functions_s.html":[8,3,0,19],
-"functions_t.html":[8,3,0,20],
-"functions_type.html":[8,3,3],
-"functions_type.html":[8,3,3,0],
-"functions_type_b.html":[8,3,3,1]
+"functions_s.html":[8,3,0,19]
 };
