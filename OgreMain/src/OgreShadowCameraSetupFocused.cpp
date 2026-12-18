@@ -41,7 +41,11 @@ THE SOFTWARE.
 
 namespace Ogre
 {
-    FocusedShadowCameraSetup::FocusedShadowCameraSetup() : mXYPadding( 1.5f ) {}
+    FocusedShadowCameraSetup::FocusedShadowCameraSetup() :
+        mXYPadding( 1.5f ),
+        mXYPaddingRelative( false )
+    {
+    }
     //-----------------------------------------------------------------------
     FocusedShadowCameraSetup::~FocusedShadowCameraSetup() {}
     /*void FocusedShadowCameraSetup::calculateShadowMappingMatrix(const SceneManager& sm,
@@ -300,8 +304,11 @@ namespace Ogre
         }
 
         // Some padding
-        vMax += mXYPadding;
-        vMin -= mXYPadding;
+        Real xyPadding = mXYPadding;
+        if( mXYPaddingRelative )
+            xyPadding *= std::max( vMax.x - vMin.x, vMax.y - vMin.y );
+        vMax += xyPadding;
+        vMin -= xyPadding;
 
         const float zPadding = 2.0f;
 

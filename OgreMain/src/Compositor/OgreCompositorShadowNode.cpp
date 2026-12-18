@@ -191,6 +191,7 @@ namespace Ogre
                     FocusedShadowCameraSetup *setup = OGRE_NEW FocusedShadowCameraSetup();
                     shadowMapCamera.shadowCameraSetup = ShadowCameraSetupPtr( setup );
                     setup->setXYPadding( itor->xyPadding );
+                    setup->setXYPaddingRelative( itor->texelRelative );
                 }
                 break;
                 case SHADOWMAP_PSSM:
@@ -198,8 +199,10 @@ namespace Ogre
                     PSSMShadowCameraSetup *setup = OGRE_NEW PSSMShadowCameraSetup();
                     shadowMapCamera.shadowCameraSetup = ShadowCameraSetupPtr( setup );
                     setup->setXYPadding( itor->xyPadding );
+                    setup->setXYPaddingRelative( itor->texelRelative );
                     setup->calculateSplitPoints( itor->numSplits, 0.1f, 100.0f, 0.95f, 0.125f, 0.313f );
                     setup->setSplitPadding( itor->splitPadding );
+                    setup->setSplitPaddingRelative( itor->texelRelative );
                     setup->setNumStableSplits( itor->numStableSplits );
                 }
                 break;
@@ -622,7 +625,13 @@ namespace Ogre
                 itShadowCamera->maxDistance = itShadowCamera->shadowCameraSetup->getMaxDistance();
 
                 float fAutoConstantBiasScale = 1.0f;
-                if( itor->autoConstantBiasScale != 0.0f )
+                if( itor->texelRelative )
+                {
+                    // Constant bias in texels: the world size of a texel.
+                    fAutoConstantBiasScale =
+                        float( getShadowMapWorldSize( texCamera, light ) / vpRealSize.x );
+                }
+                else if( itor->autoConstantBiasScale != 0.0f )
                 {
                     if( texCamera->getProjectionType() == PT_ORTHOGRAPHIC )
                     {
@@ -890,10 +899,37 @@ namespace Ogre
         return mShadowMapCameras[shadowMapIdx].idxToContiguousTex;
     }
     //-----------------------------------------------------------------------------------
+    Real CompositorShadowNode::getShadowMapWorldSize( const Camera *texCamera, const Light *light )
+    {
+        // The shadow map is square but the area it covers usually isn't (e.g. FocusedShadowCameraSetup
+        // fits the window to the light-space bounds), so the texels are stretched along one axis. The
+        // larger side gives the larger texel size, which is the one the bias must cover.
+        if( texCamera->getProjectionType() == PT_ORTHOGRAPHIC )
+            return std::max( texCamera->getOrthoWindowWidth(), texCamera->getOrthoWindowHeight() );
+
+        // Perspective (spot & point lights): the size of the frustum at the light's range.
+        const Real height =
+            Real( 2.0 ) * light->getAttenuationRange() * Math::Tan( texCamera->getFOVy() * Real( 0.5 ) );
+        return height * std::max( texCamera->getAspectRatio(), Real( 1.0 ) );
+    }
+    //-----------------------------------------------------------------------------------
     float CompositorShadowNode::getNormalOffsetBias( const size_t shadowMapIdx ) const
     {
         const ShadowTextureDefinition &shadowMapDef =
             mDefinition->mShadowMapTexDefinitions[shadowMapIdx];
+
+        if( shadowMapDef.texelRelative )
+        {
+            // Inactive shadow maps aren't sampled, the returned value doesn't matter.
+            if( !isShadowMapIdxActive( shadowMapIdx ) )
+                return shadowMapDef.normalOffsetBias;
+
+            // The shader multiplies the value by the size of a texel in UV space (1 / resolution of
+            // the shadow map), so the world size of the shadow map gives the offset in texels.
+            Light const *light = mShadowMapCastingLights[shadowMapDef.light].light;
+            return float( shadowMapDef.normalOffsetBias *
+                          getShadowMapWorldSize( mShadowMapCameras[shadowMapIdx].camera, light ) );
+        }
 
         float fAutoConstantBiasScale = 1.0f;
         if( shadowMapDef.autoNormalOffsetBiasScale != 0.0f && isShadowMapIdxActive( shadowMapIdx ) )

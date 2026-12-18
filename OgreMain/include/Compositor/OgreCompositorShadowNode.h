@@ -277,6 +277,11 @@ namespace Ogre
 
         float getNormalOffsetBias( const size_t shadowMapIdx ) const;
 
+        /// World size covered by the larger side (width or height) of a shadow map rendered with
+        /// the given camera. For the perspective cameras (spot & point lights) it's the size at the
+        /// light's attenuation range. See ShadowTextureDefinition::texelRelative.
+        static Real getShadowMapWorldSize( const Camera *texCamera, const Light *light );
+
         /** Marks a shadow map as statically updated, and ties the given light to always use
             that shadow map.
         @remarks
