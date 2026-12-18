@@ -515,6 +515,14 @@ namespace Ogre
     //-----------------------------------------------------------------------
     bool ParticleEmitter::getEnabled() const { return mEnabled; }
     //-----------------------------------------------------------------------
+    bool ParticleEmitter::isDoneEmitting() const
+    {
+        // Keep in sync with EmitterInstanceData::isDoneEmitting() (PFX2).
+        // genConstantEmissionCount() only re-enables a disabled emitter when mRepeatDelayMax != 0
+        // or mStartTime != 0. A disabled emitter waiting on either is not done.
+        return !mEnabled && mRepeatDelayMax == 0.0f && mStartTime == 0.0f;
+    }
+    //-----------------------------------------------------------------------
     void ParticleEmitter::setStartTime( Real startTime )
     {
         setEnabled( false );

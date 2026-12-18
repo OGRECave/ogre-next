@@ -86,6 +86,7 @@ ParticleSystemDef::ParticleSystemDef( IdType id, ObjectMemoryManager *objectMemo
     mLastParticleIdx( 0u ),
     mParticleQuotaFull( false ),
     mIsBillboardSet( bIsBillboardSet ),
+    mIsOneShot( false ),
     mRotationType( ParticleRotationType::None ),
     mParticleType( ParticleType::Point )
 {
@@ -188,6 +189,9 @@ void ParticleSystemDef::init( VaoManager *vaoManager )
 {
     OGRE_ASSERT_LOW( mParticleCpuData.mPosition == nullptr );
     OGRE_ASSERT_MEDIUM( mActiveParticles.empty() );
+
+    // Emitters must be finalized before init(); cache the one-shot property now.
+    mIsOneShot = calculateIsOneShot();
 
     mFirstParticleIdx = 0u;
     mLastParticleIdx = 0u;
@@ -377,6 +381,30 @@ EmitterDefData *ParticleSystemDef::addEmitter( IdString name )
 }
 //-----------------------------------------------------------------------------
 size_t ParticleSystemDef::getNumEmitters() const { return mEmitters.size(); }
+//-----------------------------------------------------------------------------
+bool ParticleSystemDef::calculateIsOneShot() const
+{
+    if( mEmitters.empty() )
+        return false;
+
+    for( const EmitterDefData *emitter : mEmitters )
+    {
+        const ParticleEmitter *pe = emitter->asParticleEmitter();
+        if( pe->getMaxDuration() == 0.0f || pe->getMinRepeatDelay() != 0.0f ||
+            pe->getMaxRepeatDelay() != 0.0f )
+        {
+            return false;
+        }
+    }
+    return true;
+}
+//-----------------------------------------------------------------------------
+bool ParticleSystemDef::isOneShot() const
+{
+    if( isInitialized() )
+        return mIsOneShot;
+    return calculateIsOneShot();
+}
 //-----------------------------------------------------------------------------
 void ParticleSystemDef::reserveNumAffectors( size_t numAffectors )
 {
@@ -709,6 +737,20 @@ const String &ParticleSystem2::getMovableType() const
 {
     return ParticleSystem2Factory::FACTORY_TYPE_NAME;
 }
+//-----------------------------------------------------------------------------
+bool ParticleSystem2::isDoneEmitting() const
+{
+    const size_t numEmitters = mEmitterInstanceData.size();
+    const FastArray<EmitterDefData *> &emitterDefs = mCreator->getEmitters();
+    for( size_t i = 0u; i < numEmitters; ++i )
+    {
+        if( !mEmitterInstanceData[i].isDoneEmitting( *emitterDefs[i] ) )
+            return false;
+    }
+    return true;
+}
+//-----------------------------------------------------------------------------
+bool ParticleSystem2::isOneShot() const { return mCreator->isOneShot(); }
 //-----------------------------------------------------------------------------
 //-----------------------------------------------------------------------------
 //-----------------------------------------------------------------------------

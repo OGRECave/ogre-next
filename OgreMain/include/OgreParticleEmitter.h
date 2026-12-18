@@ -456,6 +456,14 @@ namespace Ogre
         /** Gets the flag indicating if this emitter is enabled or not. */
         virtual bool getEnabled() const;
 
+        /** Returns true if this emitter has permanently stopped emitting.
+        @remarks
+            Returns true when the emitter is disabled, has no repeat delay configured and has no
+            start-time delay pending. An emitter that is disabled while waiting for a repeat delay
+            or a start time returns false because it will be re-enabled automatically.
+        */
+        bool isDoneEmitting() const;
+
         /** Sets the 'start time' of this emitter.
         @remarks
             By default an emitter starts straight away as soon as a ParticleSystem is first created,

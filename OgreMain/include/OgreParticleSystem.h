@@ -620,6 +620,29 @@ namespace Ogre
         */
         bool getEmitting() const;
 
+        /** Returns true if all emitters have permanently stopped emitting and no particles remain alive.
+        @remarks
+            PFX2 and PFX1 are different: PFX1 owns its particle pool, so this returns true only once
+            every directly emitting emitter is done emitting (see ParticleEmitter::isDoneEmitting()) AND
+            mActiveParticles is empty. Emitted emitter templates (isEmitted()) are skipped; active
+            emitted emitters are tracked as particles in mActiveParticles.
+            This is so because once we remove a ParticleSystem, all its particles would otherwise be
+            instantly removed.
+        @par
+            This differs from ParticleSystem2::isDoneEmitting(): PFX2 particles belong to the shared
+            ParticleSystemDef pool, so a ParticleSystem2 instance cannot report when its live particles
+            are gone. And removing a ParticleSystem2 does not affect the particles it had emitted.
+        */
+        bool isDonePlaying() const;
+
+        /** Returns true if all emitters have a finite duration and no repeat delay configured.
+        @remarks
+            A one-shot effect will emit for a fixed amount of time and then stop forever. Requires
+            at least one emitter. Emitters with duration 0 are infinite, and any non-zero repeat
+            delay allows the emitter to restart, so either makes this return false.
+        */
+        bool isOneShot() const;
+
         /** This is used to attach the particle Emmiters to an own node independent from the Scenenode
         the Particlesystem is attached to
         @remarks

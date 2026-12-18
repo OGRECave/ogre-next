@@ -159,6 +159,9 @@ namespace Ogre
 
         bool mIsBillboardSet;
 
+        /// Cached result of isOneShot(), computed in init().
+        bool mIsOneShot;
+
         ParticleRotationType::ParticleRotationType mRotationType;
 
         FastArray<ParticleSystem2 *> mParticleSystems;
@@ -202,6 +205,9 @@ namespace Ogre
         void sortByDistanceTo( Vector3 camPos );
 
         void cloneTo( ParticleSystemDef *toClone );
+
+        /// Calculates isOneShot() by inspecting all emitters.
+        bool calculateIsOneShot() const;
 
     public:
         ParticleSystemDef( IdType id, ObjectMemoryManager *objectMemoryManager,
@@ -301,6 +307,22 @@ namespace Ogre
         const FastArray<EmitterDefData *> &getEmitters() const { return mEmitters; }
 
         size_t getNumEmitters() const;
+
+        /** Returns true if all emitters have a finite duration and no repeat delay configured.
+        @remarks
+            A one-shot effect will emit for a fixed amount of time and then stop forever. Requires
+            at least one emitter. Emitters with duration 0 are infinite, and any non-zero repeat
+            delay allows the emitter to restart, so either makes this return false.
+        @par
+            Cached in init(). Emitter settings and the emitter list must be finalized before
+            init(); modifying them afterwards is unsupported and leaves the cached value stale.
+            While the definition is not initialized, the value is computed on demand.
+        */
+        bool isOneShot() const;
+
+        /// ParticleSystemDef is a template and not playing. Query ParticleSystem2::isDoneEmitting()
+        /// on a live instance instead.
+        bool isDonePlaying() const = delete;
 
         /** If you know in advance how many times you will call addAffector() call this
             function to achieve optimum memory use. This is the same as std::vector::reserve.
@@ -452,6 +474,19 @@ namespace Ogre
         const String &getMovableType() const override;
 
         const ParticleSystemDef *getParticleSystemDef() const { return mCreator; }
+
+        /** Returns true if all emitters of this instance have permanently stopped emitting.
+        @remarks
+            This only means no emitter will emit again. Live particles are owned by the shared
+            ParticleSystemDef pool, not by this instance: removing or destroying this ParticleSystem2
+            does not immediately delete its particles. They remain in the definition's pool until
+            their time-to-live expires, so an effect may still be visible even after this returns
+            true and may outlive this instance.
+        */
+        bool isDoneEmitting() const;
+
+        /// See ParticleSystemDef::isOneShot().
+        bool isOneShot() const;
     };
 
     /// Object for creating ParticleSystem2 instances

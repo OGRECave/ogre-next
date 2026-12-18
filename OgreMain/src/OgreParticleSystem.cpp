@@ -213,6 +213,35 @@ namespace Ogre
         return static_cast<unsigned short>( mEmitters.size() );
     }
     //-----------------------------------------------------------------------
+    bool ParticleSystem::isDonePlaying() const
+    {
+        if( !mActiveParticles.empty() )
+            return false;
+
+        for( ParticleEmitter *emitter : mEmitters )
+        {
+            if( emitter && !emitter->isEmitted() && !emitter->isDoneEmitting() )
+                return false;
+        }
+        return true;
+    }
+    //-----------------------------------------------------------------------
+    bool ParticleSystem::isOneShot() const
+    {
+        if( mEmitters.empty() )
+            return false;
+
+        for( ParticleEmitter *emitter : mEmitters )
+        {
+            if( !emitter )
+                continue;
+            if( emitter->getMaxDuration() == 0.0f || emitter->getMinRepeatDelay() != 0.0f ||
+                emitter->getMaxRepeatDelay() != 0.0f )
+                return false;
+        }
+        return true;
+    }
+    //-----------------------------------------------------------------------
     void ParticleSystem::removeEmitter( unsigned short index )
     {
         assert( index < mEmitters.size() && "Emitter index out of bounds!" );

@@ -111,6 +111,14 @@ void EmitterInstanceData::setEnabled( bool bEnabled, const EmitterDefData &emitt
     }
 }
 //-----------------------------------------------------------------------------
+bool EmitterInstanceData::isDoneEmitting( const EmitterDefData &emitter ) const
+{
+    // Keep in sync with ParticleEmitter::isDoneEmitting() (PFX1).
+    // genEmissionCount() only re-enables a disabled emitter when mRepeatDelayMax != 0
+    // or mStartTime != 0. A disabled emitter waiting on either is not done.
+    return !mEnabled && emitter.mRepeatDelayMax == 0.0f && mStartTime == 0.0f;
+}
+//-----------------------------------------------------------------------------
 void EmitterDefData::setInitialDimensions( const Vector2 &dim ) { mDimensions = dim; }
 //-----------------------------------------------------------------------------
 unsigned short EmitterDefData::_getEmissionCount( Real )

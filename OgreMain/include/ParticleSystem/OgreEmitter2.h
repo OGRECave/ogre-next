@@ -53,6 +53,14 @@ namespace Ogre
         Real mStartTime;
 
         void setEnabled( bool bEnabled, const EmitterDefData &emitter );
+
+        /** Returns true if this emitter instance has permanently stopped emitting.
+        @remarks
+            Mirrors ParticleEmitter::isDoneEmitting() from PFX1. An emitter that is disabled while
+            waiting for a repeat delay or a start time returns false because it will be re-enabled
+            automatically. Runtime state lives here, not in EmitterDefData.
+        */
+        bool isDoneEmitting( const EmitterDefData &emitter ) const;
     };
 
     /// EmitterDefData are per ParticleSystemDef
@@ -65,6 +73,10 @@ namespace Ogre
 
     public:
         EmitterDefData();
+
+        /// EmitterDefData is a definition and has no runtime state. Query
+        /// EmitterInstanceData::isDoneEmitting() (or ParticleSystem2) for a live instance.
+        bool isDoneEmitting() const = delete;
 
         void setInitialDimensions( const Vector2 &dim );
 
