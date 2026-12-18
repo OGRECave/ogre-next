@@ -1,5 +1,7 @@
 var NAVTREEINDEX67 =
 {
+"class_ogre_1_1_point_emitter_factory2.html#ac6eb3ae3f695993971ad811f149624d8":[7,0,0,790,0],
+"class_ogre_1_1_point_emitter_factory2.html#ac6eb3ae3f695993971ad811f149624d8":[8,0,0,760,0],
 "class_ogre_1_1_polygon.html":[6,2,6,23],
 "class_ogre_1_1_polygon.html#a0d19a9876f714cde041e3b7c4598e3b4":[6,2,6,23,17],
 "class_ogre_1_1_polygon.html#a1530c1d4761371c423916f4b497d612e":[6,2,6,23,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX67 =
 "class_ogre_1_1_quaternion.html#acb42789a0ce5c41e64f50f1d1f3a1f24":[6,2,6,24,48],
 "class_ogre_1_1_quaternion.html#acdcb70a4f122452b6fa70d7cf5ce3cf3":[6,2,6,24,2],
 "class_ogre_1_1_quaternion.html#ad4e2661546b7ac4e40b77f38a35ba8d9":[6,2,6,24,43],
-"class_ogre_1_1_quaternion.html#ae23d3f973fd0f8ac9f188cd513823e3e":[6,2,6,24,15],
-"class_ogre_1_1_quaternion.html#ae370a6b879cf4d03fb85d8ce510705c1":[6,2,6,24,18],
-"class_ogre_1_1_quaternion.html#ae4ffd43e74b8b07ddfbc5810a9e6e7ad":[6,2,6,24,14]
+"class_ogre_1_1_quaternion.html#ae23d3f973fd0f8ac9f188cd513823e3e":[6,2,6,24,15]
 };

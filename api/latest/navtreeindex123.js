@@ -1,5 +1,7 @@
 var NAVTREEINDEX123 =
 {
+"struct_ogre_1_1_emitter_instance_data.html#af40050f972dbbf78c86b19984689efd5":[7,0,0,333,6],
+"struct_ogre_1_1_emitter_instance_data.html#af40050f972dbbf78c86b19984689efd5":[8,0,0,303,6],
 "struct_ogre_1_1_emitter_instance_data.html#af541b8bb8e75cdb320182614931cad57":[7,0,0,333,2],
 "struct_ogre_1_1_emitter_instance_data.html#af541b8bb8e75cdb320182614931cad57":[8,0,0,303,2],
 "struct_ogre_1_1_entity_material_lod_changed_event.html":[6,2,4,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX123 =
 "struct_ogre_1_1_gpu_tracked_resource.html#a69277d380374e3036b00e8c051c09689":[6,2,10,55,0],
 "struct_ogre_1_1_gpu_tracked_resource.html#ab24625894d83ec3f90972a350f27e60a":[6,2,10,55,1],
 "struct_ogre_1_1_hidden_area_vr_settings.html":[6,2,10,57],
-"struct_ogre_1_1_hidden_area_vr_settings.html#a1b5d29787fec37261fc1ad1a98b49324":[6,2,10,57,4],
-"struct_ogre_1_1_hidden_area_vr_settings.html#a61eb37968fd8752cef5be018173a7ab6":[6,2,10,57,0],
-"struct_ogre_1_1_hidden_area_vr_settings.html#a804e9f115a1c7d5be10fc8e0dfca8226":[6,2,10,57,8]
+"struct_ogre_1_1_hidden_area_vr_settings.html#a1b5d29787fec37261fc1ad1a98b49324":[6,2,10,57,4]
 };

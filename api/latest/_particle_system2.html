@@ -138,6 +138,7 @@ Reasons not to use ParticleFX2</h1>
 </li>
 <li>When a particle system dies, you absolutely need its particles to suddenly disappear<ul>
 <li>PFX2 particles are <em><b>not</b></em> linked to the instance that created them. Therefore if an instance is destroyed, the particles it emitted will eventually fade when their <span class="tt">time_to_live</span> expires.</li>
+<li>If you need the particles to disappear immediately (e.g. for level resets), call <span class="tt">ParticleSystemDef::stopAndReset()</span>. This clears the shared particle pool for all instances of that definition. The <span class="tt">ParticleSystem2</span> instances remain alive and their emitter state is not modified, so they will continue emitting (or resume emitting) on the next update unless you stop or destroy them. Must be called from the main thread outside the particle update.</li>
 </ul>
 </li>
 </ul>
