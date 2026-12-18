@@ -1,5 +1,7 @@
 var NAVTREEINDEX41 =
 {
+"class_ogre_1_1_gl_switchable_support.html#a52b21946be91143340e8355767792285":[7,0,0,456,1],
+"class_ogre_1_1_gl_switchable_support.html#a52b21946be91143340e8355767792285":[8,0,0,426,1],
 "class_ogre_1_1_gl_switchable_support.html#a74eea3fbd9ea068ff6dd4c7b2a39256c":[7,0,0,456,10],
 "class_ogre_1_1_gl_switchable_support.html#a74eea3fbd9ea068ff6dd4c7b2a39256c":[8,0,0,426,10],
 "class_ogre_1_1_gl_switchable_support.html#abdbadd4a253b4a0dee4333e99919f808":[7,0,0,456,11],
@@ -247,7 +249,5 @@ var NAVTREEINDEX41 =
 "class_ogre_1_1_gpu_program_parameters.html#a155c886f15e0c10d2c33c224f0d43ce3ad48e30a00a0f56f1b6862ade31dd9a3e":[6,2,5,8,7,70],
 "class_ogre_1_1_gpu_program_parameters.html#a155c886f15e0c10d2c33c224f0d43ce3ad4efe433f2922cb1ba7d794175376fea":[6,2,5,8,7,19],
 "class_ogre_1_1_gpu_program_parameters.html#a155c886f15e0c10d2c33c224f0d43ce3ad50ba1a2f15aaa8abf8532c8c35c57e3":[6,2,5,8,7,79],
-"class_ogre_1_1_gpu_program_parameters.html#a155c886f15e0c10d2c33c224f0d43ce3ad7e2f0385933043f24e2894fa668133d":[6,2,5,8,7,38],
-"class_ogre_1_1_gpu_program_parameters.html#a155c886f15e0c10d2c33c224f0d43ce3ad8f47ebcb367e0600553bbeb2d85c269":[6,2,5,8,7,5],
-"class_ogre_1_1_gpu_program_parameters.html#a155c886f15e0c10d2c33c224f0d43ce3adda3368c87d6419c65a0e84e67de01e1":[6,2,5,8,7,76]
+"class_ogre_1_1_gpu_program_parameters.html#a155c886f15e0c10d2c33c224f0d43ce3ad7e2f0385933043f24e2894fa668133d":[6,2,5,8,7,38]
 };

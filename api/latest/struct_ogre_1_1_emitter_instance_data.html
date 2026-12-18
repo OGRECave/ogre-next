@@ -103,6 +103,8 @@ $(function(){initNavTree('struct_ogre_1_1_emitter_instance_data.html','','struct
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a57baa00c8d8c968ca1db9c42ca421237" id="r_a57baa00c8d8c968ca1db9c42ca421237"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57baa00c8d8c968ca1db9c42ca421237">isDoneEmitting</a> (const <a class="el" href="class_ogre_1_1_emitter_def_data.html">EmitterDefData</a> &amp;emitter) const</td></tr>
+<tr class="memdesc:a57baa00c8d8c968ca1db9c42ca421237"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this emitter instance has permanently stopped emitting.  <br /></td></tr>
 <tr class="memitem:a921e356f78e25b19cdff64640099a61b" id="r_a921e356f78e25b19cdff64640099a61b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a921e356f78e25b19cdff64640099a61b">setEnabled</a> (bool bEnabled, const <a class="el" href="class_ogre_1_1_emitter_def_data.html">EmitterDefData</a> &amp;emitter)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -117,6 +119,26 @@ Public Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p><a class="el" href="struct_ogre_1_1_emitter_instance_data.html" title="EmitterInstanceData are per ParticleSystem.">EmitterInstanceData</a> are per <a class="el" href="class_ogre_1_1_particle_system.html" title="Class defining particle system based special effects.">ParticleSystem</a>. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a57baa00c8d8c968ca1db9c42ca421237" name="a57baa00c8d8c968ca1db9c42ca421237"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57baa00c8d8c968ca1db9c42ca421237">&#9670;&#160;</a></span>isDoneEmitting()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Ogre::EmitterInstanceData::isDoneEmitting </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_ogre_1_1_emitter_def_data.html">EmitterDefData</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>emitter</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns true if this emitter instance has permanently stopped emitting. </p>
+<dl class="section remark"><dt>Remarks</dt><dd>Mirrors <a class="el" href="class_ogre_1_1_particle_emitter.html#a0d6ceee325568a7d31dbdf9556dc3f0f" title="Returns true if this emitter has permanently stopped emitting.">ParticleEmitter::isDoneEmitting()</a> from PFX1. An emitter that is disabled while waiting for a repeat delay or a start time returns false because it will be re-enabled automatically. Runtime state lives here, not in <a class="el" href="class_ogre_1_1_emitter_def_data.html" title="EmitterDefData are per ParticleSystemDef.">EmitterDefData</a>. </dd></dl>
+
+</div>
+</div>
 <a id="a921e356f78e25b19cdff64640099a61b" name="a921e356f78e25b19cdff64640099a61b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a921e356f78e25b19cdff64640099a61b">&#9670;&#160;</a></span>setEnabled()</h2>
 

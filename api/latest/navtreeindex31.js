@@ -1,5 +1,7 @@
 var NAVTREEINDEX31 =
 {
+"class_ogre_1_1_error_dialog.html#a74219f8676f8036cf7dd56b8530390dd":[6,2,2,42,14],
+"class_ogre_1_1_error_dialog.html#a74219f8676f8036cf7dd56b8530390dd":[6,2,2,42,15],
 "class_ogre_1_1_error_dialog.html#a74219f8676f8036cf7dd56b8530390dd":[6,2,2,42,16],
 "class_ogre_1_1_error_dialog.html#a74219f8676f8036cf7dd56b8530390dd":[6,2,2,42,17],
 "class_ogre_1_1_exception.html":[6,2,2,43],
@@ -247,7 +249,5 @@ var NAVTREEINDEX31 =
 "class_ogre_1_1_font.html#a17ebc3668a45365c1243a83f36a512ef":[6,2,10,40,4],
 "class_ogre_1_1_font.html#a189955730a1846fe7eee5f0742eaeec5":[6,2,10,40,6],
 "class_ogre_1_1_font.html#a1c13cdac774cb66a1e015c8a6cebf8d0":[6,2,10,40,16],
-"class_ogre_1_1_font.html#a2184210a132f13a445a267165d571e19":[6,2,10,40,12],
-"class_ogre_1_1_font.html#a242776c92b41e51d0dbce17ba9fec747":[6,2,10,40,28],
-"class_ogre_1_1_font.html#a3c90e7d5cc354e82c41982578e6f5c29":[6,2,10,40,18]
+"class_ogre_1_1_font.html#a2184210a132f13a445a267165d571e19":[6,2,10,40,12]
 };

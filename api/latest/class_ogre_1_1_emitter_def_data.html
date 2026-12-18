@@ -121,6 +121,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac1b47c0d7254689001964388bd2c06ec" id="r_ac1b47c0d7254689001964388bd2c06ec"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="class_ogre_1_1_vector2.html">Vector2</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac1b47c0d7254689001964388bd2c06ec">getInitialDimensions</a> () const</td></tr>
 <tr class="memitem:af331283da1b1b81e52789b8db4b00ae3" id="r_af331283da1b1b81e52789b8db4b00ae3"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af331283da1b1b81e52789b8db4b00ae3">initEmittedParticles</a> (<a class="el" href="struct_ogre_1_1_particle_cpu_data.html">ParticleCpuData</a> cpuData, const <a class="el" href="struct_ogre_1_1_emitted_particle.html">EmittedParticle</a> *newHandles, size_t numParticles)=0</td></tr>
 <tr class="memdesc:af331283da1b1b81e52789b8db4b00ae3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes particles Can be called by multiple threads.  <br /></td></tr>
+<tr class="memitem:a58f62b7f0e61a79f600e514ae4f40b6c" id="r_a58f62b7f0e61a79f600e514ae4f40b6c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a58f62b7f0e61a79f600e514ae4f40b6c">isDoneEmitting</a> () const =delete</td></tr>
+<tr class="memdesc:a58f62b7f0e61a79f600e514ae4f40b6c"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_ogre_1_1_emitter_def_data.html" title="EmitterDefData are per ParticleSystemDef.">EmitterDefData</a> is a definition and has no runtime state.  <br /></td></tr>
 <tr class="memitem:a3713e5f18cf4fe254740da127ad56c09" id="r_a3713e5f18cf4fe254740da127ad56c09"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3713e5f18cf4fe254740da127ad56c09">setInitialDimensions</a> (const <a class="el" href="class_ogre_1_1_vector2.html">Vector2</a> &amp;dim)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -362,6 +364,34 @@ Public Member Functions</h2></td></tr>
 </dl>
 
 <p>Implemented in <a class="el" href="class_ogre_1_1_box_emitter2.html#a4acf93af9bc2de7d6d3de6be97718a17">Ogre::BoxEmitter2</a>, <a class="el" href="class_ogre_1_1_cylinder_emitter2.html#a6a2d02fafd03267b71d27fb1ea44c470">Ogre::CylinderEmitter2</a>, <a class="el" href="class_ogre_1_1_ellipsoid_emitter2.html#ab6aa4500a8a2f8fa28cfe9c2419bdd90">Ogre::EllipsoidEmitter2</a>, <a class="el" href="class_ogre_1_1_hollow_ellipsoid_emitter2.html#aa4280ccefec5eb8508cb80f8bc00bdcb">Ogre::HollowEllipsoidEmitter2</a>, <a class="el" href="class_ogre_1_1_point_emitter2.html#a0cf7f6c6f28319f6bf3a71cfb74fcec7">Ogre::PointEmitter2</a>, and <a class="el" href="class_ogre_1_1_ring_emitter2.html#a8776cc48673b7423e7725d5f007543f7">Ogre::RingEmitter2</a>.</p>
+
+</div>
+</div>
+<a id="a58f62b7f0e61a79f600e514ae4f40b6c" name="a58f62b7f0e61a79f600e514ae4f40b6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58f62b7f0e61a79f600e514ae4f40b6c">&#9670;&#160;</a></span>isDoneEmitting()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Ogre::EmitterDefData::isDoneEmitting </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="class_ogre_1_1_emitter_def_data.html" title="EmitterDefData are per ParticleSystemDef.">EmitterDefData</a> is a definition and has no runtime state. </p>
+<p>Query <a class="el" href="struct_ogre_1_1_emitter_instance_data.html#a57baa00c8d8c968ca1db9c42ca421237" title="Returns true if this emitter instance has permanently stopped emitting.">EmitterInstanceData::isDoneEmitting()</a> (or <a class="el" href="class_ogre_1_1_particle_system2.html">ParticleSystem2</a>) for a live instance. </p>
 
 </div>
 </div>

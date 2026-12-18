@@ -8,6 +8,7 @@ var class_ogre_1_1_emitter_def_data =
     [ "genEmissionCount", "class_ogre_1_1_emitter_def_data.html#ad98bc96526fae961b752fce66fbcb728", null ],
     [ "getInitialDimensions", "class_ogre_1_1_emitter_def_data.html#ac1b47c0d7254689001964388bd2c06ec", null ],
     [ "initEmittedParticles", "class_ogre_1_1_emitter_def_data.html#af331283da1b1b81e52789b8db4b00ae3", null ],
+    [ "isDoneEmitting", "class_ogre_1_1_emitter_def_data.html#a58f62b7f0e61a79f600e514ae4f40b6c", null ],
     [ "setInitialDimensions", "class_ogre_1_1_emitter_def_data.html#a3713e5f18cf4fe254740da127ad56c09", null ],
     [ "EmitterInstanceData", "class_ogre_1_1_emitter_def_data.html#a948511990daa032a357e873921fa2683", null ]
 ];

@@ -32,6 +32,7 @@ var class_ogre_1_1_particle_emitter =
     [ "getTimeToLive", "class_ogre_1_1_particle_emitter.html#aae556108f4dcdda4fa73bd4969549bad", null ],
     [ "getType", "class_ogre_1_1_particle_emitter.html#a278942a77c1f1a69a1a1028e807e36f3", null ],
     [ "getUp", "class_ogre_1_1_particle_emitter.html#a07d9a8ceab87df725fa63d8f465627e6", null ],
+    [ "isDoneEmitting", "class_ogre_1_1_particle_emitter.html#a0d6ceee325568a7d31dbdf9556dc3f0f", null ],
     [ "isEmitted", "class_ogre_1_1_particle_emitter.html#af12947b9fbc92565fd63b733d106b88e", null ],
     [ "setAngle", "class_ogre_1_1_particle_emitter.html#aeb086f851624a470e1b5592b81418d39", null ],
     [ "setColour", "class_ogre_1_1_particle_emitter.html#a857218f119755b72b9d3afbc1d896446", null ],
