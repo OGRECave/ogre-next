@@ -622,7 +622,6 @@ void ParticleSystemDef::deallocParticle( uint32 handle )
             {
                 // No active particles in [mFirstParticleIdx; capacity)
                 // We need to shrink mLastParticleIdx by searching [0; lastParticleIdxWrapped)
-                OGRE_ASSERT_HIGH( mActiveParticles.empty() );
                 mFirstParticleIdx = 0u;
                 mLastParticleIdx = static_cast<uint32>(
                     mActiveParticles.findLastBitSetPlusOne( lastParticleIdxWrapped ) );
