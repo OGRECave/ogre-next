@@ -35,6 +35,7 @@ In many ways it is backwards compatible with scripts written for ParticleFX, but
    - You can use `ParticleSystemDef::clone` to clone the system definition and alter the definition.
 - When a particle system dies, you absolutely need its particles to suddenly disappear
    - PFX2 particles are ***not*** linked to the instance that created them. Therefore if an instance is destroyed, the particles it emitted will eventually fade when their `time_to_live` expires.
+   - If you need the particles to disappear immediately (e.g. for level resets), call `ParticleSystemDef::stopAndReset()`. This clears the shared particle pool for all instances of that definition. The `ParticleSystem2` instances remain alive and their emitter state is not modified, so they will continue emitting (or resume emitting) on the next update unless you stop or destroy them. Must be called from the main thread outside the particle update.
 
 ## Differences with ParticleFX2 {#ParticleSystem2DiffWithPFX2}
 

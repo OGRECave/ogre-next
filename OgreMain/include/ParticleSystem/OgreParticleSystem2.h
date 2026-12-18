@@ -347,6 +347,26 @@ namespace Ogre
         /// For internal use. Don't call this directly. See SceneManager::destroyAllParticleSystems2
         void _destroyAllParticleSystems();
 
+        /** Immediately kills all particles owned by this definition, as if they had all just
+            expired.
+        @remarks
+            In ParticleFX2, particles are owned by the shared ParticleSystemDef pool and are not
+            tied to the ParticleSystem2 instance that emitted them. Destroying or stopping an
+            instance only stops emission; already-emitted particles remain alive until their
+            time-to-live expires.
+
+            This function clears the shared pool immediately, removing all particles from every
+            instance of this definition. The ParticleSystem2 instances themselves are left alive
+            and their emitter state is not modified: it is up to the caller to stop, destroy or
+            reset them as appropriate. This is useful for level resets or whenever particles must
+            disappear immediately.
+
+            Must be called from the main thread, and not while the particle simulation is in
+            progress (i.e. not between ParticleSystemManager2::prepareForUpdate() and
+            ParticleSystemManager2::update()).
+        */
+        void stopAndReset();
+
         ParticleCpuData getParticleCpuData() const { return mParticleCpuData; }
 
         /// Returns the number of active particles rounded up to match up SIMD processing.

@@ -43,6 +43,7 @@ THE SOFTWARE.
 #include "Vao/OgreConstBufferPacked.h"
 #include "Vao/OgreReadOnlyBufferPacked.h"
 #include "Vao/OgreVaoManager.h"
+#include "Vao/OgreVertexArrayObject.h"
 
 using namespace Ogre;
 
@@ -471,17 +472,33 @@ void ParticleSystemDef::_destroyAllParticleSystems()
     for( ParticleSystem2 *system : mParticleSystems )
         delete system;
     mParticleSystems.clear();
+    mActiveParticleSystems.clear();
 
-    const size_t numActiveParticles = getNumSimdActiveParticles();
-    ArrayReal *RESTRICT_ALIAS timeToLive =
-        mParticleCpuData.mTimeToLive + this->getActiveParticlesPackOffset();
-    for( size_t i = 0; i < numActiveParticles; i += ARRAY_PACKED_REALS )
-        *timeToLive++ = ARRAY_REAL_ZERO;
+    stopAndReset();
+}
+//-----------------------------------------------------------------------------
+void ParticleSystemDef::stopAndReset()
+{
+    if( !isInitialized() )
+        return;
 
+    // Zero time-to-live for the whole quota, so no particle is considered alive.
+    memset( mParticleCpuData.mTimeToLive, 0, getQuota() * sizeof( Real ) );
+
+    mActiveParticles.clear();
     mFirstParticleIdx = 0u;
     mLastParticleIdx = 0u;
     mParticleQuotaFull = false;
-    mActiveParticles.clear();
+
+    mNewParticles.clear();
+
+    for( FastArray<uint32> &threadParticlesToKill : mParticlesToKill )
+        threadParticlesToKill.clear();
+
+    for( Aabb &threadAabb : mAabb )
+        threadAabb = Aabb::BOX_NULL;
+
+    mVaoPerLod[VpNormal].back()->setPrimitiveRange( 0u, 0u );
 }
 //-----------------------------------------------------------------------------
 uint32 ParticleSystemDef::allocParticle()
