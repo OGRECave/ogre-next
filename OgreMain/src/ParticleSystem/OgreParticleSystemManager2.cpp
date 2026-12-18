@@ -647,7 +647,8 @@ ParticleSystemDef *ParticleSystemManager2::createParticleSystemDef( const String
 }
 //-----------------------------------------------------------------------------
 ParticleSystemDef *ParticleSystemManager2::getParticleSystemDef( const IdString name,
-                                                                 const bool bAutoInit )
+                                                                 const bool bAutoInit,
+                                                                 const String *optName )
 {
     ParticleSystemDef *retVal = 0;
 
@@ -664,8 +665,9 @@ ParticleSystemDef *ParticleSystemManager2::getParticleSystemDef( const IdString 
 
         if( ogre_unlikely( !retVal ) )
         {
+            const String nameStr = optName ? *optName : name.getFriendlyText();
             OGRE_EXCEPT( Exception::ERR_ITEM_NOT_FOUND,
-                         "Particle System Definition '" + name.getFriendlyText() + "' not found.",
+                         "Particle System Definition '" + nameStr + "' not found.",
                          "ParticleSystemManager2::getParticleSystemDef" );
         }
     }
