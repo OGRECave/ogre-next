@@ -147,10 +147,14 @@ namespace Ogre
         @param bAutoInit
             When true, we always call ParticleSystemDef::init after cloning.
             When false, we don't (useful if you want to customize).
+        @param optName
+            When supplied, used to communicate to throw an exception of which Particle System failed
+            instead of using name.getFriendlyText().
         @return
             The ParticleSystemDef.
         */
-        ParticleSystemDef *getParticleSystemDef( const String &name, bool bAutoInit = true );
+        ParticleSystemDef *getParticleSystemDef( const IdString name, bool bAutoInit = true,
+                                                 const String *optName = nullptr );
 
         /** Returns true if this ParticleSystemManager2 has a ParticleSystemDef by that name.
         @param name
@@ -162,7 +166,7 @@ namespace Ogre
             True if found.
             False if not found.
         */
-        bool hasParticleSystemDef( const String &name, bool bSearchInRoot = true ) const;
+        bool hasParticleSystemDef( const IdString name, bool bSearchInRoot = true ) const;
 
         void destroyAllParticleSystems();
 

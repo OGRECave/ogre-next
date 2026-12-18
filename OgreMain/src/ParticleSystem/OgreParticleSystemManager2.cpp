@@ -646,7 +646,7 @@ ParticleSystemDef *ParticleSystemManager2::createParticleSystemDef( const String
     return itor->second;
 }
 //-----------------------------------------------------------------------------
-ParticleSystemDef *ParticleSystemManager2::getParticleSystemDef( const String &name,
+ParticleSystemDef *ParticleSystemManager2::getParticleSystemDef( const IdString name,
                                                                  const bool bAutoInit )
 {
     ParticleSystemDef *retVal = 0;
@@ -657,7 +657,7 @@ ParticleSystemDef *ParticleSystemManager2::getParticleSystemDef( const String &n
         if( mMaster )
         {
             ParticleSystemDef *templateParticle = mMaster->getParticleSystemDef( name );
-            retVal = templateParticle->clone( name, this );
+            retVal = templateParticle->clone( templateParticle->getName(), this );
             if( bAutoInit )
                 retVal->init( mSceneManager->getDestinationRenderSystem()->getVaoManager() );
         }
@@ -665,7 +665,7 @@ ParticleSystemDef *ParticleSystemManager2::getParticleSystemDef( const String &n
         if( ogre_unlikely( !retVal ) )
         {
             OGRE_EXCEPT( Exception::ERR_ITEM_NOT_FOUND,
-                         "Particle System Definition '" + name + "' not found.",
+                         "Particle System Definition '" + name.getFriendlyText() + "' not found.",
                          "ParticleSystemManager2::getParticleSystemDef" );
         }
     }
@@ -675,7 +675,7 @@ ParticleSystemDef *ParticleSystemManager2::getParticleSystemDef( const String &n
     return retVal;
 }
 //-----------------------------------------------------------------------------
-bool ParticleSystemManager2::hasParticleSystemDef( const String &name, const bool bSearchInRoot ) const
+bool ParticleSystemManager2::hasParticleSystemDef( const IdString name, const bool bSearchInRoot ) const
 {
     bool bHasDef = mParticleSystemDefMap.find( name ) != mParticleSystemDefMap.end();
     if( !bHasDef && bSearchInRoot && mMaster )

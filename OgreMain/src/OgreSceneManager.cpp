@@ -804,7 +804,13 @@ namespace Ogre
             ParticleSystem2Factory::FACTORY_TYPE_NAME, &mParticleSysMemoryManager, &params ) );
     }
     //-----------------------------------------------------------------------
-    ParticleSystem2 *SceneManager::createParticleSystem2( const String &templateDefName )
+    ParticleSystem2 *SceneManager::createParticleSystem2FromName( const String &templateDefName )
+    {
+        return createParticleSystem2(
+            mParticleSystemManager2->getParticleSystemDef( templateDefName, true, &templateDefName ) );
+    }
+    //-----------------------------------------------------------------------
+    ParticleSystem2 *SceneManager::createParticleSystem2FromHashName( const IdString templateDefName )
     {
         return createParticleSystem2( mParticleSystemManager2->getParticleSystemDef( templateDefName ) );
     }

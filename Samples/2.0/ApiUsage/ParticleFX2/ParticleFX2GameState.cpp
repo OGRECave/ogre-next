@@ -86,15 +86,17 @@ void ParticleFX2GameState::createScene01()
     applyBlendingMethodToMaterials();
 
     {
-        Ogre::ParticleSystem2 *pSystem3 = sceneManager->createParticleSystem2( "Particle/SpherePBS" );
+        Ogre::ParticleSystem2 *pSystem3 =
+            sceneManager->createParticleSystem2FromName( "Particle/SpherePBS" );
         Ogre::SceneNode *sceneNode = rootNode->createChildSceneNode();
         sceneNode->attachObject( pSystem3 );
         sceneNode->setPosition( -150.0f, 0.0f, 0.0f );
     }
 
-    Ogre::ParticleSystem2 *pSystem0 = sceneManager->createParticleSystem2( "Examples/PurpleFountain" );
-    Ogre::ParticleSystem2 *pSystem1 = sceneManager->createParticleSystem2( "Examples/Aureola" );
-    Ogre::ParticleSystem2 *pSystem2 = sceneManager->createParticleSystem2( "Particle/SmokePBS" );
+    Ogre::ParticleSystem2 *pSystem0 =
+        sceneManager->createParticleSystem2FromName( "Examples/PurpleFountain" );
+    Ogre::ParticleSystem2 *pSystem1 = sceneManager->createParticleSystem2FromName( "Examples/Aureola" );
+    Ogre::ParticleSystem2 *pSystem2 = sceneManager->createParticleSystem2FromName( "Particle/SmokePBS" );
 
     Ogre::BillboardSet *billboardSet = sceneManager->createBillboardSet2();
     // Try to be as tight as possible. In this sample we only need 1.
@@ -121,7 +123,8 @@ void ParticleFX2GameState::createScene01()
     sceneNode->setScale( Ogre::Vector3( 0.2f ) );
     sceneNode->attachObject( particleSystem3_item );
 
-    Ogre::ParticleSystem2 *pSystem3 = sceneManager->createParticleSystem2( "Particle/SmokeUnlit" );
+    Ogre::ParticleSystem2 *pSystem3 =
+        sceneManager->createParticleSystem2FromName( "Particle/SmokeUnlit" );
     mParticleSystem3_RootSceneNode->attachObject( pSystem3 );
     mParticleSystem3_EmmitterSceneNode = mParticleSystem3_RootSceneNode->createChildSceneNode();
     Ogre::Item *particleSystem3_emmiter_item =

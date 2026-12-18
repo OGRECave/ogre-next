@@ -1653,7 +1653,11 @@ namespace Ogre
 
         /// See createParticleSystem2(). This supplies the name of the particle
         /// system def instead of a pointer (slightly slower)
-        ParticleSystem2 *createParticleSystem2( const String &templateDefName );
+        ParticleSystem2 *createParticleSystem2FromName( const String &templateDefName );
+
+        /// See createParticleSystem2(). This supplies the name of the particle
+        /// system def instead of a pointer (slightly slower)
+        ParticleSystem2 *createParticleSystem2FromHashName( const IdString templateDefName );
 
         void destroyParticleSystem2( ParticleSystem2 *obj );
 
