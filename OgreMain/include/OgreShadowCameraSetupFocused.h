@@ -55,6 +55,7 @@ namespace Ogre
     class _OgreExport FocusedShadowCameraSetup : public DefaultShadowCameraSetup
     {
         float mXYPadding;
+        bool  mXYPaddingRelative;
 
     public:
         /** Default constructor.
@@ -94,6 +95,13 @@ namespace Ogre
 
         /// See FocusedShadowCameraSetup::setXYPadding
         Real getXYPadding() const { return mXYPadding; }
+
+        /// When true, the XY padding is a fraction of the shadow camera's extent (the larger
+        /// of its width and height) instead of world units. Default is false.
+        void setXYPaddingRelative( bool relative ) { mXYPaddingRelative = relative; }
+
+        /// See FocusedShadowCameraSetup::setXYPaddingRelative
+        bool getXYPaddingRelative() const { return mXYPaddingRelative; }
     };
 
     /** @} */

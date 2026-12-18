@@ -39,6 +39,7 @@ namespace Ogre
     PSSMShadowCameraSetup::PSSMShadowCameraSetup() :
         mNumStableSplits( 0u ),
         mSplitPadding( 1.0f ),
+        mSplitPaddingRelative( false ),
         mCurrentIteration( 0 )
     {
         calculateSplitPoints( 3, 100, 100000 );
@@ -128,14 +129,16 @@ namespace Ogre
 
         // Add a padding factor to internal distances so that the connecting split point will not have
         // bad artifacts.
+        const Real splitPadding =
+            mSplitPaddingRelative ? mSplitPadding * ( farDist - nearDist ) : mSplitPadding;
         if( iteration > 0 )
         {
-            nearDist -= mSplitPadding;
+            nearDist -= splitPadding;
             nearDist = std::max( nearDist, mSplitPoints[0] );
         }
         if( iteration < mSplitCount - 1 )
         {
-            farDist += mSplitPadding;
+            farDist += splitPadding;
         }
 
         mCurrentIteration = iteration;

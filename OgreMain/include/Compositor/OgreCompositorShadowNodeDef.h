@@ -81,6 +81,17 @@ namespace Ogre
         /// Non-zero to increase bias based on orthographic projection's window size.
         float autoNormalOffsetBiasScale;
 
+        /// When true, the bias and padding values are relative to the shadow map instead of
+        /// being in world units, so the shadows look the same regardless of the scene's scale
+        /// (e.g. millimeters vs meters):
+        ///     - normalOffsetBias and constantBiasScale are in texels of this shadow map (the
+        ///       constant bias is still multiplied by HlmsDatablock::mShadowConstantBias).
+        ///       autoConstantBiasScale and autoNormalOffsetBiasScale are ignored.
+        ///     - xyPadding is a fraction of the shadow camera's extent (Focused & PSSM).
+        ///     - splitPadding is a fraction of the split's length (PSSM).
+        /// Spot and point lights use the size of a texel at the light's attenuation range.
+        bool texelRelative;
+
         ShadowMapTechniques shadowMapTechnique;
 
         // Focused params (also applies to PSSM)
@@ -112,6 +123,7 @@ namespace Ogre
             normalOffsetBias( 168.0f ),
             autoConstantBiasScale( 100.0f ),
             autoNormalOffsetBiasScale( 4.0f ),
+            texelRelative( false ),
             shadowMapTechnique( t ),
             xyPadding( 1.5f ),
             pssmLambda( 0.95f ),

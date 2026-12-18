@@ -69,6 +69,7 @@ namespace Ogre
         SplitPointList mSplitBlendPoints;
         Real           mSplitFadePoint;
         Real           mSplitPadding;
+        bool           mSplitPaddingRelative;
 
         mutable size_t mCurrentIteration;
 
@@ -116,6 +117,13 @@ namespace Ogre
             splits to one another, to avoid 'cracks'.
         */
         Real getSplitPadding() const { return mSplitPadding; }
+
+        /// When true, the split padding is a fraction of the split's length instead of world
+        /// units. Default is false.
+        void setSplitPaddingRelative( bool relative ) { mSplitPaddingRelative = relative; }
+
+        /// See PSSMShadowCameraSetup::setSplitPaddingRelative
+        bool getSplitPaddingRelative() const { return mSplitPaddingRelative; }
         /// Get the number of splits.
         uint getSplitCount() const { return mSplitCount; }
 
