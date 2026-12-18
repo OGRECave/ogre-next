@@ -85,6 +85,7 @@ ParticleSystemDef::ParticleSystemDef( IdType id, ObjectMemoryManager *objectMemo
     mParticleGpuData( 0 ),
     mFirstParticleIdx( 0u ),
     mLastParticleIdx( 0u ),
+    mNumActiveParticles( 0u ),
     mParticleQuotaFull( false ),
     mIsBillboardSet( bIsBillboardSet ),
     mIsOneShot( false ),
@@ -196,6 +197,7 @@ void ParticleSystemDef::init( VaoManager *vaoManager )
 
     mFirstParticleIdx = 0u;
     mLastParticleIdx = 0u;
+    mNumActiveParticles = 0u;
 
     const uint32 numParticles = getQuota();
 
@@ -266,6 +268,9 @@ void ParticleSystemDef::init( VaoManager *vaoManager )
 //-----------------------------------------------------------------------------
 void ParticleSystemDef::_destroy( VaoManager *vaoManager )
 {
+    if( isActive() )
+        mParticleSystemManager->_removeParticleSystemDefFromActive( this );
+
     for( ParticleSystem2 *system : mParticleSystems )
         delete system;
     mActiveParticleSystems.clear();
@@ -430,7 +435,8 @@ ParticleSystem2 *ParticleSystemDef::_createParticleSystem( ObjectMemoryManager *
 {
     // We must track mParticleSystems and not mActiveParticleSystems because even if a ParticleSystems
     // gets disabled, its live particles must still be simulated until they all die.
-    if( mParticleSystems.empty() )
+    // The def may already be active if it still has live particles from destroyed instances.
+    if( !isActive() )
         mParticleSystemManager->_addParticleSystemDefAsActive( this );
 
     ParticleSystem2 *retVal =
@@ -463,7 +469,9 @@ void ParticleSystemDef::_destroyParticleSystem( ParticleSystem2 *system )
     if( itor != mParticleSystems.end() )
         ( *itor )->mParentDefGlobalIdx = static_cast<size_t>( itor - mParticleSystems.begin() );
 
-    if( mParticleSystems.empty() )
+    // Keep the def active while it still has live particles so they finish simulating/rendering
+    // instead of freezing and reappearing later. It will be deactivated once the pool is empty.
+    if( mParticleSystems.empty() && isActive() && !hasActiveParticles() )
         mParticleSystemManager->_removeParticleSystemDefFromActive( this );
 }
 //-----------------------------------------------------------------------------
@@ -479,26 +487,30 @@ void ParticleSystemDef::_destroyAllParticleSystems()
 //-----------------------------------------------------------------------------
 void ParticleSystemDef::stopAndReset()
 {
-    if( !isInitialized() )
-        return;
+    if( isInitialized() )
+    {
+        // Zero time-to-live for the whole quota, so no particle is considered alive.
+        memset( mParticleCpuData.mTimeToLive, 0, getQuota() * sizeof( Real ) );
 
-    // Zero time-to-live for the whole quota, so no particle is considered alive.
-    memset( mParticleCpuData.mTimeToLive, 0, getQuota() * sizeof( Real ) );
+        mActiveParticles.clear();
+        mFirstParticleIdx = 0u;
+        mLastParticleIdx = 0u;
+        mNumActiveParticles = 0u;
+        mParticleQuotaFull = false;
 
-    mActiveParticles.clear();
-    mFirstParticleIdx = 0u;
-    mLastParticleIdx = 0u;
-    mParticleQuotaFull = false;
+        mNewParticles.clear();
 
-    mNewParticles.clear();
+        for( FastArray<uint32> &threadParticlesToKill : mParticlesToKill )
+            threadParticlesToKill.clear();
 
-    for( FastArray<uint32> &threadParticlesToKill : mParticlesToKill )
-        threadParticlesToKill.clear();
+        for( Aabb &threadAabb : mAabb )
+            threadAabb = Aabb::BOX_NULL;
 
-    for( Aabb &threadAabb : mAabb )
-        threadAabb = Aabb::BOX_NULL;
+        mVaoPerLod[VpNormal].back()->setPrimitiveRange( 0u, 0u );
+    }
 
-    mVaoPerLod[VpNormal].back()->setPrimitiveRange( 0u, 0u );
+    if( mParticleSystems.empty() && isActive() )
+        mParticleSystemManager->_removeParticleSystemDefFromActive( this );
 }
 //-----------------------------------------------------------------------------
 uint32 ParticleSystemDef::allocParticle()
@@ -533,6 +545,7 @@ uint32 ParticleSystemDef::allocParticle()
             }
 
             mActiveParticles.set( newIdx );
+            ++mNumActiveParticles;
             return static_cast<uint32>( newIdx );
         }
         else
@@ -560,6 +573,7 @@ uint32 ParticleSystemDef::allocParticle()
             }
 
             mActiveParticles.set( newIdx );
+            ++mNumActiveParticles;
             return static_cast<uint32>( newIdx );
         }
     }
@@ -573,6 +587,7 @@ uint32 ParticleSystemDef::allocParticle()
         OGRE_ASSERT_MEDIUM( !mActiveParticles.test( newIdx ) );
         mActiveParticles.set( newIdx );
         ++mLastParticleIdx;
+        ++mNumActiveParticles;
 
         OGRE_ASSERT_MEDIUM( mLastParticleIdx < quota * 2u );
 
@@ -598,6 +613,8 @@ void ParticleSystemDef::deallocParticle( uint32 handle )
 
     mParticleQuotaFull = false;
     mActiveParticles.unset( handle );
+    OGRE_ASSERT_MEDIUM( mNumActiveParticles > 0u );
+    --mNumActiveParticles;
     if( handle + 1u == lastParticleIdxWrapped )
         --mLastParticleIdx;  // Non-FIFO order. Unexpected, but easy case
     else if( handle == mFirstParticleIdx )

@@ -155,6 +155,8 @@ namespace Ogre
         /// Range is [0; getQuota() * 2) but the following must be true:
         ///     mLastParticleIdx - mFirstParticleIdx <= getQuota()
         uint32 mLastParticleIdx;
+        /// Number of live particles in the pool. Maintained explicitly for O(1) emptiness checks.
+        uint32 mNumActiveParticles;
         bool   mParticleQuotaFull;
 
         bool mIsBillboardSet;
@@ -243,6 +245,13 @@ namespace Ogre
         void _destroy( VaoManager *ogre_nullable vaoManager );
 
         bool isInitialized() const;
+
+        /// Returns true if the shared pool has at least one live particle.
+        /// O(1), unlike mActiveParticles.empty() whose cost depends on quota.
+        bool hasActiveParticles() const { return mNumActiveParticles > 0u; }
+
+        /// Returns true if this definition is in ParticleSystemManager2::mActiveParticleSystemDefs.
+        bool isActive() const { return mGlobalIndex != std::numeric_limits<size_t>::max(); }
 
         const String getName() const { return mName; }
 
@@ -352,8 +361,9 @@ namespace Ogre
         @remarks
             In ParticleFX2, particles are owned by the shared ParticleSystemDef pool and are not
             tied to the ParticleSystem2 instance that emitted them. Destroying or stopping an
-            instance only stops emission; already-emitted particles remain alive until their
-            time-to-live expires.
+            instance only stops emission; already-emitted particles remain alive and continue to be
+            simulated until their time-to-live expires. The definition stays active until both all
+            its instances and all its live particles are gone.
 
             This function clears the shared pool immediately, removing all particles from every
             instance of this definition. The ParticleSystem2 instances themselves are left alive
@@ -407,6 +417,26 @@ namespace Ogre
         /// mLastParticleIdx. However this should be rare since particle FXs tend to follow FIFO.
         size_t getNumSimdActiveParticles() const
         {
+            if( !hasActiveParticles() )
+            {
+                // We can return 4 when there are no particles. While this is harmless due to how we must
+                // handle SIMD semantics, it may cause subtle bugs on unsuspecting users that expect 0u
+                // when there are exactly no particles alive.
+                //
+                // quota = 8, ARRAY_PACKED_REALS = 4
+                // After allocating 3 particles and killing all 3:
+                // mFirstParticleIdx = 2, mLastParticleIdx = 2, bitset empty
+                // ((2 + 3) / 4 - 2 / 4) * 4 = (1 - 0) * 4 = 4  // non-zero!
+                //
+                // Likewise, quota = 4
+                // Allocate handles 0, 1, 2 -> first = 0, last = 3.
+                // Free 1 -> unchanged (0, 3).
+                // Free 2 -> handle + 1 == last % quota -> last = 2 (0, 2, only handle 0 left).
+                // Free 0 -> handle == first -> first = 1 (1, 2).
+                // Now the bitset is empty, but first != last.
+                return 0u;
+            }
+
             size_t numSimdActiveParticles =
                 ( ( mLastParticleIdx + ARRAY_PACKED_REALS - 1u ) / ARRAY_PACKED_REALS -
                   mFirstParticleIdx / ARRAY_PACKED_REALS ) *

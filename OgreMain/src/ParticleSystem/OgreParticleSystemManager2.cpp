@@ -240,10 +240,12 @@ void ParticleSystemManager2::sortAndPrepare( ParticleSystemDef *systemDef, const
                 }
             }
         }
-
-        systemDef->mVaoPerLod[0].back()->setPrimitiveRange(
-            0u, static_cast<uint32>( systemDef->getParticlesToRenderTighter() * 6u ) );
     }
+
+    // Must be updated even if there are no ParticleSystem2 instances, because the def may still
+    // have live particles that need to be simulated and rendered until they expire.
+    systemDef->mVaoPerLod[0].back()->setPrimitiveRange(
+        0u, static_cast<uint32>( systemDef->getParticlesToRenderTighter() * 6u ) );
 }
 //-----------------------------------------------------------------------------
 void ParticleSystemManager2::updateSerialPos()
@@ -272,6 +274,8 @@ void ParticleSystemManager2::updateSerialPos()
         billboardSet->setLocalAabb( aabb );
         *billboardSet->_getObjectData().mWorldAabb = *billboardSet->_getObjectData().mLocalAabb;
     }
+
+    mTmpSystemDefsToDeactivate.clear();
 
     for( ParticleSystemDef *systemDef : mActiveParticleSystemDefs )
     {
@@ -304,7 +308,14 @@ void ParticleSystemManager2::updateSerialPos()
 
         systemDef->setLocalAabb( aabb );
         *systemDef->_getObjectData().mWorldAabb = *systemDef->_getObjectData().mLocalAabb;
+
+        if( systemDef->mParticleSystems.empty() && !systemDef->hasActiveParticles() )
+            mTmpSystemDefsToDeactivate.push_back( systemDef );
     }
+
+    // Remove after iterating, as removal swaps with the last element.
+    for( ParticleSystemDef *systemDef : mTmpSystemDefsToDeactivate )
+        _removeParticleSystemDefFromActive( systemDef );
 }
 //-----------------------------------------------------------------------------
 void ParticleSystemManager2::_prepareParallel()
@@ -977,6 +988,7 @@ void ParticleSystemManager2::update()
 //-----------------------------------------------------------------------------
 void ParticleSystemManager2::_addParticleSystemDefAsActive( ParticleSystemDef *def )
 {
+    OGRE_ASSERT_MEDIUM( !def->isActive() );
     def->mGlobalIndex = mActiveParticleSystemDefs.size();
     mActiveParticleSystemDefs.push_back( def );
 }
@@ -984,7 +996,7 @@ void ParticleSystemManager2::_addParticleSystemDefAsActive( ParticleSystemDef *d
 void ParticleSystemManager2::_removeParticleSystemDefFromActive( ParticleSystemDef *def )
 {
     OGRE_ASSERT_MEDIUM(
-        def->mGlobalIndex <= mActiveParticleSystemDefs.size() &&
+        def->isActive() && def->mGlobalIndex < mActiveParticleSystemDefs.size() &&
         def == *( mActiveParticleSystemDefs.begin() + static_cast<ptrdiff_t>( def->mGlobalIndex ) ) );
 
     FastArray<ParticleSystemDef *>::iterator itor =
@@ -995,5 +1007,5 @@ void ParticleSystemManager2::_removeParticleSystemDefFromActive( ParticleSystemD
     if( itor != mActiveParticleSystemDefs.end() )
         ( *itor )->mGlobalIndex = static_cast<size_t>( itor - mActiveParticleSystemDefs.begin() );
 
-    def->mGlobalIndex = mActiveParticleSystemDefs.size();
+    def->mGlobalIndex = std::numeric_limits<size_t>::max();
 }

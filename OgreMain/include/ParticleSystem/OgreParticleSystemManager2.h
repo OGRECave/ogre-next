@@ -77,6 +77,10 @@ namespace Ogre
         FastArray<ParticleSystemDef *> mActiveParticlesLeftToSort;  // GUARDED_BY( mSortMutex )
         LightweightMutex               mSortMutex;
 
+        /// Reused scratch list for defs that became inactive during updateSerialPos().
+        /// Kept as a member to retain capacity and avoid per-frame heap allocations.
+        FastArray<ParticleSystemDef *> mTmpSystemDefsToDeactivate;
+
         void calculateHighestPossibleQuota( VaoManager *vaoManager );
         void createSharedIndexBuffers( VaoManager *vaoManager );
 
