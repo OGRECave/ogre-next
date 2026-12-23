@@ -258,6 +258,8 @@ namespace Ogre
         if( itor == mRenderPassCache.end() )
         {
             VkRenderPassCreateInfo rpciCopy = renderPassCi;
+            // An attachmentless pass can still supply a pointer to the caller's stack array.
+            rpciCopy.pAttachments = 0;
             if( rpciCopy.attachmentCount > 0u )
             {
                 VkAttachmentDescription *attachments =
@@ -286,7 +288,8 @@ namespace Ogre
 
                 // Create all attachments contiguously
                 size_t assignedIdx = 0u;
-                VkAttachmentReference *attachments = new VkAttachmentReference[numTotalAttachments];
+                VkAttachmentReference *attachments =
+                    numTotalAttachments ? new VkAttachmentReference[numTotalAttachments] : 0;
                 for( size_t i = 0u; i < rpciCopy.subpassCount; ++i )
                 {
                     copySubpass( &subpasses[i].pInputAttachments,
