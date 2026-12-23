@@ -1,6 +1,8 @@
 @insertpiece( SetCrossPlatformSettings )
 @insertpiece( SetCompatibilityLayer )
 
+// Keep the built-in gl_ViewportIndex visible for OpenGL instanced stereo.
+@property( !hlms_instanced_stereo || syntax == glslvk )
 out gl_PerVertex
 {
 	vec4 gl_Position;
@@ -8,6 +10,7 @@ out gl_PerVertex
 	float gl_ClipDistance[@value(hlms_pso_clip_distances)];
 @end
 };
+@end
 
 layout(std140) uniform;
 
