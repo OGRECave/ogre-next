@@ -30,11 +30,6 @@ compositor_node TutorialUav02_SetupRenderingNode
 
 	target rt_renderwindow
 	{
-		pass clear
-		{
-			colour_value 0.2 0.4 0.6 1
-		}
-
 		//We need to tell the Compositor we will be using the UAV
 		//at slot 0 for reading (from the last bind_uav).
 		//Note the shader addresses 0+1 = slot 1. (account the starting slot)
@@ -42,12 +37,31 @@ compositor_node TutorialUav02_SetupRenderingNode
 		//to share the same bindings points.
 		pass render_quad
 		{
+			load { all dont_care }
+			store
+			{
+				depth dont_care
+				stencil dont_care
+			}
+
 			material DrawFromUav
 			uses_uav 0 read
 		}
 
 		pass render_scene
 		{
+			// Keep the quad colour, but the window depth buffer may be memoryless.
+			load
+			{
+				depth clear
+				stencil clear
+			}
+			store
+			{
+				depth dont_care
+				stencil dont_care
+			}
+
 			overlays	on
 		}
 	}

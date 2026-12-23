@@ -55,21 +55,35 @@ compositor_node TutorialUav01_SetupRenderingNode
 
 	target rt_renderwindow
 	{
-		pass clear
-		{
-			colour_value 0.2 0.4 0.6 1
-		}
-
 		//Compositor will issue the appropiate barriers because
 		//it knows testTexture will be used as a texture.
 		pass render_quad
 		{
+			load { all dont_care }
+			store
+			{
+				depth dont_care
+				stencil dont_care
+			}
+
 			material UseUavAsTexture
 			input 0 testTexture
 		}
 
 		pass render_scene
 		{
+			// Keep the quad colour, but the window depth buffer may be memoryless.
+			load
+			{
+				depth clear
+				stencil clear
+			}
+			store
+			{
+				depth dont_care
+				stencil dont_care
+			}
+
 			overlays	on
 		}
 	}

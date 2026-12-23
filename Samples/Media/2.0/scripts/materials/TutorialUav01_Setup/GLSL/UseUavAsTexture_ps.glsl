@@ -1,9 +1,11 @@
-#version 430
+#version ogre_glsl_ver_430
 
-out vec4 fragColour;
+vulkan_layout( location = 0 ) out vec4 fragColour;
 
-uniform sampler2D testTexture;
+vulkan_layout( ogre_t0 ) uniform texture2D testTexture;
+vulkan( layout( ogre_s0 ) uniform sampler samplerState );
 
+vulkan_layout( location = 0 )
 in block
 {
     vec2 uv0;
@@ -12,5 +14,5 @@ in block
 
 void main()
 {
-    fragColour = texture( testTexture, inPs.uv0.xy );
+    fragColour = texture( vkSampler2D( testTexture, samplerState ), inPs.uv0.xy );
 }
