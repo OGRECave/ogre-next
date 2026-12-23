@@ -1,10 +1,29 @@
-#version 430
+#version ogre_glsl_ver_430
 
-out vec4 fragColour;
+/*
+Match the quad vertex shader's standard layout in set 0 and bind
+the UAV at slot 1 (starting_slot 1 + uav 0) in a separate set.
 
-layout (r32ui) uniform restrict readonly uimage2D testTexture;
+## ROOT LAYOUT BEGIN
+{
+    "0" :
+    {
+        "has_params" : ["vs", "ps"],
+        "samplers" : [0, 4],
+        "textures" : [0, 4]
+    },
+    "1" :
+    {
+        "baked" : true,
+        "uav_textures" : [1, 2]
+    }
+}
+## ROOT LAYOUT END
+*/
 
-in vec4 gl_FragCoord;
+vulkan_layout( location = 0 ) out vec4 fragColour;
+
+layout( vulkan( ogre_u1 ) vk_comma r32ui ) uniform restrict readonly uimage2D testTexture;
 
 void main()
 {

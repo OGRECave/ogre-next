@@ -18,6 +18,18 @@ fragment_program UseUavAsTexture_ps_GLSL glsl
 	}
 }
 
+// Vulkan shaders
+fragment_program FillUav_ps_VK glslvk
+{
+	source FillUav_ps.glsl
+	root_layout none
+}
+
+fragment_program UseUavAsTexture_ps_VK glslvk
+{
+	source UseUavAsTexture_ps.glsl
+}
+
 // HLSL shaders
 fragment_program FillUav_ps_HLSL hlsl
 {
@@ -38,12 +50,14 @@ fragment_program FillUav_ps unified
 {
 	delegate FillUav_ps_HLSL
 	delegate FillUav_ps_GLSL
+	delegate FillUav_ps_VK
 }
 
 fragment_program UseUavAsTexture_ps unified
 {
 	delegate UseUavAsTexture_ps_HLSL
 	delegate UseUavAsTexture_ps_GLSL
+	delegate UseUavAsTexture_ps_VK
 }
 
 // Material definition

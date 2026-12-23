@@ -3291,6 +3291,13 @@ namespace Ogre
                                     "ResourceLayout::CopyEncoderManaged is never in newLayout" );
 
                 VulkanTextureGpu *texture = static_cast<VulkanTextureGpu *>( itor->resource );
+                // PFG_NULL provides render target dimensions but has no VkImage to transition.
+                if( texture->getPixelFormat() == PFG_NULL )
+                {
+                    ++itor;
+                    continue;
+                }
+
                 VkImageMemoryBarrier imageBarrier = texture->getImageMemoryBarrier();
                 imageBarrier.oldLayout = VulkanMappings::get( itor->oldLayout, texture );
                 imageBarrier.newLayout = VulkanMappings::get( itor->newLayout, texture );
