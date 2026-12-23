@@ -12,8 +12,10 @@ vulkan_layout( ogre_t0 ) uniform texture2D depthTexture;
 vulkan_layout( ogre_t1 ) uniform texture2D gBuf_normals;
 vulkan_layout( ogre_t2 ) uniform texture2D gBuf_shadowRoughness;
 vulkan_layout( ogre_t3 ) uniform texture2D prevFrame;
-vulkan_layout( ogre_t3 ) uniform texture2D rayTraceBuffer;
+vulkan_layout( ogre_t4 ) uniform texture2D rayTraceBuffer;
 vulkan( layout( ogre_s0 ) uniform sampler samplerState );
+vulkan( layout( ogre_s3 ) uniform sampler prevFrameSampler );
+vulkan( layout( ogre_s4 ) uniform sampler rayTraceSampler );
 
 vulkan( layout( ogre_P0 ) uniform Params { )
     uniform vec4 depthBufferRes;
@@ -55,7 +57,7 @@ float isoscelesTriangleInRadius(float a, float h)
 
 vec4 coneSampleWeightedColor(vec2 samplePos, float mipChannel, float gloss)
 {
-    vec3 sampleColor = textureLod(vkSampler2D(prevFrame, samplerState), samplePos, mipChannel).xyz;
+    vec3 sampleColor = textureLod(vkSampler2D(prevFrame, prevFrameSampler), samplePos, mipChannel).xyz;
     return vec4(sampleColor * gloss, gloss);
 }
 
@@ -63,9 +65,9 @@ vec4 coneSampleWeightedColor(vec2 samplePos, float mipChannel, float gloss)
 void main()
 {
 #if HQ
-    vec4 raySS = texelFetch(vkSampler2D(rayTraceBuffer, samplerState), ivec2(gl_FragCoord.xy), 0);
+    vec4 raySS = texelFetch(vkSampler2D(rayTraceBuffer, rayTraceSampler), ivec2(gl_FragCoord.xy), 0);
 #else
-    vec4 raySS = texture(vkSampler2D(rayTraceBuffer, samplerState), inPs.uv0);
+    vec4 raySS = texture(vkSampler2D(rayTraceBuffer, rayTraceSampler), inPs.uv0);
 #endif
 
     float roughness = texelFetch(vkSampler2D(gBuf_shadowRoughness, samplerState), ivec2(gl_FragCoord.xy), 0).y;
