@@ -280,7 +280,12 @@ namespace Ogre
 
         mVertices++;
 
-        mCurrentSection->mAabb.merge( Vector3( x, y, z ) );
+        // The first vertex replaces any bounds left by the previous update.
+        const Vector3 point( x, y, z );
+        if( mVertices == 1 )
+            mCurrentSection->mAabb = Aabb( point, Vector3::ZERO );
+        else
+            mCurrentSection->mAabb.merge( point );
     }
     //-----------------------------------------------------------------------------
     void ManualObject::normal( const Vector3 &norm ) { normal( norm.x, norm.y, norm.z ); }
@@ -681,12 +686,19 @@ namespace Ogre
             mIndexBuffer = mIndexBufferCursor = 0;
         }
 
-        // update bounds
-        Aabb aabb;
-        mObjectData.mLocalAabb->getAsAabb( aabb, mObjectData.mIndex );
-        aabb.merge( mCurrentSection->mAabb );
-        mObjectData.mLocalAabb->setFromAabb( aabb, mObjectData.mIndex );
-        mObjectData.mLocalRadius[mObjectData.mIndex] = aabb.getRadius();
+        if( mCurrentUpdating )
+        {
+            // The replaced section may no longer contain an extreme point.
+            recalculateBounds();
+        }
+        else
+        {
+            Aabb aabb;
+            mObjectData.mLocalAabb->getAsAabb( aabb, mObjectData.mIndex );
+            aabb.merge( mCurrentSection->mAabb );
+            mObjectData.mLocalAabb->setFromAabb( aabb, mObjectData.mIndex );
+            mObjectData.mLocalRadius[mObjectData.mIndex] = aabb.getRadius();
+        }
 
         mCurrentSection = 0;
 
@@ -812,16 +824,20 @@ namespace Ogre
 
         mSectionList.erase( it );
         mRenderables.erase( mRenderables.begin() + idx );
-
-        Aabb aabb;
-
-        for( SectionList::iterator i = mSectionList.begin(); i != mSectionList.end(); ++i )
+        recalculateBounds();
+    }
+    //-----------------------------------------------------------------------------
+    void ManualObject::recalculateBounds()
+    {
+        Aabb aabb = Aabb::BOX_NULL;
+        for( SectionList::const_iterator i = mSectionList.begin(); i != mSectionList.end(); ++i )
         {
-            aabb.merge( ( *i )->mAabb );
+            if( ( *i )->mVao )
+                aabb.merge( ( *i )->mAabb );
         }
 
         mObjectData.mLocalAabb->setFromAabb( aabb, mObjectData.mIndex );
-        mObjectData.mLocalRadius[mObjectData.mIndex] = aabb.getRadius();
+        mObjectData.mLocalRadius[mObjectData.mIndex] = aabb == Aabb::BOX_NULL ? 0.0f : aabb.getRadius();
     }
     //-----------------------------------------------------------------------------
     size_t ManualObject::currentIndexCount() { return mIndices; }
