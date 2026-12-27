@@ -372,6 +372,8 @@ namespace Ogre
 
         /// Delete temp buffers and reset init counts
         void resetBuffers();
+        /// Rebuild the local bounds after replacing or removing a section.
+        void recalculateBounds();
         /// Resize the temp vertex buffer?
         void resizeVertexBufferIfNeeded( size_t numVerts );
         /// Resize the temp index buffer?
