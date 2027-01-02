@@ -26,13 +26,16 @@ THE SOFTWARE.
 -----------------------------------------------------------------------------
 */
 #include "StringTests.h"
+#include "OgreColourValue.h"
+#include "OgreLwString.h"
+#include "OgreMatrix4.h"
+#include "OgreQuaternion.h"
 #include "OgreStringConverter.h"
 #include "OgreVector3.h"
-#include "OgreQuaternion.h"
-#include "OgreMatrix4.h"
-#include "OgreColourValue.h"
 
 #include "UnitTestSuite.h"
+
+#include <clocale>
 
 using namespace Ogre;
 
@@ -280,5 +283,41 @@ void StringTests::testParseColourValue()
     String s = StringConverter::toString(r);
     ColourValue t = StringConverter::parseColourValue(s);
     CPPUNIT_ASSERT_EQUAL(r, t);
+}
+//--------------------------------------------------------------------------
+void StringTests::testLwStringLocaleIndependentFloats()
+{
+    UnitTestSuite::getSingletonPtr()->startTestMethod( __FUNCTION__ );
+
+    const char *savedLocale = std::setlocale( LC_NUMERIC, nullptr );
+    const String savedLocaleCopy = savedLocale ? savedLocale : "C";
+
+    const char *candidateLocales[] = { "de_DE.UTF-8",       "fr_FR.UTF-8",         "pl_PL.UTF-8",
+                                       "es_ES.UTF-8",       "German_Germany.1252", "French_France.1252",
+                                       "Polish_Poland.1250" };
+
+    bool commaLocaleFound = false;
+    for( size_t i = 0; i < sizeof( candidateLocales ) / sizeof( candidateLocales[0] ); ++i )
+    {
+        if( std::setlocale( LC_NUMERIC, candidateLocales[i] ) &&
+            std::localeconv()->decimal_point[0] != '.' )
+        {
+            commaLocaleFound = true;
+            break;
+        }
+    }
+
+    char buf1[64], buf2[64];
+    buf1[0] = buf2[0] = '\0';
+    LwString s1( buf1, sizeof( buf1 ) ), s2( buf2, sizeof( buf2 ) );
+    s1.a( LwString::Float( 0.5f, 2 ) );
+    s2.a( LwString::Double( 1.25, 2, 8 ) );
+
+    CPPUNIT_ASSERT_EQUAL( String( "0.50" ), String( s1.c_str() ) );
+    CPPUNIT_ASSERT_EQUAL( String( "    1.25" ), String( s2.c_str() ) );
+    // Without an installed comma-decimal locale, only the default formatting is checked.
+    CPPUNIT_ASSERT( commaLocaleFound || std::localeconv()->decimal_point[0] == '.' );
+
+    std::setlocale( LC_NUMERIC, savedLocaleCopy.c_str() );
 }
 //--------------------------------------------------------------------------
