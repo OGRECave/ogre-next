@@ -35,6 +35,9 @@
 
 #include "OgreLwConstString.h"
 
+#include <clocale>
+#include <cstring>
+
 #if( OGRE_COMPILER == OGRE_COMPILER_MSVC && OGRE_COMP_VER < 1800 ) || \
     ( OGRE_COMPILER == OGRE_COMPILER_GNUC && OGRE_COMP_VER < 800 )  // no <inttypes.h>
 #    define PRIi64 "lli"
@@ -334,6 +337,7 @@ namespace Ogre
             }
 
             assert( ( required >= 0 ) && ( (unsigned)required < mCapacity - mSize ) );
+            normaliseDecimalPoint( mStrPtr + mSize, required );
             mSize = std::min<size_t>( mSize + (size_t)std::max( required, 0 ), mCapacity - 1u );
             return *this;
         }
@@ -402,6 +406,7 @@ namespace Ogre
             }
 
             assert( ( required >= 0 ) && ( (unsigned)required < mCapacity - mSize ) );
+            normaliseDecimalPoint( mStrPtr + mSize, required );
             mSize = std::min<size_t>( mSize + static_cast<size_t>( std::max( required, 0 ) ),
                                       static_cast<size_t>( mCapacity - 1u ) );
             return *this;
@@ -476,6 +481,25 @@ namespace Ogre
             this->a( a0, a1, a2, a3 );
             this->a( a4, a5, a6, a7 );
             return *this;
+        }
+
+    private:
+        /** snprintf uses the current LC_NUMERIC decimal point (e.g. ',' in pl_PL), which
+            produces invalid shader source. Replace it with '.' without touching the locale.
+            LC_NUMERIC decimal points are single-byte in all supported locales.
+        */
+        static void normaliseDecimalPoint( char *str, int len )
+        {
+            if( len <= 0 )
+                return;
+            const char decimalPoint = std::localeconv()->decimal_point[0];
+            if( decimalPoint == '.' )
+                return;
+            for( int i = 0; i < len; ++i )
+            {
+                if( str[i] == decimalPoint )
+                    str[i] = '.';
+            }
         }
     };
 }  // namespace Ogre

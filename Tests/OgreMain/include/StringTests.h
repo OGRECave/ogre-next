@@ -57,6 +57,7 @@ class StringTests : public CppUnit::TestFixture
     CPPUNIT_TEST(testParseQuaternion);
     CPPUNIT_TEST(testParseBool);
     CPPUNIT_TEST(testParseColourValue);
+    CPPUNIT_TEST( testLwStringLocaleIndependentFloats );
     CPPUNIT_TEST_SUITE_END();
 
 protected:
@@ -95,6 +96,9 @@ public:
     void testParseQuaternion();
     void testParseBool();
     void testParseColourValue();
+
+    // LwString tests
+    void testLwStringLocaleIndependentFloats();
 };
 
 #endif
